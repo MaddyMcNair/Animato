@@ -1,0 +1,27 @@
+{
+  "bed_single": {
+    "file": "Bed_Single.glb",
+    "source": "house_interior_pack/Bed_Single.glb",
+    "bytes": 23080
+  },
+  "computer": {
+    "file": "Computer.glb",
+    "source": "cyberpunk_pack/Computer.glb",
+    "bytes": 36092
+  },
+  "chair_desk": {
+    "file": "Chair_1.glb",
+    "source": "house_interior_pack/Chair_1.glb",
+    "bytes": 13360
+  },
+  "building_tall": {
+    "file": "Building1_Large.glb",
+    "source": "buildings_pack_2/Building1_Large.glb",
+    "bytes": 1937948
+  },
+  "pirate_ship": {
+    "file": "Sail_ship.glb",
+    "source": "ships_pack/Sail_ship.glb",
+    "bytes": 214464
+  }
+}
