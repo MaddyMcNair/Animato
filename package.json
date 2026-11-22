@@ -9,17 +9,22 @@
   },
   "private": true,
   "dependencies": {
+    "@react-three/drei": "^10.7.9",
     "@react-three/fiber": "9.2.0",
+    "@react-three/postprocessing": "^3.2.2",
+    "@remotion/bundler": "^4.0.545",
     "@remotion/cli": "4.0.545",
     "@remotion/media": "4.0.545",
+    "@remotion/renderer": "^4.0.545",
     "@remotion/three": "4.0.545",
     "@remotion/zod-types": "4.0.545",
+    "mediabunny": "1.66.0",
+    "postprocessing": "^6.39.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.545",
     "three": "0.178.0",
-    "zod": "4.6.7",
-    "mediabunny": "1.66.0"
+    "zod": "4.6.7"
   },
   "devDependencies": {
     "@remotion/eslint-config-flat": "4.0.545",
@@ -34,7 +39,11 @@
     "dev": "remotion studio",
     "build": "remotion bundle",
     "upgrade": "remotion upgrade",
-    "lint": "eslint src && tsc"
+    "lint": "eslint src && tsc",
+    "stills": "node scripts/bridge-stills.mjs out/stills/x_ 100,400 0.5",
+    "render": "remotion render src/index.ts BridgeShort out/video.mp4 --codec h264 --crf 16 --scale 1.3333",
+    "qa": "python scripts/short_qa.py out/video.mp4 out/qa",
+    "mix": "python audio/mix.py"
   },
   "allowScripts": {
     "esbuild": false

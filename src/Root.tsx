@@ -1,56 +1,53 @@
-import { Composition, staticFile } from "remotion";
-import { Scene, myCompSchema } from "./Scene";
-import { getMediaMetadata } from "./helpers/get-media-metadata";
-
-// Welcome to the Remotion Three Starter Kit!
-// Two compositions have been created, showing how to use
-// the `ThreeCanvas` component and the `useVideoTexture` hook.
-
-// You can play around with the example or delete everything inside the canvas.
-
-// Remotion Docs:
-// https://remotion.dev/docs
-
-// @remotion/three Docs:
-// https://remotion.dev/docs/three
-
-// React Three Fiber Docs:
-// https://docs.pmnd.rs/react-three-fiber/getting-started/introduction
+import React from "react";
+import { Composition } from "remotion";
+import { BatBombShort, BATBOMB_FRAMES } from "./videos/batbomb/BatBomb";
+import { BridgeShort, BRIDGE_FRAMES } from "./videos/bridge/Bridge";
+import { ViennaShort, VIENNA_FRAMES } from "./videos/vienna/Vienna";
+import { SurgeryShort, SURGERY_FRAMES } from "./videos/surgery/Surgery";
+import { SpeedyShort, SPEEDY_FRAMES } from "./videos/speedy/Speedy";
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
       <Composition
-        id="Scene"
-        component={Scene}
+        id="SpeedyShort"
+        component={SpeedyShort}
+        durationInFrames={SPEEDY_FRAMES}
         fps={30}
-        durationInFrames={300}
-        width={1280}
-        height={720}
-        schema={myCompSchema}
-        defaultProps={{
-          deviceType: "phone",
-          phoneColor: "rgb(110, 152, 191)" as const,
-          baseScale: 1,
-          mediaMetadata: null,
-          videoSrc: null,
-        }}
-        calculateMetadata={async ({ props }) => {
-          const videoSrc =
-            props.deviceType === "phone"
-              ? staticFile("phone.mp4")
-              : staticFile("tablet.mp4");
-
-          const mediaMetadata = await getMediaMetadata(videoSrc);
-
-          return {
-            props: {
-              ...props,
-              mediaMetadata,
-              videoSrc,
-            },
-          };
-        }}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BatBombShort"
+        component={BatBombShort}
+        durationInFrames={BATBOMB_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="SurgeryShort"
+        component={SurgeryShort}
+        durationInFrames={SURGERY_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="ViennaShort"
+        component={ViennaShort}
+        durationInFrames={VIENNA_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
+      />
+      <Composition
+        id="BridgeShort"
+        component={BridgeShort}
+        durationInFrames={BRIDGE_FRAMES}
+        fps={30}
+        width={1080}
+        height={1920}
       />
     </>
   );
