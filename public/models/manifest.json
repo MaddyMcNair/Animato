@@ -23,5 +23,135 @@
     "file": "Sail_ship.glb",
     "source": "ships_pack/Sail_ship.glb",
     "bytes": 214464
+  },
+  "bed_bunk": {
+    "file": "Bed_Bunk.glb",
+    "source": "house_interior_pack/Bed_Bunk.glb",
+    "bytes": 31692
+  },
+  "bookshelf": {
+    "file": "Bookshelf.glb",
+    "source": "house_interior_pack/Bookshelf.glb",
+    "bytes": 8172
+  },
+  "nightstand": {
+    "file": "NightStand_1.glb",
+    "source": "house_interior_pack/NightStand_1.glb",
+    "bytes": 10500
+  },
+  "light_desk": {
+    "file": "Light_Desk.glb",
+    "source": "house_interior_pack/Light_Desk.glb",
+    "bytes": 12832
+  },
+  "carpet_round": {
+    "file": "Carpet_Round.glb",
+    "source": "house_interior_pack/Carpet_Round.glb",
+    "bytes": 6628
+  },
+  "houseplant": {
+    "file": "Houseplant_1.glb",
+    "source": "house_interior_pack/Houseplant_1.glb",
+    "bytes": 10696
+  },
+  "door_interior": {
+    "file": "Door_1.glb",
+    "source": "house_interior_pack/Door_1.glb",
+    "bytes": 24320
+  },
+  "building_modern": {
+    "file": "Building2_Large.glb",
+    "source": "buildings_pack_2/Building2_Large.glb",
+    "bytes": 631096
+  },
+  "building_brick": {
+    "file": "Building3_Big.glb",
+    "source": "buildings_pack_2/Building3_Big.glb",
+    "bytes": 353968
+  },
+  "street_light": {
+    "file": "Streetlight_Single.glb",
+    "source": "street_pack/Streetlight_Single.glb",
+    "bytes": 58844
+  },
+  "traffic_light": {
+    "file": "TrafficLight.glb",
+    "source": "street_pack/TrafficLight.glb",
+    "bytes": 27560
+  },
+  "dog_shiba": {
+    "file": "ShibaInu.glb",
+    "source": "animals_pack/ShibaInu.glb",
+    "bytes": 540592
+  },
+  "dog_husky": {
+    "file": "Husky.glb",
+    "source": "animals_pack/Husky.glb",
+    "bytes": 577176
+  },
+  "table_round": {
+    "file": "Table_RoundSmall.glb",
+    "source": "house_interior_pack/Table_RoundSmall.glb",
+    "bytes": 18704
+  },
+  "chair_cozy": {
+    "file": "Chair_2.glb",
+    "source": "house_interior_pack/Chair_2.glb",
+    "bytes": 18076
+  },
+  "house_suburban": {
+    "file": "House1.glb",
+    "source": "buildings_pack_2/House1.glb",
+    "bytes": 1528692
+  },
+  "house_modern": {
+    "file": "House2.glb",
+    "source": "buildings_pack_2/House2.glb",
+    "bytes": 1068268
+  },
+  "building_small": {
+    "file": "Building1_Small.glb",
+    "source": "buildings_pack_2/Building1_Small.glb",
+    "bytes": 761852
+  },
+  "barrel": {
+    "file": "Barrel.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/medieval_village_pack/Barrel.glb"
+  },
+  "bags": {
+    "file": "Bags.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/medieval_village_pack/Bags.glb"
+  },
+  "bench_wood": {
+    "file": "Bench_1.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/medieval_village_pack/Bench_1.glb"
+  },
+  "cart_wood": {
+    "file": "Cart.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/medieval_village_pack/Cart.glb"
+  },
+  "water_well": {
+    "file": "Well.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/medieval_village_pack/Well.glb"
+  },
+  "barge_boat": {
+    "file": "Boat.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/ships_pack/Boat.glb"
+  },
+  "candelabrum": {
+    "file": "Candelabrum_tall.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/modular_dungeon_pack/Candelabrum_tall.glb"
+  },
+  "stone_column": {
+    "file": "Column.glb",
+    "source": "Quaternius (CC0)",
+    "url": "https://raw.githubusercontent.com/trebeljahr/quaternius-showcase/main/public/glb/modular_dungeon_pack/Column.glb"
   }
 }

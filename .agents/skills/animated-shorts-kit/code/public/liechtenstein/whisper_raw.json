@@ -1,0 +1,1818 @@
+{
+  "text": " He marched 80 soldiers into a war, suffered zero casualties, and came back with 81, because they made a friend. In 1866, the tiny country of Lichtenstein was ordered to send an army to war, so the prince gathered their entire national defense force, literally 80 guys in green coats. They marched up into the high alps, ordered to guard a mountain pass against the Italian army. There was just one small problem. The Italians never showed up. Not a single shot was fired, not a single enemy was ever spotted, so instead of fighting they turned the war into a six-week camping trip. They every afternoon they roasted sausages, played cards in the grass, and drank cold beer in the mountain sun. An Austrian liaison officer sent to watch them thought they were the greatest squad on planet earth. When the war finally ended, the squad packed up their camp to Marchome. The Austrian officer asked if you could tag along, he said, sure, why not? So 80 men marched out, and 81 men marched back into the capital. That's an official casualty rate of negative 1.2%. And right after, Lichtenstein abolished its army forever, because you can't improve on perfection.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 6.2,
+      "text": " He marched 80 soldiers into a war, suffered zero casualties, and came back with 81, because",
+      "tokens": [
+        50364,
+        634,
+        43565,
+        4688,
+        8892,
+        666,
+        257,
+        1516,
+        11,
+        12770,
+        4018,
+        35628,
+        11,
+        293,
+        1361,
+        646,
+        365,
+        30827,
+        11,
+        570,
+        50678
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " He",
+          "start": 0.0,
+          "end": 0.16,
+          "probability": 0.8363009691238403
+        },
+        {
+          "word": " marched",
+          "start": 0.16,
+          "end": 0.44,
+          "probability": 0.9895081520080566
+        },
+        {
+          "word": " 80",
+          "start": 0.44,
+          "end": 0.74,
+          "probability": 0.9116289615631104
+        },
+        {
+          "word": " soldiers",
+          "start": 0.74,
+          "end": 1.2,
+          "probability": 0.9849792122840881
+        },
+        {
+          "word": " into",
+          "start": 1.2,
+          "end": 1.56,
+          "probability": 0.9894779324531555
+        },
+        {
+          "word": " a",
+          "start": 1.56,
+          "end": 1.72,
+          "probability": 0.9921782612800598
+        },
+        {
+          "word": " war,",
+          "start": 1.72,
+          "end": 2.0,
+          "probability": 0.9928816556930542
+        },
+        {
+          "word": " suffered",
+          "start": 2.46,
+          "end": 2.62,
+          "probability": 0.9866114854812622
+        },
+        {
+          "word": " zero",
+          "start": 2.62,
+          "end": 3.1,
+          "probability": 0.933265745639801
+        },
+        {
+          "word": " casualties,",
+          "start": 3.1,
+          "end": 3.64,
+          "probability": 0.9979438185691833
+        },
+        {
+          "word": " and",
+          "start": 4.12,
+          "end": 4.2,
+          "probability": 0.9947270750999451
+        },
+        {
+          "word": " came",
+          "start": 4.2,
+          "end": 4.36,
+          "probability": 0.9943904280662537
+        },
+        {
+          "word": " back",
+          "start": 4.36,
+          "end": 4.62,
+          "probability": 0.9974935054779053
+        },
+        {
+          "word": " with",
+          "start": 4.62,
+          "end": 4.84,
+          "probability": 0.9744666814804077
+        },
+        {
+          "word": " 81,",
+          "start": 4.84,
+          "end": 5.22,
+          "probability": 0.9517079591751099
+        },
+        {
+          "word": " because",
+          "start": 5.92,
+          "end": 6.2,
+          "probability": 0.9925597906112671
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 6.2,
+      "end": 7.06,
+      "text": " they made a friend.",
+      "tokens": [
+        50678,
+        436,
+        1027,
+        257,
+        1277,
+        13,
+        50788
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " they",
+          "start": 6.2,
+          "end": 6.46,
+          "probability": 0.9949809908866882
+        },
+        {
+          "word": " made",
+          "start": 6.46,
+          "end": 6.78,
+          "probability": 0.9476410746574402
+        },
+        {
+          "word": " a",
+          "start": 6.78,
+          "end": 6.88,
+          "probability": 0.9973633885383606
+        },
+        {
+          "word": " friend.",
+          "start": 6.88,
+          "end": 7.06,
+          "probability": 0.8839696049690247
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 8.219999999999994,
+      "end": 13.72,
+      "text": " In 1866, the tiny country of Lichtenstein was ordered to send an army to war, so the",
+      "tokens": [
+        50788,
+        682,
+        2443,
+        15237,
+        11,
+        264,
+        5870,
+        1941,
+        295,
+        441,
+        24681,
+        9089,
+        390,
+        8866,
+        281,
+        2845,
+        364,
+        7267,
+        281,
+        1516,
+        11,
+        370,
+        264,
+        51049
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " In",
+          "start": 8.219999999999994,
+          "end": 8.739999999999997,
+          "probability": 0.9839341044425964
+        },
+        {
+          "word": " 1866,",
+          "start": 8.739999999999997,
+          "end": 9.26,
+          "probability": 0.9808763861656189
+        },
+        {
+          "word": " the",
+          "start": 9.26,
+          "end": 9.56,
+          "probability": 0.9902929067611694
+        },
+        {
+          "word": " tiny",
+          "start": 9.56,
+          "end": 9.92,
+          "probability": 0.9405393004417419
+        },
+        {
+          "word": " country",
+          "start": 9.92,
+          "end": 10.3,
+          "probability": 0.9864591360092163
+        },
+        {
+          "word": " of",
+          "start": 10.3,
+          "end": 10.46,
+          "probability": 0.9984222650527954
+        },
+        {
+          "word": " Lichtenstein",
+          "start": 10.46,
+          "end": 10.9,
+          "probability": 0.7702079812685648
+        },
+        {
+          "word": " was",
+          "start": 10.9,
+          "end": 11.14,
+          "probability": 0.9848424196243286
+        },
+        {
+          "word": " ordered",
+          "start": 11.14,
+          "end": 11.44,
+          "probability": 0.9743518233299255
+        },
+        {
+          "word": " to",
+          "start": 11.44,
+          "end": 11.6,
+          "probability": 0.9868879914283752
+        },
+        {
+          "word": " send",
+          "start": 11.6,
+          "end": 11.74,
+          "probability": 0.9974496960639954
+        },
+        {
+          "word": " an",
+          "start": 11.74,
+          "end": 11.88,
+          "probability": 0.9957631826400757
+        },
+        {
+          "word": " army",
+          "start": 11.88,
+          "end": 12.16,
+          "probability": 0.9648494720458984
+        },
+        {
+          "word": " to",
+          "start": 12.16,
+          "end": 12.34,
+          "probability": 0.996856689453125
+        },
+        {
+          "word": " war,",
+          "start": 12.34,
+          "end": 12.68,
+          "probability": 0.9953824877738953
+        },
+        {
+          "word": " so",
+          "start": 13.2,
+          "end": 13.52,
+          "probability": 0.9923707246780396
+        },
+        {
+          "word": " the",
+          "start": 13.52,
+          "end": 13.72,
+          "probability": 0.97564697265625
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 13.72,
+      "end": 18.48,
+      "text": " prince gathered their entire national defense force, literally 80 guys in green coats.",
+      "tokens": [
+        51049,
+        16467,
+        13032,
+        641,
+        2302,
+        4048,
+        7654,
+        3464,
+        11,
+        3736,
+        4688,
+        1074,
+        294,
+        3092,
+        30036,
+        13,
+        51343
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " prince",
+          "start": 13.72,
+          "end": 13.96,
+          "probability": 0.4591580331325531
+        },
+        {
+          "word": " gathered",
+          "start": 13.96,
+          "end": 14.4,
+          "probability": 0.9977268576622009
+        },
+        {
+          "word": " their",
+          "start": 14.4,
+          "end": 14.64,
+          "probability": 0.9905835390090942
+        },
+        {
+          "word": " entire",
+          "start": 14.64,
+          "end": 15.12,
+          "probability": 0.9964074492454529
+        },
+        {
+          "word": " national",
+          "start": 15.12,
+          "end": 15.6,
+          "probability": 0.7503491640090942
+        },
+        {
+          "word": " defense",
+          "start": 15.6,
+          "end": 15.92,
+          "probability": 0.8901157975196838
+        },
+        {
+          "word": " force,",
+          "start": 15.92,
+          "end": 16.24,
+          "probability": 0.9906244874000549
+        },
+        {
+          "word": " literally",
+          "start": 16.94,
+          "end": 17.2,
+          "probability": 0.9966762065887451
+        },
+        {
+          "word": " 80",
+          "start": 17.2,
+          "end": 17.6,
+          "probability": 0.9750733971595764
+        },
+        {
+          "word": " guys",
+          "start": 17.6,
+          "end": 17.88,
+          "probability": 0.9415858387947083
+        },
+        {
+          "word": " in",
+          "start": 17.88,
+          "end": 18.08,
+          "probability": 0.8820181488990784
+        },
+        {
+          "word": " green",
+          "start": 18.08,
+          "end": 18.24,
+          "probability": 0.9036283493041992
+        },
+        {
+          "word": " coats.",
+          "start": 18.24,
+          "end": 18.48,
+          "probability": 0.801548182964325
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 19.22,
+      "end": 22.88,
+      "text": " They marched up into the high alps, ordered to guard a mountain pass against the Italian",
+      "tokens": [
+        51343,
+        814,
+        43565,
+        493,
+        666,
+        264,
+        1090,
+        419,
+        1878,
+        11,
+        8866,
+        281,
+        6290,
+        257,
+        6937,
+        1320,
+        1970,
+        264,
+        10003,
+        51512
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " They",
+          "start": 19.22,
+          "end": 19.6,
+          "probability": 0.9878331422805786
+        },
+        {
+          "word": " marched",
+          "start": 19.6,
+          "end": 19.86,
+          "probability": 0.9989041090011597
+        },
+        {
+          "word": " up",
+          "start": 19.86,
+          "end": 20.0,
+          "probability": 0.982311487197876
+        },
+        {
+          "word": " into",
+          "start": 20.0,
+          "end": 20.16,
+          "probability": 0.9854220151901245
+        },
+        {
+          "word": " the",
+          "start": 20.16,
+          "end": 20.28,
+          "probability": 0.9830478429794312
+        },
+        {
+          "word": " high",
+          "start": 20.28,
+          "end": 20.42,
+          "probability": 0.9269948601722717
+        },
+        {
+          "word": " alps,",
+          "start": 20.42,
+          "end": 20.82,
+          "probability": 0.8033701777458191
+        },
+        {
+          "word": " ordered",
+          "start": 21.16,
+          "end": 21.34,
+          "probability": 0.99024498462677
+        },
+        {
+          "word": " to",
+          "start": 21.34,
+          "end": 21.52,
+          "probability": 0.9932476282119751
+        },
+        {
+          "word": " guard",
+          "start": 21.52,
+          "end": 21.62,
+          "probability": 0.9964978694915771
+        },
+        {
+          "word": " a",
+          "start": 21.62,
+          "end": 21.76,
+          "probability": 0.9946944117546082
+        },
+        {
+          "word": " mountain",
+          "start": 21.76,
+          "end": 21.96,
+          "probability": 0.9958361387252808
+        },
+        {
+          "word": " pass",
+          "start": 21.96,
+          "end": 22.2,
+          "probability": 0.9916222095489502
+        },
+        {
+          "word": " against",
+          "start": 22.2,
+          "end": 22.52,
+          "probability": 0.9916244149208069
+        },
+        {
+          "word": " the",
+          "start": 22.52,
+          "end": 22.66,
+          "probability": 0.9926849603652954
+        },
+        {
+          "word": " Italian",
+          "start": 22.66,
+          "end": 22.88,
+          "probability": 0.993285059928894
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 22.88,
+      "end": 23.2,
+      "text": " army.",
+      "tokens": [
+        51512,
+        7267,
+        13,
+        51562
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " army.",
+          "start": 22.88,
+          "end": 23.2,
+          "probability": 0.9353432059288025
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 0,
+      "start": 23.84,
+      "end": 25.2,
+      "text": " There was just one small problem.",
+      "tokens": [
+        51562,
+        821,
+        390,
+        445,
+        472,
+        1359,
+        1154,
+        13,
+        51665
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " There",
+          "start": 23.84,
+          "end": 24.22,
+          "probability": 0.9815316200256348
+        },
+        {
+          "word": " was",
+          "start": 24.22,
+          "end": 24.3,
+          "probability": 0.8847364187240601
+        },
+        {
+          "word": " just",
+          "start": 24.3,
+          "end": 24.4,
+          "probability": 0.9801068305969238
+        },
+        {
+          "word": " one",
+          "start": 24.4,
+          "end": 24.54,
+          "probability": 0.9931249618530273
+        },
+        {
+          "word": " small",
+          "start": 24.54,
+          "end": 24.8,
+          "probability": 0.9968411922454834
+        },
+        {
+          "word": " problem.",
+          "start": 24.8,
+          "end": 25.2,
+          "probability": 0.998522937297821
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 0,
+      "start": 25.88,
+      "end": 26.92,
+      "text": " The Italians never showed up.",
+      "tokens": [
+        51665,
+        440,
+        43620,
+        1128,
+        4712,
+        493,
+        13,
+        51758
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.19262899671282088,
+      "compression_ratio": 1.6014492753623188,
+      "no_speech_prob": 0.001193055184558034,
+      "words": [
+        {
+          "word": " The",
+          "start": 25.88,
+          "end": 26.04,
+          "probability": 0.9686284065246582
+        },
+        {
+          "word": " Italians",
+          "start": 26.04,
+          "end": 26.3,
+          "probability": 0.9894511103630066
+        },
+        {
+          "word": " never",
+          "start": 26.3,
+          "end": 26.56,
+          "probability": 0.9972938895225525
+        },
+        {
+          "word": " showed",
+          "start": 26.56,
+          "end": 26.74,
+          "probability": 0.9977217316627502
+        },
+        {
+          "word": " up.",
+          "start": 26.74,
+          "end": 26.92,
+          "probability": 0.9996306896209717
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 2692,
+      "start": 27.419999999999998,
+      "end": 32.32,
+      "text": " Not a single shot was fired, not a single enemy was ever spotted, so instead of fighting",
+      "tokens": [
+        50411,
+        1726,
+        257,
+        2167,
+        3347,
+        390,
+        11777,
+        11,
+        406,
+        257,
+        2167,
+        5945,
+        390,
+        1562,
+        21010,
+        11,
+        370,
+        2602,
+        295,
+        5237,
+        50637
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " Not",
+          "start": 27.419999999999998,
+          "end": 27.86,
+          "probability": 0.590103030204773
+        },
+        {
+          "word": " a",
+          "start": 27.86,
+          "end": 27.94,
+          "probability": 0.9909539818763733
+        },
+        {
+          "word": " single",
+          "start": 27.94,
+          "end": 28.08,
+          "probability": 0.9956672191619873
+        },
+        {
+          "word": " shot",
+          "start": 28.08,
+          "end": 28.28,
+          "probability": 0.9943944215774536
+        },
+        {
+          "word": " was",
+          "start": 28.28,
+          "end": 28.46,
+          "probability": 0.9893743395805359
+        },
+        {
+          "word": " fired,",
+          "start": 28.46,
+          "end": 28.78,
+          "probability": 0.9988139867782593
+        },
+        {
+          "word": " not",
+          "start": 29.34,
+          "end": 29.42,
+          "probability": 0.948237419128418
+        },
+        {
+          "word": " a",
+          "start": 29.42,
+          "end": 29.5,
+          "probability": 0.9928019046783447
+        },
+        {
+          "word": " single",
+          "start": 29.5,
+          "end": 29.68,
+          "probability": 0.996494472026825
+        },
+        {
+          "word": " enemy",
+          "start": 29.68,
+          "end": 29.98,
+          "probability": 0.9693269729614258
+        },
+        {
+          "word": " was",
+          "start": 29.98,
+          "end": 30.2,
+          "probability": 0.994903564453125
+        },
+        {
+          "word": " ever",
+          "start": 30.2,
+          "end": 30.32,
+          "probability": 0.9050259590148926
+        },
+        {
+          "word": " spotted,",
+          "start": 30.32,
+          "end": 30.76,
+          "probability": 0.9931120276451111
+        },
+        {
+          "word": " so",
+          "start": 31.14,
+          "end": 31.68,
+          "probability": 0.9803100228309631
+        },
+        {
+          "word": " instead",
+          "start": 31.68,
+          "end": 31.92,
+          "probability": 0.9841331243515015
+        },
+        {
+          "word": " of",
+          "start": 31.92,
+          "end": 32.04,
+          "probability": 0.9457180500030518
+        },
+        {
+          "word": " fighting",
+          "start": 32.04,
+          "end": 32.32,
+          "probability": 0.995725154876709
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 2692,
+      "start": 32.32,
+      "end": 34.62,
+      "text": " they turned the war into a six-week camping trip.",
+      "tokens": [
+        50637,
+        436,
+        3574,
+        264,
+        1516,
+        666,
+        257,
+        2309,
+        12,
+        23188,
+        19470,
+        4931,
+        13,
+        50763
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " they",
+          "start": 32.32,
+          "end": 32.56,
+          "probability": 0.5493900179862976
+        },
+        {
+          "word": " turned",
+          "start": 32.56,
+          "end": 32.76,
+          "probability": 0.9272432923316956
+        },
+        {
+          "word": " the",
+          "start": 32.76,
+          "end": 32.94,
+          "probability": 0.9934983253479004
+        },
+        {
+          "word": " war",
+          "start": 32.94,
+          "end": 33.12,
+          "probability": 0.9659239649772644
+        },
+        {
+          "word": " into",
+          "start": 33.12,
+          "end": 33.36,
+          "probability": 0.9507619738578796
+        },
+        {
+          "word": " a",
+          "start": 33.36,
+          "end": 33.54,
+          "probability": 0.9926732182502747
+        },
+        {
+          "word": " six",
+          "start": 33.54,
+          "end": 33.76,
+          "probability": 0.8445307016372681
+        },
+        {
+          "word": "-week",
+          "start": 33.76,
+          "end": 33.98,
+          "probability": 0.8021664321422577
+        },
+        {
+          "word": " camping",
+          "start": 33.98,
+          "end": 34.3,
+          "probability": 0.9652363061904907
+        },
+        {
+          "word": " trip.",
+          "start": 34.3,
+          "end": 34.62,
+          "probability": 0.9958409667015076
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 2692,
+      "start": 35.12,
+      "end": 39.86,
+      "text": " They every afternoon they roasted sausages, played cards in the grass, and drank cold beer",
+      "tokens": [
+        50763,
+        814,
+        633,
+        6499,
+        436,
+        24766,
+        41157,
+        11,
+        3737,
+        5632,
+        294,
+        264,
+        8054,
+        11,
+        293,
+        21011,
+        3554,
+        8795,
+        51013
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " They",
+          "start": 35.12,
+          "end": 35.44,
+          "probability": 0.8356213569641113
+        },
+        {
+          "word": " every",
+          "start": 35.44,
+          "end": 35.56,
+          "probability": 0.2662684917449951
+        },
+        {
+          "word": " afternoon",
+          "start": 35.56,
+          "end": 35.94,
+          "probability": 0.9851847887039185
+        },
+        {
+          "word": " they",
+          "start": 35.94,
+          "end": 36.14,
+          "probability": 0.6805986762046814
+        },
+        {
+          "word": " roasted",
+          "start": 36.14,
+          "end": 36.36,
+          "probability": 0.7646986246109009
+        },
+        {
+          "word": " sausages,",
+          "start": 36.36,
+          "end": 36.88,
+          "probability": 0.9860782623291016
+        },
+        {
+          "word": " played",
+          "start": 37.5,
+          "end": 37.68,
+          "probability": 0.9770902395248413
+        },
+        {
+          "word": " cards",
+          "start": 37.68,
+          "end": 37.96,
+          "probability": 0.9912248253822327
+        },
+        {
+          "word": " in",
+          "start": 37.96,
+          "end": 38.18,
+          "probability": 0.9946925044059753
+        },
+        {
+          "word": " the",
+          "start": 38.18,
+          "end": 38.28,
+          "probability": 0.9935157299041748
+        },
+        {
+          "word": " grass,",
+          "start": 38.28,
+          "end": 38.54,
+          "probability": 0.993510901927948
+        },
+        {
+          "word": " and",
+          "start": 39.1,
+          "end": 39.18,
+          "probability": 0.9548201560974121
+        },
+        {
+          "word": " drank",
+          "start": 39.18,
+          "end": 39.32,
+          "probability": 0.9318602681159973
+        },
+        {
+          "word": " cold",
+          "start": 39.32,
+          "end": 39.66,
+          "probability": 0.9750364422798157
+        },
+        {
+          "word": " beer",
+          "start": 39.66,
+          "end": 39.86,
+          "probability": 0.9987493753433228
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 2692,
+      "start": 39.86,
+      "end": 40.58,
+      "text": " in the mountain sun.",
+      "tokens": [
+        51013,
+        294,
+        264,
+        6937,
+        3295,
+        13,
+        51109
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " in",
+          "start": 39.86,
+          "end": 40.06,
+          "probability": 0.9797802567481995
+        },
+        {
+          "word": " the",
+          "start": 40.06,
+          "end": 40.12,
+          "probability": 0.9930310845375061
+        },
+        {
+          "word": " mountain",
+          "start": 40.12,
+          "end": 40.3,
+          "probability": 0.7923355102539062
+        },
+        {
+          "word": " sun.",
+          "start": 40.3,
+          "end": 40.58,
+          "probability": 0.9122501611709595
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 2692,
+      "start": 41.72,
+      "end": 45.4,
+      "text": " An Austrian liaison officer sent to watch them thought they were the greatest squad on",
+      "tokens": [
+        51109,
+        1107,
+        41507,
+        49431,
+        8456,
+        2279,
+        281,
+        1159,
+        552,
+        1194,
+        436,
+        645,
+        264,
+        6636,
+        15310,
+        322,
+        51288
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " An",
+          "start": 41.72,
+          "end": 41.86,
+          "probability": 0.6695055365562439
+        },
+        {
+          "word": " Austrian",
+          "start": 41.86,
+          "end": 42.18,
+          "probability": 0.9430932402610779
+        },
+        {
+          "word": " liaison",
+          "start": 42.18,
+          "end": 42.54,
+          "probability": 0.9715416431427002
+        },
+        {
+          "word": " officer",
+          "start": 42.54,
+          "end": 42.96,
+          "probability": 0.9944334626197815
+        },
+        {
+          "word": " sent",
+          "start": 42.96,
+          "end": 43.24,
+          "probability": 0.9765176773071289
+        },
+        {
+          "word": " to",
+          "start": 43.24,
+          "end": 43.38,
+          "probability": 0.9782834053039551
+        },
+        {
+          "word": " watch",
+          "start": 43.38,
+          "end": 43.64,
+          "probability": 0.996921718120575
+        },
+        {
+          "word": " them",
+          "start": 43.64,
+          "end": 43.86,
+          "probability": 0.9951785802841187
+        },
+        {
+          "word": " thought",
+          "start": 43.86,
+          "end": 44.02,
+          "probability": 0.9407489895820618
+        },
+        {
+          "word": " they",
+          "start": 44.02,
+          "end": 44.18,
+          "probability": 0.9878288507461548
+        },
+        {
+          "word": " were",
+          "start": 44.18,
+          "end": 44.26,
+          "probability": 0.993230938911438
+        },
+        {
+          "word": " the",
+          "start": 44.26,
+          "end": 44.38,
+          "probability": 0.9796894788742065
+        },
+        {
+          "word": " greatest",
+          "start": 44.38,
+          "end": 44.86,
+          "probability": 0.9718688130378723
+        },
+        {
+          "word": " squad",
+          "start": 44.86,
+          "end": 45.26,
+          "probability": 0.7070446610450745
+        },
+        {
+          "word": " on",
+          "start": 45.26,
+          "end": 45.4,
+          "probability": 0.9902348518371582
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 2692,
+      "start": 45.4,
+      "end": 46.08,
+      "text": " planet earth.",
+      "tokens": [
+        51288,
+        5054,
+        4120,
+        13,
+        51383
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " planet",
+          "start": 45.4,
+          "end": 45.68,
+          "probability": 0.9715577960014343
+        },
+        {
+          "word": " earth.",
+          "start": 45.68,
+          "end": 46.08,
+          "probability": 0.3418228030204773
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 2692,
+      "start": 46.86,
+      "end": 50.14,
+      "text": " When the war finally ended, the squad packed up their camp to Marchome.",
+      "tokens": [
+        51383,
+        1133,
+        264,
+        1516,
+        2721,
+        4590,
+        11,
+        264,
+        15310,
+        13265,
+        493,
+        641,
+        2255,
+        281,
+        6129,
+        423,
+        13,
+        51569
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " When",
+          "start": 46.86,
+          "end": 47.3,
+          "probability": 0.9742351770401001
+        },
+        {
+          "word": " the",
+          "start": 47.3,
+          "end": 47.4,
+          "probability": 0.9983389377593994
+        },
+        {
+          "word": " war",
+          "start": 47.4,
+          "end": 47.5,
+          "probability": 0.9893532991409302
+        },
+        {
+          "word": " finally",
+          "start": 47.5,
+          "end": 47.76,
+          "probability": 0.9941362142562866
+        },
+        {
+          "word": " ended,",
+          "start": 47.76,
+          "end": 48.08,
+          "probability": 0.9983705878257751
+        },
+        {
+          "word": " the",
+          "start": 48.5,
+          "end": 48.7,
+          "probability": 0.996823787689209
+        },
+        {
+          "word": " squad",
+          "start": 48.7,
+          "end": 48.94,
+          "probability": 0.9966365098953247
+        },
+        {
+          "word": " packed",
+          "start": 48.94,
+          "end": 49.22,
+          "probability": 0.9779035449028015
+        },
+        {
+          "word": " up",
+          "start": 49.22,
+          "end": 49.34,
+          "probability": 0.9824224710464478
+        },
+        {
+          "word": " their",
+          "start": 49.34,
+          "end": 49.46,
+          "probability": 0.9830050468444824
+        },
+        {
+          "word": " camp",
+          "start": 49.46,
+          "end": 49.66,
+          "probability": 0.9929078817367554
+        },
+        {
+          "word": " to",
+          "start": 49.66,
+          "end": 49.82,
+          "probability": 0.9530770778656006
+        },
+        {
+          "word": " Marchome.",
+          "start": 49.82,
+          "end": 50.14,
+          "probability": 0.48433904349803925
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 2692,
+      "start": 50.86,
+      "end": 54.56,
+      "text": " The Austrian officer asked if you could tag along, he said, sure, why not?",
+      "tokens": [
+        51569,
+        440,
+        41507,
+        8456,
+        2351,
+        498,
+        291,
+        727,
+        6162,
+        2051,
+        11,
+        415,
+        848,
+        11,
+        988,
+        11,
+        983,
+        406,
+        30,
+        51795
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.23519390385325362,
+      "compression_ratio": 1.711340206185567,
+      "no_speech_prob": 0.017491154372692108,
+      "words": [
+        {
+          "word": " The",
+          "start": 50.86,
+          "end": 51.04,
+          "probability": 0.9924375414848328
+        },
+        {
+          "word": " Austrian",
+          "start": 51.04,
+          "end": 51.32,
+          "probability": 0.9949532151222229
+        },
+        {
+          "word": " officer",
+          "start": 51.32,
+          "end": 51.66,
+          "probability": 0.9864726066589355
+        },
+        {
+          "word": " asked",
+          "start": 51.66,
+          "end": 51.92,
+          "probability": 0.9816493391990662
+        },
+        {
+          "word": " if",
+          "start": 51.92,
+          "end": 52.06,
+          "probability": 0.9887563586235046
+        },
+        {
+          "word": " you",
+          "start": 52.06,
+          "end": 52.14,
+          "probability": 0.9536654353141785
+        },
+        {
+          "word": " could",
+          "start": 52.14,
+          "end": 52.22,
+          "probability": 0.9592993855476379
+        },
+        {
+          "word": " tag",
+          "start": 52.22,
+          "end": 52.38,
+          "probability": 0.8612781763076782
+        },
+        {
+          "word": " along,",
+          "start": 52.38,
+          "end": 52.7,
+          "probability": 0.969420850276947
+        },
+        {
+          "word": " he",
+          "start": 53.4,
+          "end": 53.72,
+          "probability": 0.5563279986381531
+        },
+        {
+          "word": " said,",
+          "start": 53.72,
+          "end": 53.86,
+          "probability": 0.9913638830184937
+        },
+        {
+          "word": " sure,",
+          "start": 54.04,
+          "end": 54.28,
+          "probability": 0.0893656462430954
+        },
+        {
+          "word": " why",
+          "start": 54.38,
+          "end": 54.44,
+          "probability": 0.977439284324646
+        },
+        {
+          "word": " not?",
+          "start": 54.44,
+          "end": 54.56,
+          "probability": 0.9989377856254578
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 5456,
+      "start": 55.56,
+      "end": 59.46,
+      "text": " So 80 men marched out, and 81 men marched back into the capital.",
+      "tokens": [
+        50414,
+        407,
+        4688,
+        1706,
+        43565,
+        484,
+        11,
+        293,
+        30827,
+        1706,
+        43565,
+        646,
+        666,
+        264,
+        4238,
+        13,
+        50673
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24855281566751414,
+      "compression_ratio": 1.3459119496855345,
+      "no_speech_prob": 0.09738804399967194,
+      "words": [
+        {
+          "word": " So",
+          "start": 55.26,
+          "end": 55.58,
+          "probability": 0.5093581676483154
+        },
+        {
+          "word": " 80",
+          "start": 55.58,
+          "end": 55.84,
+          "probability": 0.7996691465377808
+        },
+        {
+          "word": " men",
+          "start": 55.84,
+          "end": 56.06,
+          "probability": 0.9690229892730713
+        },
+        {
+          "word": " marched",
+          "start": 56.06,
+          "end": 56.38,
+          "probability": 0.9953352808952332
+        },
+        {
+          "word": " out,",
+          "start": 56.38,
+          "end": 56.62,
+          "probability": 0.997367799282074
+        },
+        {
+          "word": " and",
+          "start": 57.1,
+          "end": 57.34,
+          "probability": 0.9735525846481323
+        },
+        {
+          "word": " 81",
+          "start": 57.34,
+          "end": 57.76,
+          "probability": 0.9809653162956238
+        },
+        {
+          "word": " men",
+          "start": 57.76,
+          "end": 58.3,
+          "probability": 0.983623206615448
+        },
+        {
+          "word": " marched",
+          "start": 58.3,
+          "end": 58.66,
+          "probability": 0.9968565702438354
+        },
+        {
+          "word": " back",
+          "start": 58.66,
+          "end": 58.84,
+          "probability": 0.9928389191627502
+        },
+        {
+          "word": " into",
+          "start": 58.84,
+          "end": 59.02,
+          "probability": 0.9888054132461548
+        },
+        {
+          "word": " the",
+          "start": 59.02,
+          "end": 59.12,
+          "probability": 0.9931163191795349
+        },
+        {
+          "word": " capital.",
+          "start": 59.12,
+          "end": 59.46,
+          "probability": 0.825423002243042
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "seek": 5456,
+      "start": 60.74,
+      "end": 63.76,
+      "text": " That's an official casualty rate of negative 1.2%.",
+      "tokens": [
+        50673,
+        663,
+        311,
+        364,
+        4783,
+        13052,
+        874,
+        3314,
+        295,
+        3671,
+        502,
+        13,
+        17,
+        6856,
+        50861
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24855281566751414,
+      "compression_ratio": 1.3459119496855345,
+      "no_speech_prob": 0.09738804399967194,
+      "words": [
+        {
+          "word": " That's",
+          "start": 60.44,
+          "end": 60.76,
+          "probability": 0.9763073921203613
+        },
+        {
+          "word": " an",
+          "start": 60.76,
+          "end": 60.82,
+          "probability": 0.9924334287643433
+        },
+        {
+          "word": " official",
+          "start": 60.82,
+          "end": 61.12,
+          "probability": 0.987565815448761
+        },
+        {
+          "word": " casualty",
+          "start": 61.12,
+          "end": 61.66,
+          "probability": 0.9767779409885406
+        },
+        {
+          "word": " rate",
+          "start": 61.66,
+          "end": 61.82,
+          "probability": 0.9977298378944397
+        },
+        {
+          "word": " of",
+          "start": 61.82,
+          "end": 61.98,
+          "probability": 0.9967280626296997
+        },
+        {
+          "word": " negative",
+          "start": 61.98,
+          "end": 62.24,
+          "probability": 0.30503755807876587
+        },
+        {
+          "word": " 1",
+          "start": 62.24,
+          "end": 62.58,
+          "probability": 0.9792914986610413
+        },
+        {
+          "word": ".2%.",
+          "start": 62.58,
+          "end": 63.76,
+          "probability": 0.8172869483629862
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "seek": 5456,
+      "start": 63.76,
+      "end": 68.6,
+      "text": " And right after, Lichtenstein abolished its army forever, because you can't improve",
+      "tokens": [
+        50861,
+        400,
+        558,
+        934,
+        11,
+        441,
+        24681,
+        9089,
+        23183,
+        4729,
+        1080,
+        7267,
+        5680,
+        11,
+        570,
+        291,
+        393,
+        380,
+        3470,
+        51067
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24855281566751414,
+      "compression_ratio": 1.3459119496855345,
+      "no_speech_prob": 0.09738804399967194,
+      "words": [
+        {
+          "word": " And",
+          "start": 63.76,
+          "end": 64.5,
+          "probability": 0.8905780911445618
+        },
+        {
+          "word": " right",
+          "start": 64.5,
+          "end": 64.64,
+          "probability": 0.9840493202209473
+        },
+        {
+          "word": " after,",
+          "start": 64.64,
+          "end": 65.04,
+          "probability": 0.99779212474823
+        },
+        {
+          "word": " Lichtenstein",
+          "start": 65.38,
+          "end": 65.74,
+          "probability": 0.803511917591095
+        },
+        {
+          "word": " abolished",
+          "start": 65.74,
+          "end": 66.12,
+          "probability": 0.7680805325508118
+        },
+        {
+          "word": " its",
+          "start": 66.12,
+          "end": 66.3,
+          "probability": 0.9377961158752441
+        },
+        {
+          "word": " army",
+          "start": 66.3,
+          "end": 66.48,
+          "probability": 0.8756962418556213
+        },
+        {
+          "word": " forever,",
+          "start": 66.48,
+          "end": 66.86,
+          "probability": 0.9897112846374512
+        },
+        {
+          "word": " because",
+          "start": 67.16,
+          "end": 67.54,
+          "probability": 0.9898974895477295
+        },
+        {
+          "word": " you",
+          "start": 67.54,
+          "end": 68.28,
+          "probability": 0.8650007843971252
+        },
+        {
+          "word": " can't",
+          "start": 68.28,
+          "end": 68.44,
+          "probability": 0.9490027129650116
+        },
+        {
+          "word": " improve",
+          "start": 68.44,
+          "end": 68.6,
+          "probability": 0.9411417245864868
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "seek": 5456,
+      "start": 68.6,
+      "end": 69.06,
+      "text": " on perfection.",
+      "tokens": [
+        51067,
+        322,
+        19708,
+        13,
+        51117
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.24855281566751414,
+      "compression_ratio": 1.3459119496855345,
+      "no_speech_prob": 0.09738804399967194,
+      "words": [
+        {
+          "word": " on",
+          "start": 68.6,
+          "end": 68.76,
+          "probability": 0.9974295496940613
+        },
+        {
+          "word": " perfection.",
+          "start": 68.76,
+          "end": 69.06,
+          "probability": 0.9952465891838074
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

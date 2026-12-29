@@ -253,7 +253,7 @@ export const SpeedyShort: React.FC = () => {
   if (!kit) return null;
 
   return (
-    <AbsoluteFill style={{ background: "#1c142c" }}>
+    <AbsoluteFill style={{ background: "#e8f4fd" }}>
       <ThreeCanvas
         width={1080}
         height={1920}

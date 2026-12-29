@@ -1,0 +1,142 @@
+[
+  {
+    "line": 1,
+    "id": "S1",
+    "section": "THE HOOK",
+    "text": "He told the military to bolt heavy steel armor onto the parts of the airplane with zero bullet holes.",
+    "start": 0.0,
+    "end": 5.064,
+    "dur": 5.064,
+    "pause": 0.5
+  },
+  {
+    "line": 2,
+    "id": "S2",
+    "section": "THE MOCKING SKEPTIC",
+    "text": "You see, World War Two bombers are returning to base shredded like Swiss cheese, and the generals are in a panic.",
+    "start": 5.564,
+    "end": 11.324,
+    "dur": 5.76,
+    "pause": 0.5
+  },
+  {
+    "line": 3,
+    "id": "S3",
+    "section": "THE MOCKING SKEPTIC",
+    "text": "The head commander points at a bomber with wings and fuselage covered in bullet holes and yells, \"Are you blind? We need armor right where they're shooting them!\"",
+    "start": 11.824,
+    "end": 19.84,
+    "dur": 8.016,
+    "pause": 0.5
+  },
+  {
+    "line": 4,
+    "id": "S4",
+    "section": "THE ESCALATION",
+    "text": "But the engineers can't armor the whole plane, or it'll be too heavy to get off the ground.",
+    "start": 20.34,
+    "end": 24.924,
+    "dur": 4.584,
+    "pause": 0.5
+  },
+  {
+    "line": 5,
+    "id": "S5",
+    "section": "THE ESCALATION",
+    "text": "So the generals order steel plates welded straight over the bullet clusters on the wings and tail.",
+    "start": 25.424,
+    "end": 30.128,
+    "dur": 4.704,
+    "pause": 0.5
+  },
+  {
+    "line": 6,
+    "id": "S6",
+    "section": "THE ESCALATION",
+    "text": "The rival crews laugh at him as they fly back out to combat, convinced they've built an invincible flying fortress.",
+    "start": 30.628,
+    "end": 36.388,
+    "dur": 5.76,
+    "pause": 0.5
+  },
+  {
+    "line": 7,
+    "id": "S7",
+    "section": "THE DISASTER & PIVOT",
+    "text": "But the next week, the losses double. Planes keep vanishing over the ocean.",
+    "start": 36.888,
+    "end": 41.688,
+    "dur": 4.8,
+    "pause": 0.5
+  },
+  {
+    "line": 8,
+    "id": "S8",
+    "section": "THE DISASTER & PIVOT",
+    "text": "The commander grabs him by the jacket, demanding to know why the armored planes are dropping out of the sky.",
+    "start": 42.188,
+    "end": 47.348,
+    "dur": 5.16,
+    "pause": 0.5
+  },
+  {
+    "line": 9,
+    "id": "S9",
+    "section": "THE DISASTER & PIVOT",
+    "text": "That's when he grabs a piece of chalk.",
+    "start": 47.848,
+    "end": 50.224,
+    "dur": 2.376,
+    "pause": 0.5
+  },
+  {
+    "line": 10,
+    "id": "S10",
+    "section": "THE ANALOGY & MECHANISM",
+    "text": "You see, imagine walking through a hospital ward after a battle.",
+    "start": 50.724,
+    "end": 54.564,
+    "dur": 3.84,
+    "pause": 0.5
+  },
+  {
+    "line": 11,
+    "id": "S11",
+    "section": "THE ANALOGY & MECHANISM",
+    "text": "Every wounded soldier has been shot in the arms and legs. Do you conclude that nobody gets shot in the heart? No. The men shot in the heart never made it to the hospital.",
+    "start": 55.064,
+    "end": 65.144,
+    "dur": 10.08,
+    "pause": 0.5
+  },
+  {
+    "line": 12,
+    "id": "S12",
+    "section": "THE IRONIC PAYOFF",
+    "text": "The bombers with bullet holes in their wings were the ones surviving.",
+    "start": 65.644,
+    "end": 69.004,
+    "dur": 3.36,
+    "pause": 0.5
+  },
+  {
+    "line": 13,
+    "id": "S13",
+    "section": "THE IRONIC PAYOFF",
+    "text": "The missing holes in the engine were on the planes sitting at the bottom of the English Channel.",
+    "start": 69.504,
+    "end": 73.584,
+    "dur": 4.08,
+    "pause": 0.5
+  },
+  {
+    "line": 14,
+    "id": "S14",
+    "section": "THE IRONIC PAYOFF",
+    "text": "So they armored the clean spots, and the planes started coming home.",
+    "start": 74.084,
+    "end": 77.828,
+    "dur": 3.744,
+    "pause": 0.8
+  }
+]

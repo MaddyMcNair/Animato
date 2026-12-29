@@ -1,0 +1,13 @@
+Summary Measurements:
+p1: Mean=0.044, Median=0.039, Min=0.000, Max=0.192
+p10: Mean=0.206, Median=0.224, Min=0.082, Max=0.349
+p50: Mean=0.532, Median=0.608, Min=0.192, Max=0.678
+p90: Mean=0.739, Median=0.757, Min=0.357, Max=0.953
+p99: Mean=0.963, Median=0.969, Min=0.741, Max=1.000
+contrast: Mean=0.208, Median=0.207, Min=0.120, Max=0.273
+mean_sat: Mean=0.396, Median=0.393, Min=0.210, Max=0.539
+sat_p50: Mean=0.374, Median=0.384, Min=0.157, Max=0.541
+shad_hue: Mean=118.182, Median=98.000, Min=22.000, Max=278.000
+lit_hue: Mean=57.467, Median=48.000, Min=22.000, Max=300.000
+sharpness_ratio: Mean=0.554, Median=0.689, Min=0.003, Max=2.963
+char_h_pct: Mean=22.164, Median=23.229, Min=9.688, Max=45.104

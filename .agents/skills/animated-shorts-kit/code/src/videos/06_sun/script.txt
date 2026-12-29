@@ -1,0 +1,29 @@
+[hook_tan] If the Sun vanished right now, you'd keep tanning for eight minutes.
+[beach_imagine] Imagine you're lying on a beach, and the Sun just disappears.
+[poof_gone] Poof. Gone.
+[dont_notice] And you don't notice.
+[sky_bright] The sky stays bright.
+[sea_sparkles] The sea sparkles.
+[sunscreen_guy] Some guy two umbrellas down is still putting on sunscreen, for a Sun that isn't there.
+[sunlight_speed] You see, sunlight takes eight minutes and twenty seconds to reach Earth.
+[eight_mins_ago] So everything you're seeing right now left the Sun eight minutes ago.
+[weird_part] But here's the weird part.
+[gravity_speed] Gravity travels at the same speed.
+[empty_orbit] So the Earth keeps going around the spot where the Sun used to be, like nothing happened.
+[planet_enjoying] For eight whole minutes, the entire planet is enjoying a Sun that's already gone.
+[two_things] Then two things happen at once.
+[light_cuts] The light cuts out.
+[earth_lets_go] And the Earth lets go.
+[no_sunset] No sunset.
+[total_darkness] Just total darkness.
+[moon_black] The Moon goes black too, because it only shines by reflecting the Sun.
+[stars_left] Only the stars are left.
+[earth_shoots] And the Earth shoots off in a straight line at thirty kilometers per second, like a ball when you let go of the string.
+[week_freezing] Within a week, the average temperature is below freezing.
+[ponds_freeze] Small ponds freeze solid in days.
+[year_seventy_three] By the end of the first year, it's around minus seventy-three Celsius.
+[oceans_question] But the oceans?
+[ice_blanket] Only the surface freezes, and that ice works like a blanket, keeping the deep water liquid for hundreds of thousands of years.
+[vent_bacteria] And bacteria around deep-sea vents don't need the Sun at all.
+[be_honest] So be honest.
+[eight_minutes_choice] What would you do with your eight minutes?

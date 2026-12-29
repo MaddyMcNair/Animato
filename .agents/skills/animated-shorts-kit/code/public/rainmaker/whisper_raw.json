@@ -1,0 +1,1753 @@
+{
+  "text": " In 1916, San Diego was in the middle of a brutal bone dry drought. Their reservoirs were completely empty, their crops were dying, and the city council was desperate. Enter Charles Hatfield, a sewing machine salesman who claimed he had a secret chemical formula that could pull rain from the sky. He marched into City Hall with a simple deal. Pay me $10,000 when I fill your giant marina reservoir to the brim. The city signed the contract, and Hatfield built a 20-foot wooden tower in the mountains, boiling mysterious toxic chemicals into the clouds. At first, the town's vote laughed at him, but then the sky turned pitch-black. It didn't just rain, it poured for 29 straight days without stopping. Rivers overflowed, bridges were washed away, and the lower Ote Dam cracked wide open, unleashing a wall of water. Downtown San Diego was completely submerged, and citizens were literally rowing wooden boats down the streets past floating cars. When the sun finally came out, Hatfield proudly strolled into City Hall to collect his $10,000 paycheck, but the mayor handed him a $3.5 million lawsuit for all the flood damage. And Hatfield ran for his life.",
+  "segments": [
+    {
+      "id": 0,
+      "seek": 0,
+      "start": 0.0,
+      "end": 5.0,
+      "text": " In 1916, San Diego was in the middle of a brutal bone dry drought.",
+      "tokens": [
+        50364,
+        682,
+        1294,
+        6866,
+        11,
+        5271,
+        16377,
+        390,
+        294,
+        264,
+        2808,
+        295,
+        257,
+        17878,
+        9026,
+        4016,
+        22900,
+        13,
+        50646
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15954395475841704,
+      "compression_ratio": 1.4963503649635037,
+      "no_speech_prob": 0.0021638202015310526,
+      "words": [
+        {
+          "word": " In",
+          "start": 0.0,
+          "end": 0.1,
+          "probability": 0.8609334230422974
+        },
+        {
+          "word": " 1916,",
+          "start": 0.1,
+          "end": 1.12,
+          "probability": 0.959534615278244
+        },
+        {
+          "word": " San",
+          "start": 1.36,
+          "end": 1.46,
+          "probability": 0.8948883414268494
+        },
+        {
+          "word": " Diego",
+          "start": 1.46,
+          "end": 1.74,
+          "probability": 0.9973351359367371
+        },
+        {
+          "word": " was",
+          "start": 1.74,
+          "end": 2.08,
+          "probability": 0.995357096195221
+        },
+        {
+          "word": " in",
+          "start": 2.08,
+          "end": 2.22,
+          "probability": 0.9894852042198181
+        },
+        {
+          "word": " the",
+          "start": 2.22,
+          "end": 2.34,
+          "probability": 0.9960166811943054
+        },
+        {
+          "word": " middle",
+          "start": 2.34,
+          "end": 2.6,
+          "probability": 0.9988983869552612
+        },
+        {
+          "word": " of",
+          "start": 2.6,
+          "end": 2.78,
+          "probability": 0.9966446161270142
+        },
+        {
+          "word": " a",
+          "start": 2.78,
+          "end": 2.88,
+          "probability": 0.9861728549003601
+        },
+        {
+          "word": " brutal",
+          "start": 2.88,
+          "end": 3.4,
+          "probability": 0.9865346550941467
+        },
+        {
+          "word": " bone",
+          "start": 3.4,
+          "end": 4.08,
+          "probability": 0.5781689882278442
+        },
+        {
+          "word": " dry",
+          "start": 4.08,
+          "end": 4.6,
+          "probability": 0.4363214075565338
+        },
+        {
+          "word": " drought.",
+          "start": 4.6,
+          "end": 5.0,
+          "probability": 0.9784667491912842
+        }
+      ]
+    },
+    {
+      "id": 1,
+      "seek": 0,
+      "start": 5.52,
+      "end": 11.24,
+      "text": " Their reservoirs were completely empty, their crops were dying, and the city council was desperate.",
+      "tokens": [
+        50646,
+        6710,
+        26316,
+        82,
+        645,
+        2584,
+        6707,
+        11,
+        641,
+        16829,
+        645,
+        8639,
+        11,
+        293,
+        264,
+        2307,
+        9209,
+        390,
+        17601,
+        13,
+        50978
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15954395475841704,
+      "compression_ratio": 1.4963503649635037,
+      "no_speech_prob": 0.0021638202015310526,
+      "words": [
+        {
+          "word": " Their",
+          "start": 5.52,
+          "end": 5.78,
+          "probability": 0.9763497710227966
+        },
+        {
+          "word": " reservoirs",
+          "start": 5.78,
+          "end": 6.74,
+          "probability": 0.9892302453517914
+        },
+        {
+          "word": " were",
+          "start": 6.74,
+          "end": 6.88,
+          "probability": 0.9954959154129028
+        },
+        {
+          "word": " completely",
+          "start": 6.88,
+          "end": 7.36,
+          "probability": 0.9546855688095093
+        },
+        {
+          "word": " empty,",
+          "start": 7.36,
+          "end": 7.78,
+          "probability": 0.999032735824585
+        },
+        {
+          "word": " their",
+          "start": 8.04,
+          "end": 8.16,
+          "probability": 0.975064754486084
+        },
+        {
+          "word": " crops",
+          "start": 8.16,
+          "end": 8.46,
+          "probability": 0.998082160949707
+        },
+        {
+          "word": " were",
+          "start": 8.46,
+          "end": 8.74,
+          "probability": 0.9990060925483704
+        },
+        {
+          "word": " dying,",
+          "start": 8.74,
+          "end": 9.02,
+          "probability": 0.9799317717552185
+        },
+        {
+          "word": " and",
+          "start": 9.52,
+          "end": 9.7,
+          "probability": 0.9971355199813843
+        },
+        {
+          "word": " the",
+          "start": 9.7,
+          "end": 9.82,
+          "probability": 0.990911066532135
+        },
+        {
+          "word": " city",
+          "start": 9.82,
+          "end": 9.98,
+          "probability": 0.6318785548210144
+        },
+        {
+          "word": " council",
+          "start": 9.98,
+          "end": 10.32,
+          "probability": 0.9818998575210571
+        },
+        {
+          "word": " was",
+          "start": 10.32,
+          "end": 10.64,
+          "probability": 0.9966111779212952
+        },
+        {
+          "word": " desperate.",
+          "start": 10.64,
+          "end": 11.24,
+          "probability": 0.9928966164588928
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "seek": 0,
+      "start": 12.22,
+      "end": 17.52,
+      "text": " Enter Charles Hatfield, a sewing machine salesman who claimed he had a secret chemical formula",
+      "tokens": [
+        50978,
+        10399,
+        10523,
+        15867,
+        7610,
+        11,
+        257,
+        19311,
+        3479,
+        5763,
+        1601,
+        567,
+        12941,
+        415,
+        632,
+        257,
+        4054,
+        7313,
+        8513,
+        51262
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15954395475841704,
+      "compression_ratio": 1.4963503649635037,
+      "no_speech_prob": 0.0021638202015310526,
+      "words": [
+        {
+          "word": " Enter",
+          "start": 12.22,
+          "end": 12.48,
+          "probability": 0.9867632985115051
+        },
+        {
+          "word": " Charles",
+          "start": 12.48,
+          "end": 13.08,
+          "probability": 0.9631780982017517
+        },
+        {
+          "word": " Hatfield,",
+          "start": 13.08,
+          "end": 13.58,
+          "probability": 0.9085801541805267
+        },
+        {
+          "word": " a",
+          "start": 14.06,
+          "end": 14.14,
+          "probability": 0.9971092343330383
+        },
+        {
+          "word": " sewing",
+          "start": 14.14,
+          "end": 14.34,
+          "probability": 0.9030391573905945
+        },
+        {
+          "word": " machine",
+          "start": 14.34,
+          "end": 14.58,
+          "probability": 0.9570915699005127
+        },
+        {
+          "word": " salesman",
+          "start": 14.58,
+          "end": 15.02,
+          "probability": 0.9790496230125427
+        },
+        {
+          "word": " who",
+          "start": 15.02,
+          "end": 15.16,
+          "probability": 0.9688436985015869
+        },
+        {
+          "word": " claimed",
+          "start": 15.16,
+          "end": 15.56,
+          "probability": 0.9964159727096558
+        },
+        {
+          "word": " he",
+          "start": 15.56,
+          "end": 15.66,
+          "probability": 0.996025800704956
+        },
+        {
+          "word": " had",
+          "start": 15.66,
+          "end": 15.9,
+          "probability": 0.9980674386024475
+        },
+        {
+          "word": " a",
+          "start": 15.9,
+          "end": 16.06,
+          "probability": 0.9864194989204407
+        },
+        {
+          "word": " secret",
+          "start": 16.06,
+          "end": 16.46,
+          "probability": 0.991547167301178
+        },
+        {
+          "word": " chemical",
+          "start": 16.46,
+          "end": 16.88,
+          "probability": 0.9833483099937439
+        },
+        {
+          "word": " formula",
+          "start": 16.88,
+          "end": 17.52,
+          "probability": 0.99928879737854
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "seek": 0,
+      "start": 17.52,
+      "end": 19.46,
+      "text": " that could pull rain from the sky.",
+      "tokens": [
+        51262,
+        300,
+        727,
+        2235,
+        4830,
+        490,
+        264,
+        5443,
+        13,
+        51390
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15954395475841704,
+      "compression_ratio": 1.4963503649635037,
+      "no_speech_prob": 0.0021638202015310526,
+      "words": [
+        {
+          "word": " that",
+          "start": 17.52,
+          "end": 18.02,
+          "probability": 0.984031081199646
+        },
+        {
+          "word": " could",
+          "start": 18.02,
+          "end": 18.14,
+          "probability": 0.9963954091072083
+        },
+        {
+          "word": " pull",
+          "start": 18.14,
+          "end": 18.38,
+          "probability": 0.9860221147537231
+        },
+        {
+          "word": " rain",
+          "start": 18.38,
+          "end": 18.72,
+          "probability": 0.9777187705039978
+        },
+        {
+          "word": " from",
+          "start": 18.72,
+          "end": 19.04,
+          "probability": 0.9987319111824036
+        },
+        {
+          "word": " the",
+          "start": 19.04,
+          "end": 19.18,
+          "probability": 0.9982086420059204
+        },
+        {
+          "word": " sky.",
+          "start": 19.18,
+          "end": 19.46,
+          "probability": 0.9989619255065918
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "seek": 0,
+      "start": 20.38,
+      "end": 22.22,
+      "text": " He marched into City Hall with a simple deal.",
+      "tokens": [
+        51390,
+        634,
+        43565,
+        666,
+        4392,
+        5434,
+        365,
+        257,
+        2199,
+        2028,
+        13,
+        51520
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15954395475841704,
+      "compression_ratio": 1.4963503649635037,
+      "no_speech_prob": 0.0021638202015310526,
+      "words": [
+        {
+          "word": " He",
+          "start": 20.38,
+          "end": 20.6,
+          "probability": 0.991754412651062
+        },
+        {
+          "word": " marched",
+          "start": 20.6,
+          "end": 20.78,
+          "probability": 0.9945569038391113
+        },
+        {
+          "word": " into",
+          "start": 20.78,
+          "end": 21.0,
+          "probability": 0.9919639825820923
+        },
+        {
+          "word": " City",
+          "start": 21.0,
+          "end": 21.22,
+          "probability": 0.6684063673019409
+        },
+        {
+          "word": " Hall",
+          "start": 21.22,
+          "end": 21.44,
+          "probability": 0.981532871723175
+        },
+        {
+          "word": " with",
+          "start": 21.44,
+          "end": 21.64,
+          "probability": 0.994307816028595
+        },
+        {
+          "word": " a",
+          "start": 21.64,
+          "end": 21.72,
+          "probability": 0.9966940879821777
+        },
+        {
+          "word": " simple",
+          "start": 21.72,
+          "end": 21.96,
+          "probability": 0.9968223571777344
+        },
+        {
+          "word": " deal.",
+          "start": 21.96,
+          "end": 22.22,
+          "probability": 0.9958226680755615
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "seek": 0,
+      "start": 23.06,
+      "end": 27.18,
+      "text": " Pay me $10,000 when I fill your giant marina reservoir to the brim.",
+      "tokens": [
+        51520,
+        11431,
+        385,
+        1848,
+        3279,
+        11,
+        1360,
+        562,
+        286,
+        2836,
+        428,
+        7410,
+        1849,
+        1426,
+        26316,
+        281,
+        264,
+        738,
+        332,
+        13,
+        51772
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.15954395475841704,
+      "compression_ratio": 1.4963503649635037,
+      "no_speech_prob": 0.0021638202015310526,
+      "words": [
+        {
+          "word": " Pay",
+          "start": 23.06,
+          "end": 23.22,
+          "probability": 0.8872121572494507
+        },
+        {
+          "word": " me",
+          "start": 23.22,
+          "end": 23.34,
+          "probability": 0.9883031249046326
+        },
+        {
+          "word": " $10",
+          "start": 23.34,
+          "end": 23.68,
+          "probability": 0.9124847650527954
+        },
+        {
+          "word": ",000",
+          "start": 23.68,
+          "end": 24.32,
+          "probability": 0.996295690536499
+        },
+        {
+          "word": " when",
+          "start": 24.32,
+          "end": 24.58,
+          "probability": 0.8801078200340271
+        },
+        {
+          "word": " I",
+          "start": 24.58,
+          "end": 24.7,
+          "probability": 0.9954712390899658
+        },
+        {
+          "word": " fill",
+          "start": 24.7,
+          "end": 24.86,
+          "probability": 0.703370213508606
+        },
+        {
+          "word": " your",
+          "start": 24.86,
+          "end": 25.04,
+          "probability": 0.9910678267478943
+        },
+        {
+          "word": " giant",
+          "start": 25.04,
+          "end": 25.42,
+          "probability": 0.9502686858177185
+        },
+        {
+          "word": " marina",
+          "start": 25.42,
+          "end": 25.82,
+          "probability": 0.6709439158439636
+        },
+        {
+          "word": " reservoir",
+          "start": 25.82,
+          "end": 26.26,
+          "probability": 0.814450740814209
+        },
+        {
+          "word": " to",
+          "start": 26.26,
+          "end": 26.66,
+          "probability": 0.9836079478263855
+        },
+        {
+          "word": " the",
+          "start": 26.66,
+          "end": 26.8,
+          "probability": 0.9910781979560852
+        },
+        {
+          "word": " brim.",
+          "start": 26.8,
+          "end": 27.18,
+          "probability": 0.9443924427032471
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "seek": 2718,
+      "start": 28.06,
+      "end": 32.4,
+      "text": " The city signed the contract, and Hatfield built a 20-foot wooden tower in the mountains,",
+      "tokens": [
+        50408,
+        440,
+        2307,
+        8175,
+        264,
+        4364,
+        11,
+        293,
+        15867,
+        7610,
+        3094,
+        257,
+        945,
+        12,
+        13498,
+        14744,
+        10567,
+        294,
+        264,
+        10233,
+        11,
+        50642
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20128027906695617,
+      "compression_ratio": 1.47985347985348,
+      "no_speech_prob": 0.0004768698418047279,
+      "words": [
+        {
+          "word": " The",
+          "start": 27.939999999999998,
+          "end": 28.22,
+          "probability": 0.650361180305481
+        },
+        {
+          "word": " city",
+          "start": 28.22,
+          "end": 28.4,
+          "probability": 0.9746598601341248
+        },
+        {
+          "word": " signed",
+          "start": 28.4,
+          "end": 28.66,
+          "probability": 0.9500370621681213
+        },
+        {
+          "word": " the",
+          "start": 28.66,
+          "end": 28.78,
+          "probability": 0.9873993396759033
+        },
+        {
+          "word": " contract,",
+          "start": 28.78,
+          "end": 29.18,
+          "probability": 0.9977746605873108
+        },
+        {
+          "word": " and",
+          "start": 29.7,
+          "end": 29.76,
+          "probability": 0.9933698177337646
+        },
+        {
+          "word": " Hatfield",
+          "start": 29.76,
+          "end": 30.04,
+          "probability": 0.780876636505127
+        },
+        {
+          "word": " built",
+          "start": 30.04,
+          "end": 30.34,
+          "probability": 0.9718194007873535
+        },
+        {
+          "word": " a",
+          "start": 30.34,
+          "end": 30.48,
+          "probability": 0.9920310974121094
+        },
+        {
+          "word": " 20",
+          "start": 30.48,
+          "end": 30.84,
+          "probability": 0.8080897331237793
+        },
+        {
+          "word": "-foot",
+          "start": 30.84,
+          "end": 31.16,
+          "probability": 0.9027905464172363
+        },
+        {
+          "word": " wooden",
+          "start": 31.16,
+          "end": 31.5,
+          "probability": 0.9464262127876282
+        },
+        {
+          "word": " tower",
+          "start": 31.5,
+          "end": 31.84,
+          "probability": 0.9975765347480774
+        },
+        {
+          "word": " in",
+          "start": 31.84,
+          "end": 32.04,
+          "probability": 0.9901612997055054
+        },
+        {
+          "word": " the",
+          "start": 32.04,
+          "end": 32.1,
+          "probability": 0.9973032474517822
+        },
+        {
+          "word": " mountains,",
+          "start": 32.1,
+          "end": 32.4,
+          "probability": 0.9868826270103455
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "seek": 2718,
+      "start": 32.92,
+      "end": 35.66,
+      "text": " boiling mysterious toxic chemicals into the clouds.",
+      "tokens": [
+        50642,
+        16208,
+        13831,
+        12786,
+        16152,
+        666,
+        264,
+        12193,
+        13,
+        50832
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20128027906695617,
+      "compression_ratio": 1.47985347985348,
+      "no_speech_prob": 0.0004768698418047279,
+      "words": [
+        {
+          "word": " boiling",
+          "start": 32.92,
+          "end": 33.14,
+          "probability": 0.8304610252380371
+        },
+        {
+          "word": " mysterious",
+          "start": 33.14,
+          "end": 33.84,
+          "probability": 0.9756507277488708
+        },
+        {
+          "word": " toxic",
+          "start": 33.84,
+          "end": 34.44,
+          "probability": 0.7862353920936584
+        },
+        {
+          "word": " chemicals",
+          "start": 34.44,
+          "end": 34.88,
+          "probability": 0.9944420456886292
+        },
+        {
+          "word": " into",
+          "start": 34.88,
+          "end": 35.2,
+          "probability": 0.9863520860671997
+        },
+        {
+          "word": " the",
+          "start": 35.2,
+          "end": 35.38,
+          "probability": 0.9858226180076599
+        },
+        {
+          "word": " clouds.",
+          "start": 35.38,
+          "end": 35.66,
+          "probability": 0.996572732925415
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "seek": 2718,
+      "start": 36.54,
+      "end": 40.38,
+      "text": " At first, the town's vote laughed at him, but then the sky turned pitch-black.",
+      "tokens": [
+        50832,
+        1711,
+        700,
+        11,
+        264,
+        3954,
+        311,
+        4740,
+        20881,
+        412,
+        796,
+        11,
+        457,
+        550,
+        264,
+        5443,
+        3574,
+        7293,
+        12,
+        36141,
+        13,
+        51074
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20128027906695617,
+      "compression_ratio": 1.47985347985348,
+      "no_speech_prob": 0.0004768698418047279,
+      "words": [
+        {
+          "word": " At",
+          "start": 36.54,
+          "end": 36.72,
+          "probability": 0.988881528377533
+        },
+        {
+          "word": " first,",
+          "start": 36.72,
+          "end": 36.9,
+          "probability": 0.997368335723877
+        },
+        {
+          "word": " the",
+          "start": 37.02,
+          "end": 37.08,
+          "probability": 0.9970906972885132
+        },
+        {
+          "word": " town's",
+          "start": 37.08,
+          "end": 37.34,
+          "probability": 0.5603581070899963
+        },
+        {
+          "word": " vote",
+          "start": 37.34,
+          "end": 37.46,
+          "probability": 0.3804689049720764
+        },
+        {
+          "word": " laughed",
+          "start": 37.46,
+          "end": 37.94,
+          "probability": 0.9055978655815125
+        },
+        {
+          "word": " at",
+          "start": 37.94,
+          "end": 38.2,
+          "probability": 0.9975130558013916
+        },
+        {
+          "word": " him,",
+          "start": 38.2,
+          "end": 38.38,
+          "probability": 0.7477378845214844
+        },
+        {
+          "word": " but",
+          "start": 38.78,
+          "end": 39.0,
+          "probability": 0.9927204847335815
+        },
+        {
+          "word": " then",
+          "start": 39.0,
+          "end": 39.14,
+          "probability": 0.9833574891090393
+        },
+        {
+          "word": " the",
+          "start": 39.14,
+          "end": 39.24,
+          "probability": 0.994181215763092
+        },
+        {
+          "word": " sky",
+          "start": 39.24,
+          "end": 39.48,
+          "probability": 0.9982150793075562
+        },
+        {
+          "word": " turned",
+          "start": 39.48,
+          "end": 39.78,
+          "probability": 0.99660325050354
+        },
+        {
+          "word": " pitch",
+          "start": 39.78,
+          "end": 40.12,
+          "probability": 0.9909508228302002
+        },
+        {
+          "word": "-black.",
+          "start": 40.12,
+          "end": 40.38,
+          "probability": 0.6161119639873505
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "seek": 2718,
+      "start": 40.98,
+      "end": 45.76,
+      "text": " It didn't just rain, it poured for 29 straight days without stopping.",
+      "tokens": [
+        51074,
+        467,
+        994,
+        380,
+        445,
+        4830,
+        11,
+        309,
+        23270,
+        337,
+        9413,
+        2997,
+        1708,
+        1553,
+        12767,
+        13,
+        51346
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20128027906695617,
+      "compression_ratio": 1.47985347985348,
+      "no_speech_prob": 0.0004768698418047279,
+      "words": [
+        {
+          "word": " It",
+          "start": 40.98,
+          "end": 41.54,
+          "probability": 0.9932116270065308
+        },
+        {
+          "word": " didn't",
+          "start": 41.54,
+          "end": 41.7,
+          "probability": 0.9910527169704437
+        },
+        {
+          "word": " just",
+          "start": 41.7,
+          "end": 41.9,
+          "probability": 0.982597291469574
+        },
+        {
+          "word": " rain,",
+          "start": 41.9,
+          "end": 42.18,
+          "probability": 0.9881752729415894
+        },
+        {
+          "word": " it",
+          "start": 42.7,
+          "end": 42.84,
+          "probability": 0.9746063947677612
+        },
+        {
+          "word": " poured",
+          "start": 42.84,
+          "end": 43.1,
+          "probability": 0.9904476404190063
+        },
+        {
+          "word": " for",
+          "start": 43.1,
+          "end": 43.3,
+          "probability": 0.9981098175048828
+        },
+        {
+          "word": " 29",
+          "start": 43.3,
+          "end": 43.82,
+          "probability": 0.9296192526817322
+        },
+        {
+          "word": " straight",
+          "start": 43.82,
+          "end": 44.36,
+          "probability": 0.9731791615486145
+        },
+        {
+          "word": " days",
+          "start": 44.36,
+          "end": 44.66,
+          "probability": 0.9760872721672058
+        },
+        {
+          "word": " without",
+          "start": 44.66,
+          "end": 45.08,
+          "probability": 0.9866900444030762
+        },
+        {
+          "word": " stopping.",
+          "start": 45.08,
+          "end": 45.76,
+          "probability": 0.9974682331085205
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "seek": 2718,
+      "start": 46.84,
+      "end": 52.3,
+      "text": " Rivers overflowed, bridges were washed away, and the lower Ote Dam cracked wide open,",
+      "tokens": [
+        51346,
+        36646,
+        37772,
+        292,
+        11,
+        21114,
+        645,
+        16300,
+        1314,
+        11,
+        293,
+        264,
+        3126,
+        422,
+        975,
+        5885,
+        25140,
+        4874,
+        1269,
+        11,
+        51622
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20128027906695617,
+      "compression_ratio": 1.47985347985348,
+      "no_speech_prob": 0.0004768698418047279,
+      "words": [
+        {
+          "word": " Rivers",
+          "start": 46.84,
+          "end": 47.12,
+          "probability": 0.8698347210884094
+        },
+        {
+          "word": " overflowed,",
+          "start": 47.12,
+          "end": 47.94,
+          "probability": 0.9780500829219818
+        },
+        {
+          "word": " bridges",
+          "start": 48.2,
+          "end": 48.44,
+          "probability": 0.9977204203605652
+        },
+        {
+          "word": " were",
+          "start": 48.44,
+          "end": 48.68,
+          "probability": 0.9922671914100647
+        },
+        {
+          "word": " washed",
+          "start": 48.68,
+          "end": 49.0,
+          "probability": 0.9963467717170715
+        },
+        {
+          "word": " away,",
+          "start": 49.0,
+          "end": 49.28,
+          "probability": 0.9994909763336182
+        },
+        {
+          "word": " and",
+          "start": 49.54,
+          "end": 49.78,
+          "probability": 0.9976789355278015
+        },
+        {
+          "word": " the",
+          "start": 49.78,
+          "end": 49.9,
+          "probability": 0.9964070916175842
+        },
+        {
+          "word": " lower",
+          "start": 49.9,
+          "end": 50.22,
+          "probability": 0.9860219359397888
+        },
+        {
+          "word": " Ote",
+          "start": 50.22,
+          "end": 50.56,
+          "probability": 0.4220250993967056
+        },
+        {
+          "word": " Dam",
+          "start": 50.56,
+          "end": 50.92,
+          "probability": 0.6160494089126587
+        },
+        {
+          "word": " cracked",
+          "start": 50.92,
+          "end": 51.36,
+          "probability": 0.9590498805046082
+        },
+        {
+          "word": " wide",
+          "start": 51.36,
+          "end": 51.86,
+          "probability": 0.9797648191452026
+        },
+        {
+          "word": " open,",
+          "start": 51.86,
+          "end": 52.3,
+          "probability": 0.9656811952590942
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "seek": 2718,
+      "start": 52.5,
+      "end": 53.82,
+      "text": " unleashing a wall of water.",
+      "tokens": [
+        51622,
+        25272,
+        11077,
+        257,
+        2929,
+        295,
+        1281,
+        13,
+        51736
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20128027906695617,
+      "compression_ratio": 1.47985347985348,
+      "no_speech_prob": 0.0004768698418047279,
+      "words": [
+        {
+          "word": " unleashing",
+          "start": 52.5,
+          "end": 52.7,
+          "probability": 0.9913340210914612
+        },
+        {
+          "word": " a",
+          "start": 52.7,
+          "end": 52.9,
+          "probability": 0.996227502822876
+        },
+        {
+          "word": " wall",
+          "start": 52.9,
+          "end": 53.22,
+          "probability": 0.9921483993530273
+        },
+        {
+          "word": " of",
+          "start": 53.22,
+          "end": 53.48,
+          "probability": 0.9984002709388733
+        },
+        {
+          "word": " water.",
+          "start": 53.48,
+          "end": 53.82,
+          "probability": 0.9996242523193359
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "seek": 5382,
+      "start": 54.62,
+      "end": 59.58,
+      "text": " Downtown San Diego was completely submerged, and citizens were literally rowing wooden boats",
+      "tokens": [
+        50404,
+        49255,
+        5271,
+        16377,
+        390,
+        2584,
+        46985,
+        11,
+        293,
+        7180,
+        645,
+        3736,
+        5386,
+        278,
+        14744,
+        17772,
+        50660
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20508159499570547,
+      "compression_ratio": 1.4487179487179487,
+      "no_speech_prob": 0.0006198670016601682,
+      "words": [
+        {
+          "word": " Downtown",
+          "start": 54.62,
+          "end": 55.0,
+          "probability": 0.36107322573661804
+        },
+        {
+          "word": " San",
+          "start": 55.0,
+          "end": 55.28,
+          "probability": 0.9553123116493225
+        },
+        {
+          "word": " Diego",
+          "start": 55.28,
+          "end": 55.52,
+          "probability": 0.9983548521995544
+        },
+        {
+          "word": " was",
+          "start": 55.52,
+          "end": 55.78,
+          "probability": 0.9587783813476562
+        },
+        {
+          "word": " completely",
+          "start": 55.78,
+          "end": 56.38,
+          "probability": 0.9810724258422852
+        },
+        {
+          "word": " submerged,",
+          "start": 56.38,
+          "end": 57.02,
+          "probability": 0.9902812242507935
+        },
+        {
+          "word": " and",
+          "start": 57.42,
+          "end": 57.48,
+          "probability": 0.9951390027999878
+        },
+        {
+          "word": " citizens",
+          "start": 57.48,
+          "end": 57.8,
+          "probability": 0.9766886830329895
+        },
+        {
+          "word": " were",
+          "start": 57.8,
+          "end": 58.04,
+          "probability": 0.9800839424133301
+        },
+        {
+          "word": " literally",
+          "start": 58.04,
+          "end": 58.38,
+          "probability": 0.9900122880935669
+        },
+        {
+          "word": " rowing",
+          "start": 58.38,
+          "end": 58.88,
+          "probability": 0.9792160093784332
+        },
+        {
+          "word": " wooden",
+          "start": 58.88,
+          "end": 59.2,
+          "probability": 0.9906734824180603
+        },
+        {
+          "word": " boats",
+          "start": 59.2,
+          "end": 59.58,
+          "probability": 0.9818160533905029
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "seek": 5382,
+      "start": 59.58,
+      "end": 61.44,
+      "text": " down the streets past floating cars.",
+      "tokens": [
+        50660,
+        760,
+        264,
+        8481,
+        1791,
+        12607,
+        5163,
+        13,
+        50794
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20508159499570547,
+      "compression_ratio": 1.4487179487179487,
+      "no_speech_prob": 0.0006198670016601682,
+      "words": [
+        {
+          "word": " down",
+          "start": 59.58,
+          "end": 59.92,
+          "probability": 0.9917193651199341
+        },
+        {
+          "word": " the",
+          "start": 59.92,
+          "end": 60.08,
+          "probability": 0.9956656098365784
+        },
+        {
+          "word": " streets",
+          "start": 60.08,
+          "end": 60.36,
+          "probability": 0.9466689825057983
+        },
+        {
+          "word": " past",
+          "start": 60.36,
+          "end": 60.68,
+          "probability": 0.9563247561454773
+        },
+        {
+          "word": " floating",
+          "start": 60.68,
+          "end": 61.02,
+          "probability": 0.9752277731895447
+        },
+        {
+          "word": " cars.",
+          "start": 61.02,
+          "end": 61.44,
+          "probability": 0.9945751428604126
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "seek": 5382,
+      "start": 62.16,
+      "end": 68.12,
+      "text": " When the sun finally came out, Hatfield proudly strolled into City Hall to collect his $10,000 paycheck,",
+      "tokens": [
+        50794,
+        1133,
+        264,
+        3295,
+        2721,
+        1361,
+        484,
+        11,
+        15867,
+        7610,
+        33522,
+        8959,
+        5929,
+        666,
+        4392,
+        5434,
+        281,
+        2500,
+        702,
+        1848,
+        3279,
+        11,
+        1360,
+        35639,
+        11,
+        51120
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20508159499570547,
+      "compression_ratio": 1.4487179487179487,
+      "no_speech_prob": 0.0006198670016601682,
+      "words": [
+        {
+          "word": " When",
+          "start": 62.16,
+          "end": 62.68,
+          "probability": 0.9964141845703125
+        },
+        {
+          "word": " the",
+          "start": 62.68,
+          "end": 62.78,
+          "probability": 0.995498538017273
+        },
+        {
+          "word": " sun",
+          "start": 62.78,
+          "end": 63.0,
+          "probability": 0.7945120930671692
+        },
+        {
+          "word": " finally",
+          "start": 63.0,
+          "end": 63.4,
+          "probability": 0.9960152506828308
+        },
+        {
+          "word": " came",
+          "start": 63.4,
+          "end": 63.6,
+          "probability": 0.9956680536270142
+        },
+        {
+          "word": " out,",
+          "start": 63.6,
+          "end": 63.86,
+          "probability": 0.9971610307693481
+        },
+        {
+          "word": " Hatfield",
+          "start": 64.44,
+          "end": 64.7,
+          "probability": 0.793991357088089
+        },
+        {
+          "word": " proudly",
+          "start": 64.7,
+          "end": 65.38,
+          "probability": 0.9846504330635071
+        },
+        {
+          "word": " strolled",
+          "start": 65.38,
+          "end": 65.8,
+          "probability": 0.7026171535253525
+        },
+        {
+          "word": " into",
+          "start": 65.8,
+          "end": 65.9,
+          "probability": 0.9513185620307922
+        },
+        {
+          "word": " City",
+          "start": 65.9,
+          "end": 66.18,
+          "probability": 0.7505455613136292
+        },
+        {
+          "word": " Hall",
+          "start": 66.18,
+          "end": 66.36,
+          "probability": 0.9818156957626343
+        },
+        {
+          "word": " to",
+          "start": 66.36,
+          "end": 66.58,
+          "probability": 0.9949734210968018
+        },
+        {
+          "word": " collect",
+          "start": 66.58,
+          "end": 66.78,
+          "probability": 0.9994334578514099
+        },
+        {
+          "word": " his",
+          "start": 66.78,
+          "end": 67.0,
+          "probability": 0.994793713092804
+        },
+        {
+          "word": " $10",
+          "start": 67.0,
+          "end": 67.22,
+          "probability": 0.9083765149116516
+        },
+        {
+          "word": ",000",
+          "start": 67.22,
+          "end": 67.62,
+          "probability": 0.9953349828720093
+        },
+        {
+          "word": " paycheck,",
+          "start": 67.62,
+          "end": 68.12,
+          "probability": 0.9641197323799133
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "seek": 5382,
+      "start": 68.64,
+      "end": 73.28,
+      "text": " but the mayor handed him a $3.5 million lawsuit for all the flood damage.",
+      "tokens": [
+        51120,
+        457,
+        264,
+        10120,
+        16013,
+        796,
+        257,
+        1848,
+        18,
+        13,
+        20,
+        2459,
+        22504,
+        337,
+        439,
+        264,
+        10481,
+        4344,
+        13,
+        51366
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20508159499570547,
+      "compression_ratio": 1.4487179487179487,
+      "no_speech_prob": 0.0006198670016601682,
+      "words": [
+        {
+          "word": " but",
+          "start": 68.64,
+          "end": 69.1,
+          "probability": 0.9945646524429321
+        },
+        {
+          "word": " the",
+          "start": 69.1,
+          "end": 69.22,
+          "probability": 0.9817458391189575
+        },
+        {
+          "word": " mayor",
+          "start": 69.22,
+          "end": 69.4,
+          "probability": 0.7161557078361511
+        },
+        {
+          "word": " handed",
+          "start": 69.4,
+          "end": 69.64,
+          "probability": 0.9967472553253174
+        },
+        {
+          "word": " him",
+          "start": 69.64,
+          "end": 69.84,
+          "probability": 0.9747775197029114
+        },
+        {
+          "word": " a",
+          "start": 69.84,
+          "end": 69.92,
+          "probability": 0.9816420078277588
+        },
+        {
+          "word": " $3",
+          "start": 69.92,
+          "end": 70.24,
+          "probability": 0.9676470160484314
+        },
+        {
+          "word": ".5",
+          "start": 70.24,
+          "end": 70.94,
+          "probability": 0.9914402067661285
+        },
+        {
+          "word": " million",
+          "start": 70.94,
+          "end": 71.22,
+          "probability": 0.8134011626243591
+        },
+        {
+          "word": " lawsuit",
+          "start": 71.22,
+          "end": 71.96,
+          "probability": 0.9571658372879028
+        },
+        {
+          "word": " for",
+          "start": 71.96,
+          "end": 72.24,
+          "probability": 0.994314968585968
+        },
+        {
+          "word": " all",
+          "start": 72.24,
+          "end": 72.48,
+          "probability": 0.9938046932220459
+        },
+        {
+          "word": " the",
+          "start": 72.48,
+          "end": 72.64,
+          "probability": 0.9235743880271912
+        },
+        {
+          "word": " flood",
+          "start": 72.64,
+          "end": 72.88,
+          "probability": 0.9886828064918518
+        },
+        {
+          "word": " damage.",
+          "start": 72.88,
+          "end": 73.28,
+          "probability": 0.9966599941253662
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "seek": 5382,
+      "start": 73.88,
+      "end": 75.58,
+      "text": " And Hatfield ran for his life.",
+      "tokens": [
+        51366,
+        400,
+        15867,
+        7610,
+        5872,
+        337,
+        702,
+        993,
+        13,
+        51470
+      ],
+      "temperature": 0.0,
+      "avg_logprob": -0.20508159499570547,
+      "compression_ratio": 1.4487179487179487,
+      "no_speech_prob": 0.0006198670016601682,
+      "words": [
+        {
+          "word": " And",
+          "start": 73.88,
+          "end": 73.98,
+          "probability": 0.7314844727516174
+        },
+        {
+          "word": " Hatfield",
+          "start": 73.98,
+          "end": 74.38,
+          "probability": 0.9921526908874512
+        },
+        {
+          "word": " ran",
+          "start": 74.38,
+          "end": 74.96,
+          "probability": 0.9952346682548523
+        },
+        {
+          "word": " for",
+          "start": 74.96,
+          "end": 75.14,
+          "probability": 0.9962081909179688
+        },
+        {
+          "word": " his",
+          "start": 75.14,
+          "end": 75.26,
+          "probability": 0.9960916638374329
+        },
+        {
+          "word": " life.",
+          "start": 75.26,
+          "end": 75.58,
+          "probability": 0.9982742071151733
+        }
+      ]
+    }
+  ],
+  "language": "en"
+}

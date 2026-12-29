@@ -1,7 +1,6 @@
 import React from "react";
 import { ThreeCanvas } from "@remotion/three";
 import { useCurrentFrame, interpolate, Sequence, useVideoConfig } from "remotion";
-import * as THREE from "three";
 
 const CubeMesh: React.FC = () => {
   const frame = useCurrentFrame();

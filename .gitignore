@@ -2,11 +2,20 @@ node_modules
 dist
 .DS_Store
 .env
+__pycache__/
+*.pyc
 
-# Ignore the output video from Git but not videos you import into src/.
+# Ignore rendered outputs, temp audio tests, and debug frames
 out
 _cache
 *.mp4
 *.wav
 remotion-tmp
+test*.mp3
+scripts/*.mp3
+scripts/acting_tests/
+scripts/dramatic_tests/
+scripts/voice_tests/
+.agents/skills/animated-shorts-kit/code/out_*.png
+manage_subagents.txt
 

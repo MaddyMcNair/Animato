@@ -1,0 +1,155 @@
+[
+  {
+    "line": 1,
+    "tag": "hook",
+    "text": "A Greek admiral secretly told the Persian king the best way to attack.",
+    "start": 0.0,
+    "end": 3.147,
+    "dur": 3.147,
+    "pause": 0.5
+  },
+  {
+    "line": 2,
+    "tag": "persia_fleet",
+    "text": "You see, it's 480 BC, and Persia's navy is far bigger than Greece's.",
+    "start": 3.647,
+    "end": 7.547,
+    "dur": 3.9,
+    "pause": 0.5
+  },
+  {
+    "line": 3,
+    "tag": "council_panic",
+    "text": "The Greek fleet is crammed into a narrow strait, and its captains are passionately arguing about who gets to run away first.",
+    "start": 8.047,
+    "end": 13.315,
+    "dur": 5.268,
+    "pause": 0.5
+  },
+  {
+    "line": 4,
+    "tag": "messenger",
+    "text": "So the admiral sends a servant to the Persian camp with a message.",
+    "start": 13.815,
+    "end": 16.517,
+    "dur": 2.702,
+    "pause": 0.5
+  },
+  {
+    "line": 5,
+    "tag": "panicking",
+    "text": "The Greeks are panicking and about to sneak off.",
+    "start": 17.017,
+    "end": 18.962,
+    "dur": 1.944,
+    "pause": 0.45
+  },
+  {
+    "line": 6,
+    "tag": "block_exits",
+    "text": "Block the exits tonight, and you'll catch them all.",
+    "start": 19.412,
+    "end": 21.508,
+    "dur": 2.097,
+    "pause": 0.55
+  },
+  {
+    "line": 7,
+    "tag": "king_laughs",
+    "text": "The king laughs. His enemies are scared, divided, and about to slip away. Easy win.",
+    "start": 22.058,
+    "end": 27.854,
+    "dur": 5.795,
+    "pause": 0.55
+  },
+  {
+    "line": 8,
+    "tag": "night_blockade",
+    "text": "That night, his fleet rows out in secret and seals every exit.",
+    "start": 28.404,
+    "end": 31.473,
+    "dur": 3.069,
+    "pause": 0.5
+  },
+  {
+    "line": 9,
+    "tag": "mountain_throne",
+    "text": "The next morning, he has a golden throne carried up a mountain above the strait, basically VIP seating for his victory.",
+    "start": 31.973,
+    "end": 37.456,
+    "dur": 5.483,
+    "pause": 0.5
+  },
+  {
+    "line": 10,
+    "tag": "scribes",
+    "text": "His scribes are ready to write down the names of his bravest captains. They brought a very long scroll.",
+    "start": 37.956,
+    "end": 43.045,
+    "dur": 5.089,
+    "pause": 0.5
+  },
+  {
+    "line": 11,
+    "tag": "greek_advance",
+    "text": "But the Greek ships don't run. At dawn, they row out to meet him.",
+    "start": 43.545,
+    "end": 47.24,
+    "dur": 3.695,
+    "pause": 0.5
+  },
+  {
+    "line": 12,
+    "tag": "traffic_jam",
+    "text": "The huge Persian fleet pours into the strait, and the ships jam together\u2014an instant ancient traffic jam, too tight to turn.",
+    "start": 47.74,
+    "end": 53.562,
+    "dur": 5.822,
+    "pause": 0.5
+  },
+  {
+    "line": 13,
+    "tag": "ramming_strike",
+    "text": "The ones at the back keep pushing forward. The Greeks ram them one at a time.",
+    "start": 54.062,
+    "end": 58.12,
+    "dur": 4.058,
+    "pause": 0.5
+  },
+  {
+    "line": 14,
+    "tag": "king_despair",
+    "text": "The king jumps up from his throne as his fleet falls apart.",
+    "start": 58.62,
+    "end": 61.154,
+    "dur": 2.534,
+    "pause": 0.55
+  },
+  {
+    "line": 15,
+    "tag": "never_panicking",
+    "text": "You see, the Greeks were never panicking.",
+    "start": 61.704,
+    "end": 63.585,
+    "dur": 1.881,
+    "pause": 0.5
+  },
+  {
+    "line": 16,
+    "tag": "numbers_lesson",
+    "text": "Numbers only matter if you have room to use them, and the admiral had picked the one place where Persia's numbers were useless.",
+    "start": 64.085,
+    "end": 69.193,
+    "dur": 5.108,
+    "pause": 0.55
+  },
+  {
+    "line": 17,
+    "tag": "punchline",
+    "text": "The king thought he was trapping the Greeks. Instead, he parked his own fleet straight into a bottle.",
+    "start": 69.743,
+    "end": 74.971,
+    "dur": 5.228,
+    "pause": 0.8
+  }
+]

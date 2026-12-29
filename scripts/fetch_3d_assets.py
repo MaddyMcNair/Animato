@@ -25,21 +25,31 @@ POPULAR_CATALOG = {
     "chair_desk": "house_interior_pack/Chair_1.glb",
     "chair_cozy": "house_interior_pack/Chair_2.glb",
     "bookshelf": "house_interior_pack/Bookshelf.glb",
+    "nightstand": "house_interior_pack/NightStand_1.glb",
     "table_round": "house_interior_pack/Table_RoundSmall.glb",
     "light_desk": "house_interior_pack/Light_Desk.glb",
     "carpet_round": "house_interior_pack/Carpet_Round.glb",
+    "houseplant": "house_interior_pack/Houseplant_1.glb",
+    "door_interior": "house_interior_pack/Door_1.glb",
     
     # Technology & Streamer Setup
     "computer": "cyberpunk_pack/Computer.glb",
     "computer_large": "cyberpunk_pack/Computer_Large.glb",
-    "street_light": "cyberpunk_pack/Light_Street_1.glb",
     "door": "cyberpunk_pack/Door.glb",
     
     # City & Buildings
     "building_tall": "buildings_pack_2/Building1_Large.glb",
     "building_small": "buildings_pack_2/Building1_Small.glb",
+    "building_modern": "buildings_pack_2/Building2_Large.glb",
+    "building_brick": "buildings_pack_2/Building3_Big.glb",
     "house_suburban": "buildings_pack_2/House1.glb",
     "house_modern": "buildings_pack_2/House2.glb",
+    "street_light": "street_pack/Streetlight_Single.glb",
+    "traffic_light": "street_pack/TrafficLight.glb",
+    
+    # Animals (for reference or 3D models)
+    "dog_shiba": "animals_pack/ShibaInu.glb",
+    "dog_husky": "animals_pack/Husky.glb",
     
     # Ships & Vehicles
     "pirate_ship": "ships_pack/Sail_ship.glb",

@@ -1,0 +1,17 @@
+[hook] A Greek admiral secretly told the Persian king the best way to attack.
+[persia_fleet] You see, it's 480 BC, and Persia's navy is far bigger than Greece's.
+[council_panic] The Greek fleet is crammed into a narrow strait, and its captains are passionately arguing about who gets to run away first.
+[messenger] So the admiral sends a servant to the Persian camp with a message.
+[panicking] The Greeks are panicking and about to sneak off.
+[block_exits] Block the exits tonight, and you'll catch them all.
+[king_laughs] The king laughs. His enemies are scared, divided, and about to slip away. Easy win.
+[night_blockade] That night, his fleet rows out in secret and seals every exit.
+[mountain_throne] The next morning, he has a golden throne carried up a mountain above the strait, basically VIP seating for his victory.
+[scribes] His scribes are ready to write down the names of his bravest captains. They brought a very long scroll.
+[greek_advance] But the Greek ships don't run. At dawn, they row out to meet him.
+[traffic_jam] The huge Persian fleet pours into the strait, and the ships jam together—an instant ancient traffic jam, too tight to turn.
+[ramming_strike] The ones at the back keep pushing forward. The Greeks ram them one at a time.
+[king_despair] The king jumps up from his throne as his fleet falls apart.
+[never_panicking] You see, the Greeks were never panicking.
+[numbers_lesson] Numbers only matter if you have room to use them, and the admiral had picked the one place where Persia's numbers were useless.
+[punchline] The king thought he was trapping the Greeks. Instead, he parked his own fleet straight into a bottle.

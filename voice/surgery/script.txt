@@ -1,0 +1,12 @@
+[hook] A celebrity surgeon once operated so fast that he achieved a three hundred percent mortality rate on a single patient.
+[context] Before anesthesia, surgery wasn't about precision—it was about survival.
+[stakes] If a surgeon took more than two minutes, the patient went into shock and died on the table.
+[liston] Enter Doctor Robert Liston, the fastest blade in London, who could saw through an adult femur in under twenty-eight seconds.
+[crowd] His amphitheater was packed like a theater show, with spectators checking pocket watches while he shouted: 'Time me, gentlemen!'
+[frenzy] During one legendary demonstration, Liston was moving with such frantic velocity that his scalpel became a complete blur.
+[assistant] He sliced through the patient's gangrenous leg, but in his rush, he accidentally severed his assistant's fingers.
+[coat] Whipping the blade back for another pass, he slashed clean through the coattails of an elderly doctor in the front row.
+[shock] The spectator looked down, saw blood on his coat, and dropped dead on the floor from sheer fright.
+[sepsis] Days later, both the patient and the assistant died of blood poisoning.
+[tally] One operation. One patient. Three dead bodies.
+[punchline] Proving that in Victorian medicine, the only thing more dangerous than a slow doctor was an extraordinarily fast one.

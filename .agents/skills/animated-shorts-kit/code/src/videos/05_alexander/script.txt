@@ -1,0 +1,23 @@
+[hook_bet] A twelve-year-old bet a king he could ride the horse nobody could.
+[dealer_stallion] You see, a horse dealer brings the king a stallion for thirteen talents, a fortune.
+[wild_horse] But the horse is wild.
+[horsemen_thrown] The king's best horsemen try to climb on, and one by one, they get sent packing.
+[king_dismissal] The king orders it taken away.
+[son_steps_up] That's when his son speaks up.
+[boy_speaks] "What a horse they're losing," the boy says, "just because nobody knows how to handle him."
+[court_laughs] The whole court bursts out laughing.
+[king_challenge] The king asks what the boy will pay if he fails.
+[boy_wager] The boy says, the price of the horse.
+[courtier_sneer] "Sure, kid," a courtier snorts. "Next, you'll tame the ocean."
+[crowd_bets] Now the courtiers are thrilled. They bet on how long the boy will last. Two seconds? Three?
+[boy_calm_walk] But the boy doesn't charge.
+[face_the_sun] He walks up slowly, takes the reins, and turns the horse to face the sun.
+[mount_horse] He strokes its neck, drops his cloak, and jumps on.
+[horse_gallop] The horse doesn't throw him. It runs.
+[court_silent] And the laughing stops. The whole court goes silent.
+[never_wild] You see, the horse was never wild.
+[shadow_fear] It was scared of its own shadow, which jumped around in front of it every time it moved.
+[turn_around] Everyone else tried to beat it. The boy just turned it around.
+[alexander_reveal] His name was Alexander, Alexander the Great.
+[conquer_world] That horse carried him across the known world.
+[bucephala_city] And when it died, he named a city after it.

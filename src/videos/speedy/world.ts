@@ -14,11 +14,83 @@ import { TONE, CHAR, untone } from "./shade";
 import { NOINK } from "./ink";
 import { SHOTS, cameraAt, ShotDef, shotFor } from "./story";
 import { Cast } from "./cast";
+import { loadModel } from "../../helpers/modelLoader";
 
 let kitP: Promise<Kit> | null = null;
 export const loadKit = () => {
   if (!kitP) {
-    kitP = Promise.resolve({}) as Promise<Kit>;
+    kitP = (async () => {
+      const kit: Kit = {};
+      try {
+        const [
+          bedSingle,
+          bedBunk,
+          computer,
+          chair,
+          chairCozy,
+          tableRound,
+          carpet,
+          bookshelf,
+          nightstand,
+          lightDesk,
+          houseplant,
+          doorInterior,
+          bldgLarge,
+          bldgSmall,
+          bldgModern,
+          bldgBrick,
+          house1,
+          house2,
+          streetlight,
+          trafficLight,
+        ] = await Promise.all([
+          loadModel("Bed_Single.glb", { targetHeight: 0.85 }),
+          loadModel("Bed_Bunk.glb", { targetHeight: 1.85 }),
+          loadModel("Computer.glb", { targetHeight: 0.55 }),
+          loadModel("Chair_1.glb", { targetHeight: 0.85 }),
+          loadModel("Chair_2.glb", { targetHeight: 0.95 }),
+          loadModel("Table_RoundSmall.glb", { targetHeight: 0.72 }),
+          loadModel("Carpet_Round.glb", { targetHeight: 0.04 }),
+          loadModel("Bookshelf.glb", { targetHeight: 1.75 }),
+          loadModel("NightStand_1.glb", { targetHeight: 0.6 }),
+          loadModel("Light_Desk.glb", { targetHeight: 0.42 }),
+          loadModel("Houseplant_1.glb", { targetHeight: 0.65 }),
+          loadModel("Door_1.glb", { targetHeight: 2.1 }),
+          loadModel("Building1_Large.glb", { targetHeight: 5.5 }),
+          loadModel("Building1_Small.glb", { targetHeight: 3.8 }),
+          loadModel("Building2_Large.glb", { targetHeight: 4.8 }),
+          loadModel("Building3_Big.glb", { targetHeight: 4.2 }),
+          loadModel("House1.glb", { targetHeight: 3.5 }),
+          loadModel("House2.glb", { targetHeight: 3.2 }),
+          loadModel("Streetlight_Single.glb", { targetHeight: 2.8 }),
+          loadModel("TrafficLight.glb", { targetHeight: 2.6 }),
+        ]);
+
+        kit.bedSingle = bedSingle;
+        kit.bedBunk = bedBunk;
+        kit.computer = computer;
+        kit.chair = chair;
+        kit.chairCozy = chairCozy;
+        kit.tableRound = tableRound;
+        kit.carpet = carpet;
+        kit.bookshelf = bookshelf;
+        kit.nightstand = nightstand;
+        kit.lightDesk = lightDesk;
+        kit.houseplant = houseplant;
+        kit.doorInterior = doorInterior;
+        kit.bldgLarge = bldgLarge;
+        kit.bldgSmall = bldgSmall;
+        kit.bldgModern = bldgModern;
+        kit.bldgBrick = bldgBrick;
+        kit.house1 = house1;
+        kit.house2 = house2;
+        kit.streetlight = streetlight;
+        kit.trafficLight = trafficLight;
+      } catch (err) {
+        console.warn("Failed loading some 3D models:", err);
+      }
+      return kit;
+    })();
   }
   return kitP;
 };
@@ -32,11 +104,10 @@ export class World {
   private sun: THREE.DirectionalLight;
   private sky: THREE.Mesh;
   private skyMat: THREE.ShaderMaterial;
-  private fog = new THREE.Fog("#241834", 15, 60);
+  private fog = new THREE.Fog("#e4f2fa", 25, 120);
   private sunCache = new Map<number, THREE.Vector3>();
 
-  constructor(_kit?: Kit) {
-    void _kit;
+  constructor(kit?: Kit) {
     const R = this.root;
 
     // ---- Sky Shader for Atmospheric Dome ----
@@ -76,11 +147,11 @@ export class World {
     this.sky.layers.set(NOINK);
     R.add(this.sky);
 
-    // ---- Lighting Rig ----
-    this.hemi = new THREE.HemisphereLight(0xffffff, 0x362444, 0.6);
+    // ---- Lighting Rig (Bright Morning Sun & Ambient) ----
+    this.hemi = new THREE.HemisphereLight(0xb4e0fa, 0xe8e2d8, 0.95);
     R.add(this.hemi);
 
-    this.sun = new THREE.DirectionalLight(0xfff0da, 4.0);
+    this.sun = new THREE.DirectionalLight(0xfff8ec, 5.8);
     this.sun.castShadow = true;
     this.sun.shadow.mapSize.set(2048, 2048);
     this.sun.shadow.camera.near = 1;
@@ -95,7 +166,7 @@ export class World {
     R.add(this.sun.target);
 
     // ---- Build 3D Sets & Animated Objects ----
-    const built = buildSpeedyWorld();
+    const built = buildSpeedyWorld(kit);
     this.worldObjs = built.objs;
     R.add(built.root);
 

@@ -1,0 +1,12 @@
+[hook] A master con artist once convinced a wealthy Parisian businessman to buy the Eiffel Tower for scrap metal, and then fled the country with a suitcase of cash.
+[rust] In 1925, the Eiffel Tower was rusting, furiously expensive to maintain, and many Parisians wanted it torn down.
+[hotel] Posing as a high-ranking government official, Victor Lustig booked a luxury hotel suite and invited Paris's top scrap dealers to a secret meeting.
+[demolish] He whispered that the city had quietly decided to demolish the monument, but needed to sell the seven thousand tons of iron in total secrecy.
+[poisson] One insecure dealer named André Poisson desperately wanted the prestige, and offered twenty thousand dollars for the salvage rights.
+[bribe_ask] When Poisson began to smell a rat, Lustig casually complained about his low bureaucrat salary, hinting that he needed an under-the-table bribe.
+[bribe_pay] Ironically, asking for a bribe convinced Poisson that Lustig was a genuine French politician, so he paid the extra cash on the spot.
+[escape] Lustig stuffed fifty thousand dollars into a leather suitcase and immediately boarded the midnight express train to Vienna.
+[laugh] When Poisson showed up with his trucks to begin dismantling the tower, real city workers laughed him right off the Champ de Mars.
+[shame] Humiliated beyond belief, Poisson was so terrified of looking like an idiot that he never told the police.
+[return] Reading the Austrian newspapers, Lustig realized no crime was ever reported... so six months later, he returned to Paris.
+[punchline] And sold the Eiffel Tower all over again to a second victim for another suitcase of cash.

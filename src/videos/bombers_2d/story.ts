@@ -1,0 +1,156 @@
+export interface SceneTiming {
+  id: string;
+  line: number;
+  text: string;
+  startSec: number;
+  endSec: number;
+  durSec: number;
+  startFrame: number;
+  durationInFrames: number;
+}
+
+// 14 exact scenes aligned with voiceover timestamps at 30 fps
+export const BOMBER_SCENES: SceneTiming[] = [
+  {
+    id: "S01",
+    line: 1,
+    text: "He told the military to bolt heavy steel armor onto the parts of the airplane with zero bullet holes.",
+    startSec: 0.0,
+    endSec: 4.304,
+    durSec: 4.304,
+    startFrame: 0,
+    durationInFrames: 129,
+  },
+  {
+    id: "S02",
+    line: 2,
+    text: "You see, World War Two bombers are returning to base shredded like Swiss cheese, and the generals are in a panic.",
+    startSec: 4.304,
+    endSec: 9.134,
+    durSec: 4.83,
+    startFrame: 129,
+    durationInFrames: 145,
+  },
+  {
+    id: "S03",
+    line: 3,
+    text: "The head commander points at a bomber with wings and fuselage covered in bullet holes and yells, \"Are you blind? We need armor right where they're shooting them!\"",
+    startSec: 9.134,
+    endSec: 15.838,
+    durSec: 6.704,
+    startFrame: 274,
+    durationInFrames: 201,
+  },
+  {
+    id: "S04",
+    line: 4,
+    text: "But the engineers can't armor the whole plane, or it'll be too heavy to get off the ground.",
+    startSec: 15.838,
+    endSec: 19.708,
+    durSec: 3.87,
+    startFrame: 475,
+    durationInFrames: 116,
+  },
+  {
+    id: "S05",
+    line: 5,
+    text: "So the generals order steel plates welded straight over the bullet clusters on the wings and tail.",
+    startSec: 19.708,
+    endSec: 23.674,
+    durSec: 3.966,
+    startFrame: 591,
+    durationInFrames: 119,
+  },
+  {
+    id: "S06",
+    line: 6,
+    text: "The rival crews laugh at him as they fly back out to combat, convinced they've built an invincible flying fortress.",
+    startSec: 23.674,
+    endSec: 28.554,
+    durSec: 4.88,
+    startFrame: 710,
+    durationInFrames: 146,
+  },
+  {
+    id: "S07",
+    line: 7,
+    text: "But the next week, the losses double. Planes keep vanishing over the ocean.",
+    startSec: 28.554,
+    endSec: 32.642,
+    durSec: 4.088,
+    startFrame: 856,
+    durationInFrames: 123,
+  },
+  {
+    id: "S08",
+    line: 8,
+    text: "The commander grabs him by the jacket, demanding to know why the armored planes are dropping out of the sky.",
+    startSec: 32.642,
+    endSec: 37.042,
+    durSec: 4.4,
+    startFrame: 979,
+    durationInFrames: 132,
+  },
+  {
+    id: "S09",
+    line: 9,
+    text: "That's when he grabs a piece of chalk.",
+    startSec: 37.042,
+    endSec: 39.286,
+    durSec: 2.244,
+    startFrame: 1111,
+    durationInFrames: 67,
+  },
+  {
+    id: "S10",
+    line: 10,
+    text: "You see, imagine walking through a hospital ward after a battle.",
+    startSec: 39.286,
+    endSec: 42.556,
+    durSec: 3.27,
+    startFrame: 1178,
+    durationInFrames: 98,
+  },
+  {
+    id: "S11",
+    line: 11,
+    text: "Every wounded soldier has been shot in the arms and legs. Do you conclude that nobody gets shot in the heart? No. The men shot in the heart never made it to the hospital.",
+    startSec: 42.556,
+    endSec: 50.99,
+    durSec: 8.434,
+    startFrame: 1276,
+    durationInFrames: 253,
+  },
+  {
+    id: "S12",
+    line: 12,
+    text: "The bombers with bullet holes in their wings were the ones surviving.",
+    startSec: 50.99,
+    endSec: 53.876,
+    durSec: 2.886,
+    startFrame: 1529,
+    durationInFrames: 87,
+  },
+  {
+    id: "S13",
+    line: 13,
+    text: "The missing holes in the engine were on the planes sitting at the bottom of the English Channel.",
+    startSec: 53.876,
+    endSec: 57.388,
+    durSec: 3.512,
+    startFrame: 1616,
+    durationInFrames: 105,
+  },
+  {
+    id: "S14",
+    line: 14,
+    text: "So they armored the clean spots, and the planes started coming home.",
+    startSec: 57.388,
+    endSec: 61.036,
+    durSec: 3.648,
+    startFrame: 1721,
+    durationInFrames: 110,
+  },
+];
+
+export const TOTAL_BOMBER_FRAMES = 1831;

@@ -325,7 +325,7 @@ export class Cast {
       case 1: {
         const lid = lidAt(f, 101, [30, 70]);
         const reqSpeedy = p.req(
-          `speedy_s1_${Math.round(lid * 10)}`,
+          `speedy_s1_${Math.round(lid * 10)}_${f % 4}`,
           600,
           1000,
           1,
@@ -333,33 +333,37 @@ export class Cast {
             bodyFront(pen, SPEEDY_TEEN, {
               expr: "grin",
               facing: 0,
-              look: 0.05,
+              look: 0.12 * Math.sin(f * 0.16),
               mode: "sit",
               prop: "stream_desk",
+              phase: f * 0.08,
               blink: lid,
             });
           }
         );
-        // Speedy sits behind desk looking forward
-        this.speedy.show([-0.05, 0.45 + breath, -0.28], reqSpeedy, 1.25, cam);
+        // Speedy sits behind desk looking forward with micro-motion
+        this.speedy.show([-0.05, 0.48 + breath, -0.28], reqSpeedy, 1.25, cam);
         this.speedyBlob.show([-0.05, 0.0, -0.28], reqBlob, 0.65, 0.45);
 
-        // Uncle asleep in bed in left background
-        const reqUncle = p.req("uncle_sleepy", 600, 1000, 1, (pen) => {
+        // Uncle asleep in bed in left background with breathing bob
+        const uncleBreath = 0.012 * Math.sin(f * 0.1);
+        const reqUncle = p.req(`uncle_sleepy_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, UNCLE_SLEEPY, {
             expr: "neutral",
             facing: -1,
             blink: 1,
             mode: "sit",
+            phase: f * 0.05,
           });
         });
-        this.uncle.show([-0.85, 0.42, -0.9], reqUncle, 1.0, cam);
+        this.uncle.show([-0.85, 0.42 + uncleBreath, -0.9], reqUncle, 1.0, cam);
 
-        // Counter card "10" on desk
+        // Counter card "10" on desk with subtle hover motion - placed on left next to books
+        const counterHover = 0.012 * Math.sin(f * 0.2);
         const reqCounter = p.req("counter_10", 600, 600, 1, (pen) =>
           drawCounterCard(pen, "10", true)
         );
-        this.card1.show([0.38, 1.0, 0.15], reqCounter, 0.58, cam);
+        this.card1.show([-0.28, 1.0 + counterHover, 0.15], reqCounter, 0.58, cam);
         break;
       }
 
@@ -369,10 +373,11 @@ export class Cast {
       case 2: {
         const sm = smooth((f - shot.a) / (shot.b - shot.a));
         const runX = -3.5 + 7.0 * sm;
-        const bob = Math.abs(Math.sin(f * 0.4)) * 0.08;
-        const lid = lidAt(f, 102, [150, 220]);
+        const bob = Math.abs(Math.sin(f * 0.45)) * 0.08;
+        // Natural quick blinks at explicit beats only during intense chase
+        const lid = (f >= 150 && f < 154) || (f >= 230 && f < 234) ? 1 : 0;
 
-        // Kid Speedy sprinting, looking back with grin
+        // Kid Speedy sprinting, looking back with grin and head micro-tilt
         const reqKid = p.req(
           `kid_sprint_${Math.round(lid * 10)}_${f % 4}`,
           600,
@@ -382,34 +387,34 @@ export class Cast {
             bodyFront(pen, SPEEDY_KID, {
               expr: "grin",
               facing: -1,
-              look: -0.3,
+              look: -0.35 + 0.1 * Math.sin(f * 0.2),
               mode: "sprint",
               prop: "sprint",
-              phase: f * 0.08,
+              phase: f * 0.18,
               blink: lid,
             });
           }
         );
-        this.speedy.show([runX + 0.22, 0.12 + bob, 0.2], reqKid, 0.78, cam);
-        this.speedyBlob.show([runX + 0.22, 0.0, 0.2], reqBlob, 0.45, 0.32);
+        this.speedy.show([runX + 0.12, 0.22 + bob, 0.2], reqKid, 0.85, cam);
+        this.speedyBlob.show([runX + 0.12, 0.0, 0.2], reqBlob, 0.5, 0.35);
 
-        // Dog 1 chasing
-        const dog1X = runX - 0.25;
-        const dog1Bob = Math.abs(Math.sin(f * 0.5)) * 0.06;
+        // Dog 1 chasing (goofy golden hound with flapping ears & bouncing tongue)
+        const dog1X = runX - 0.5;
+        const dog1Bob = Math.abs(Math.sin(f * 0.55)) * 0.06;
         const reqDog1 = p.req(`dog1_${f % 6}`, 600, 600, 1, (pen) =>
-          drawDog(pen, f * 0.3, true)
+          drawDog(pen, f * 0.35, true, "golden")
         );
-        this.dog1.show([dog1X, 0.32 + dog1Bob, 0.1], reqDog1, 0.62, cam);
-        this.dog1Blob.show([dog1X, 0.0, 0.1], reqBlob, 0.42, 0.28);
+        this.dog1.show([dog1X, 0.38 + dog1Bob, 0.1], reqDog1, 0.76, cam);
+        this.dog1Blob.show([dog1X, 0.0, 0.1], reqBlob, 0.48, 0.32);
 
-        // Dog 2 chasing slightly further back
-        const dog2X = runX - 0.62;
-        const dog2Bob = Math.abs(Math.sin((f + 2) * 0.5)) * 0.06;
+        // Dog 2 chasing slightly further back (silly shiba pup)
+        const dog2X = runX - 0.98;
+        const dog2Bob = Math.abs(Math.sin((f + 2) * 0.55)) * 0.06;
         const reqDog2 = p.req(`dog2_${f % 6}`, 600, 600, 1, (pen) =>
-          drawDog(pen, (f + 3) * 0.3, true)
+          drawDog(pen, (f + 3) * 0.35, true, "shiba")
         );
-        this.dog2.show([dog2X, 0.34 + dog2Bob, -0.2], reqDog2, 0.58, cam);
-        this.dog2Blob.show([dog2X, 0.0, -0.2], reqBlob, 0.38, 0.25);
+        this.dog2.show([dog2X, 0.4 + dog2Bob, -0.2], reqDog2, 0.72, cam);
+        this.dog2Blob.show([dog2X, 0.0, -0.2], reqBlob, 0.44, 0.28);
         break;
       }
 
@@ -418,30 +423,32 @@ export class Cast {
       // -------------------------------------------------------------
       case 3: {
         const lid = lidAt(f, 103, [340, 390]);
-        const reqKid = p.req(`kid_laptop_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqKid = p.req(`kid_laptop_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_KID, {
             expr: "stern",
             facing: 0,
-            look: 0.1,
+            look: 0.14 * Math.sin(f * 0.22),
             mode: "sit",
             prop: "laptop_click",
+            phase: f * 0.16,
             blink: lid,
           });
         });
         this.speedy.show([0.0, 0.42 + breath, -0.28], reqKid, 1.1, cam);
         this.speedyBlob.show([0.0, 0.0, -0.28], reqBlob, 0.55, 0.4);
 
-        // Play button pops with sparkles
+        // Play button pops with sparkles and subtle pulse
+        const playPulse = 0.5 + 0.04 * Math.sin(f * 0.35);
         const reqPlay = p.req(`play_button_${f % 12}`, 600, 600, 1, (pen) =>
           drawPlayButtonCard(pen, true)
         );
-        this.card1.show([-0.24, 1.15, 0.08], reqPlay, 0.5, cam);
+        this.card1.show([-0.24, 1.15 + 0.015 * Math.sin(f * 0.3), 0.08], reqPlay, playPulse, cam);
 
         // Flickering game icons (basketball + battle game)
         const reqGames = p.req(`game_icons_${Math.floor(f / 6)}`, 600, 600, 1, (pen) =>
           drawGameIconsCard(pen, f * 0.15)
         );
-        this.card2.show([0.24, 1.15, 0.08], reqGames, 0.5, cam);
+        this.card2.show([0.24, 1.15 + 0.015 * Math.cos(f * 0.3), 0.08], reqGames, 0.5, cam);
         break;
       }
 
@@ -450,13 +457,14 @@ export class Cast {
       // -------------------------------------------------------------
       case 4: {
         const lid = lidAt(f, 104, [440]);
-        const reqSpeedy = p.req(`speedy_s4_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_s4_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "neutral",
             facing: 0,
-            look: 0,
+            look: 0.1 * Math.sin(f * 0.18),
             mode: "sit",
             prop: "desk_play",
+            phase: f * 0.12,
             blink: lid,
           });
         });
@@ -467,16 +475,17 @@ export class Cast {
         const reqCounter1 = p.req("counter_1", 600, 600, 1, (pen) =>
           drawCounterCard(pen, "1", false)
         );
-        this.card1.show([0.38, 1.0, 0.15], reqCounter1, 0.58, cam);
+        this.card1.show([0.38, 1.0 + 0.01 * Math.sin(f * 0.2), 0.15], reqCounter1, 0.58, cam);
 
-        // Tumbleweed rolling across desk from left to right
+        // Tumbleweed rolling and hopping across desk from left to right
         const twProg = (f - shot.a) / (shot.b - shot.a);
         const twX = -0.55 + 1.1 * twProg;
         const twRot = twProg * Math.PI * 4;
+        const twHop = Math.abs(Math.sin(twProg * Math.PI * 6)) * 0.06;
         const reqTw = p.req(`tumbleweed_${Math.floor(twProg * 20)}`, 600, 600, 1, (pen) =>
           drawTumbleweed(pen, twRot)
         );
-        this.card2.show([twX, 0.88, 0.15], reqTw, 0.38, cam);
+        this.card2.show([twX, 0.88 + twHop, 0.15], reqTw, 0.38, cam);
         break;
       }
 
@@ -485,37 +494,41 @@ export class Cast {
       // -------------------------------------------------------------
       case 5: {
         const lid = lidAt(f, 105, [520, 580]);
-        // Speedy losing it over a game: shouting / screaming
-        const reqSpeedy = p.req(`speedy_rage_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        // Speedy losing it over a game: shouting / screaming with rage tremor
+        const rageVibe = 0.012 * Math.sin(f * 1.8);
+        const reqSpeedy = p.req(`speedy_rage_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "shout",
             facing: 0,
-            look: 0,
+            look: 0.1 * Math.sin(f * 0.3),
             mode: "sit",
             prop: "yell_rage",
+            phase: f * 0.2,
             blink: lid,
           });
         });
-        this.speedy.show([0.0, 0.45 + breath, -0.28], reqSpeedy, 1.25, cam);
+        this.speedy.show([rageVibe, 0.45 + breath, -0.28], reqSpeedy, 1.25, cam);
         this.speedyBlob.show([0.0, 0.0, -0.28], reqBlob, 0.65, 0.45);
 
         // Floating clip card rising into megaphone
+        const clipProg = clamp01((f - shot.a) / (shot.b - shot.a));
         const reqClip = p.req("clip_card", 600, 600, 1, (pen) =>
           drawClipCard(pen)
         );
-        this.card1.show([-0.32, 1.35, 0.1], reqClip, 0.55, cam);
+        this.card1.show([-0.42, 1.25 + 0.35 * clipProg, 0.1], reqClip, 0.52, cam);
 
         // Megaphone screen structure
         const reqMega = p.req("megaphone_screen", 600, 600, 1, (pen) =>
           drawMegaphoneScreen(pen)
         );
-        this.card2.show([0.32, 1.45, 0.0], reqMega, 0.65, cam);
+        this.card2.show([0.38, 1.5, 0.0], reqMega, 0.65, cam);
 
-        // Red angry speech bubbles piling up around Speedy
+        // Red angry speech bubbles pulsing around Speedy
+        const bScale = 0.65 + 0.05 * Math.sin(f * 0.4);
         const reqBubbles = p.req(`bubbles_${f % 8}`, 600, 600, 1, (pen) =>
           drawAngryBubbles(pen, 4)
         );
-        this.card3.show([0.0, 1.35, 0.22], reqBubbles, 0.65, cam);
+        this.card3.show([0.15, 1.62, 0.15], reqBubbles, bScale, cam);
         break;
       }
 
@@ -527,37 +540,43 @@ export class Cast {
         const lid = lidAt(f, 106, [660]);
 
         // Speedy with packed bag
-        const reqSpeedy = p.req(`speedy_travel_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_travel_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "smile",
             facing: 0,
-            look: 0.1,
+            look: 0.15 * Math.sin(f * 0.18),
             mode: "stand",
             prop: "packed_bag",
+            phase: f * 0.14,
             blink: lid,
           });
         });
-        this.speedy.show([-0.32 + 0.64 * mapProg, 0.2 + breath, 0.2], reqSpeedy, 0.75, cam);
-        this.speedyBlob.show([-0.32 + 0.64 * mapProg, 0.0, 0.2], reqBlob, 0.48, 0.32);
+        const curX = -1.0 + 2.0 * mapProg;
 
-        // Cincinnati -> Detroit road map card
+        // Cincinnati -> Detroit road map card centered with camera glide
         const reqMap = p.req(`roadmap_${Math.round(mapProg * 30)}`, 600, 600, 1, (pen) =>
           drawRoadMapCard(pen, mapProg)
         );
-        this.card1.show([0.0, 1.15, -0.2], reqMap, 0.82, cam);
+        this.card1.show([curX, 1.15, -0.2], reqMap, 0.82, cam);
+
+        // Speedy with packed bag walking beside the map
+        this.speedy.show([curX + 0.32, 0.2 + breath, 0.2], reqSpeedy, 0.75, cam);
+        this.speedyBlob.show([curX + 0.32, 0.0, 0.2], reqBlob, 0.48, 0.32);
 
         // Taller adult (Dad) waving at new Detroit door at end
         if (mapProg > 0.4) {
           const dadLid = lidAt(f, 107);
-          const reqDad = p.req(`dad_wave_${Math.round(dadLid * 10)}`, 600, 1000, 1, (pen) => {
+          const reqDad = p.req(`dad_wave_${Math.round(dadLid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
             bodyFront(pen, DAD_DETROIT, {
               expr: "smile",
               facing: 0,
+              look: -0.15 * Math.sin(f * 0.2),
               mode: "stand",
+              phase: f * 0.25,
               blink: dadLid,
             });
           });
-          this.dad.show([0.38, 0.2, 0.1], reqDad, 0.82, cam);
+          this.dad.show([0.38, 0.2 + 0.01 * Math.sin(f * 0.15), 0.1], reqDad, 0.82, cam);
           this.propBlob.show([0.38, 0.0, 0.1], reqBlob, 0.52, 0.34);
         }
         break;
@@ -573,13 +592,14 @@ export class Cast {
 
         // During "Ten." hold: freeze counter and Speedy stares right at camera
         const expr: Expr = isTenBeat ? "neutral" : "stern";
-        const reqSpeedy = p.req(`speedy_detroit_${expr}_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_detroit_${expr}_${Math.round(lid * 10)}_${isTenBeat ? 0 : f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr,
             facing: 0,
-            look: 0,
+            look: isTenBeat ? 0 : 0.12 * Math.sin(f * 0.18),
             mode: "sit",
             prop: "setup_camera",
+            phase: isTenBeat ? 0 : f * 0.14,
             blink: lid,
           });
         });
@@ -587,16 +607,18 @@ export class Cast {
         this.speedy.show([-0.05, 0.45 + breatheSpeedy, -0.28], reqSpeedy, 1.25, cam);
         this.speedyBlob.show([-0.05, 0.0, -0.28], reqBlob, 0.65, 0.45);
 
-        // Uncle asleep in bed
-        const reqUncle = p.req("uncle_sleepy2", 600, 1000, 1, (pen) => {
+        // Uncle asleep in his bed in Detroit bedroom with breathing bob
+        const uncleBreath7 = 0.012 * Math.sin(f * 0.1);
+        const reqUncle = p.req(`uncle_sleepy2_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, UNCLE_SLEEPY, {
             expr: "neutral",
             facing: -1,
             blink: 1,
             mode: "sit",
+            phase: f * 0.05,
           });
         });
-        this.uncle.show([-0.85, 0.42, -0.9], reqUncle, 1.0, cam);
+        this.uncle.show([-1.05, 0.40 + uncleBreath7, -0.95], reqUncle, 0.95, cam);
 
         // Counter locked at "10"
         const reqCounter10 = p.req("counter_10_freeze", 600, 600, 1, (pen) =>
@@ -613,12 +635,13 @@ export class Cast {
         const snipProg = clamp01((f - shot.a) / (shot.b - shot.a));
         const lid = lidAt(f, 109, [1070, 1150]);
 
-        const reqSpeedy = p.req(`speedy_snip_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_snip_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "smirk",
             facing: 0,
-            look: 0.2,
+            look: 0.15 * Math.sin(f * 0.2),
             mode: "stand",
+            phase: f * 0.1,
             blink: lid,
           });
         });
@@ -626,10 +649,11 @@ export class Cast {
         this.speedyBlob.show([-0.28, 0.0, 0.2], reqBlob, 0.48, 0.32);
 
         // Film strip card with glowing 15s slice cut out
+        const slicePulse = 0.75 + 0.03 * Math.sin(f * 0.35);
         const reqFilm = p.req(`film_strip_${Math.round(snipProg * 25)}`, 600, 600, 1, (pen) =>
           drawFilmStripCard(pen, snipProg)
         );
-        this.card1.show([0.26, 1.12, 0.1], reqFilm, 0.75, cam);
+        this.card1.show([0.26, 1.12, 0.1], reqFilm, slicePulse, cam);
         break;
       }
 
@@ -638,13 +662,14 @@ export class Cast {
       // -------------------------------------------------------------
       case 9: {
         const lid = lidAt(f, 110, [1250, 1310]);
-        const reqSpeedy = p.req(`speedy_ripple_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_ripple_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "grin",
             facing: 0,
-            look: 0.1,
+            look: 0.25 * Math.sin(f * 0.25),
             mode: "stand",
             prop: "ride_bar",
+            phase: f * 0.12,
             blink: lid,
           });
         });
@@ -687,13 +712,14 @@ export class Cast {
           countText = "10M";
         }
 
-        const reqSpeedy = p.req(`speedy_chart_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_chart_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "shout",
             facing: 0,
-            look: 0.1,
+            look: 0.15 * Math.sin(f * 0.3),
             mode: "stand",
             prop: "ride_bar",
+            phase: f * 0.2,
             blink: lid,
           });
         });
@@ -701,10 +727,11 @@ export class Cast {
         this.speedyBlob.show([targetX, targetY, 0.0], reqBlob, 0.45, 0.32);
 
         // Counter billboard plaque floating above Speedy like an achievement unlock
+        const plaquePulse = 0.45 + 0.03 * Math.sin(f * 0.4);
         const reqPlaque = p.req(`counter_${countText}`, 600, 600, 1, (pen) =>
           drawCounterCard(pen, countText, true)
         );
-        this.card1.show([targetX, targetY + 1.62, 0.1], reqPlaque, 0.45, cam);
+        this.card1.show([targetX, targetY + 1.62, 0.1], reqPlaque, plaquePulse, cam);
         break;
       }
 
@@ -713,27 +740,29 @@ export class Cast {
       // -------------------------------------------------------------
       case 11: {
         const lid = lidAt(f, 112);
-        const jumpY = Math.abs(Math.sin((f - shot.a) * 0.4)) * 0.12;
+        const jumpY = Math.abs(Math.sin((f - shot.a) * 0.4)) * 0.14;
 
         // Speedy shocked, jaw drops, jumps up and down
-        const reqSpeedy = p.req(`speedy_cr7_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_cr7_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "shock",
             facing: 0,
-            look: -0.3,
+            look: -0.3 + 0.08 * Math.sin(f * 0.3),
             mode: "stand",
             prop: "gasps_frozen",
+            phase: f * 0.22,
             blink: lid,
           });
         });
         this.speedy.show([0.22, 0.2 + jumpY, 0.2], reqSpeedy, 0.75, cam);
         this.speedyBlob.show([0.22, 0.0, 0.2], reqBlob, 0.48, 0.32);
 
-        // Cristiano Ronaldo tall glowing silhouette with #7
+        // Cristiano Ronaldo tall glowing silhouette with #7 pulsing
+        const rPulse = 1.05 + 0.03 * Math.sin(f * 0.25);
         const reqRonaldo = p.req("ronaldo_silhouette", 600, 600, 1, (pen) =>
           drawAthleteSilhouette(pen)
         );
-        this.ronaldo.show([-0.25, 0.35, -0.2], reqRonaldo, 1.05, cam);
+        this.ronaldo.show([-0.25, 0.35, -0.2], reqRonaldo, rPulse, cam);
         this.propBlob.show([-0.25, 0.0, -0.2], reqBlob, 0.55, 0.38);
         break;
       }
@@ -743,27 +772,29 @@ export class Cast {
       // -------------------------------------------------------------
       case 12: {
         const lid = lidAt(f, 113, [1660, 1740]);
-        const leap = Math.abs(Math.sin(f * 0.25)) * 0.15;
+        const leap = Math.abs(Math.sin(f * 0.28)) * 0.18;
 
         // Speedy leaping from place to place on globe
-        const reqSpeedy = p.req(`speedy_tour_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_tour_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "smile",
             facing: 0,
-            look: 0.1,
+            look: 0.15 * Math.sin(f * 0.2),
             mode: "jump",
             prop: "jump_joy",
+            phase: f * 0.18,
             blink: lid,
           });
         });
         this.speedy.show([0.0, 0.35 + leap, 0.35], reqSpeedy, 0.72, cam);
         this.speedyBlob.show([0.0, 0.35, 0.35], reqBlob, 0.45, 0.3);
 
-        // Counter ticks to 1M in the sky
+        // Counter ticks to 1M in the sky with pulse
+        const c1MPulse = 0.44 + 0.03 * Math.sin(f * 0.35);
         const reqCounter1M = p.req("counter_1M_indo", 600, 600, 1, (pen) =>
           drawCounterCard(pen, "1M", true)
         );
-        this.card1.show([0.0, 2.1, 0.35], reqCounter1M, 0.44, cam);
+        this.card1.show([0.0, 2.1, 0.35], reqCounter1M, c1MPulse, cam);
         break;
       }
 
@@ -777,13 +808,14 @@ export class Cast {
 
         // Speedy blows candles, smiles with pride
         const expr: Expr = blown ? "grin" : "smile";
-        const reqSpeedy = p.req(`speedy_bday_${expr}_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_bday_${expr}_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr,
             facing: 0,
-            look: -0.1,
+            look: -0.1 + 0.1 * Math.sin(f * 0.18),
             mode: "stand",
             prop: "blow_candles",
+            phase: f * 0.14,
             blink: lid,
           });
         });
@@ -791,16 +823,17 @@ export class Cast {
         this.speedyBlob.show([-0.28, 0.0, 0.2], reqBlob, 0.48, 0.32);
 
         // Birthday cake with 21 candles sitting on table
-        const reqCake = p.req(`cake_${blown}`, 600, 600, 1, (pen) =>
+        const reqCake = p.req(`cake_${blown}_${f % 8}`, 600, 600, 1, (pen) =>
           drawBirthdayCakeCard(pen, blown)
         );
         this.card1.show([0.0, 1.15, 0.1], reqCake, 0.75, cam);
 
-        // Counter rolling to 50M
+        // Counter rolling to 50M with celebration pulse
+        const c50MPulse = 0.52 + 0.04 * Math.sin(f * 0.4);
         const reqCounter50M = p.req("counter_50M", 600, 600, 1, (pen) =>
           drawCounterCard(pen, "50M", true)
         );
-        this.card2.show([0.34, 1.45, 0.1], reqCounter50M, 0.52, cam);
+        this.card2.show([0.34, 1.45, 0.1], reqCounter50M, c50MPulse, cam);
         break;
       }
 
@@ -810,16 +843,17 @@ export class Cast {
       case 14: {
         const prog14 = clamp01((f - shot.a) / (shot.b - shot.a));
         const lid = lidAt(f, 115);
-        const joyJump = Math.abs(Math.sin((f - shot.a) * 0.35)) * 0.18;
+        const joyJump = Math.abs(Math.sin((f - shot.a) * 0.35)) * 0.2;
 
         // Speedy bursts out of tiny room into crowd side, jumping with joy!
-        const reqSpeedy = p.req(`speedy_finale_${Math.round(lid * 10)}`, 600, 1000, 1, (pen) => {
+        const reqSpeedy = p.req(`speedy_finale_${Math.round(lid * 10)}_${f % 4}`, 600, 1000, 1, (pen) => {
           bodyFront(pen, SPEEDY_TEEN, {
             expr: "shout",
             facing: 0,
-            look: 0.1,
+            look: 0.15 * Math.sin(f * 0.3),
             mode: "jump",
             prop: "jump_joy",
+            phase: f * 0.25,
             blink: lid,
           });
         });
@@ -832,17 +866,18 @@ export class Cast {
         );
         this.card1.show([0.0, 1.2, -0.2], reqSplit, 1.4, cam);
 
-        // Left bedroom counter "10"
+        // Left bedroom counter "10" - positioned clearly on left side
         const reqCounter10 = p.req("counter_10_finale", 600, 600, 1, (pen) =>
           drawCounterCard(pen, "10", false)
         );
-        this.card2.show([-0.36, 1.6, 0.0], reqCounter10, 0.52, cam);
+        this.card2.show([-0.46, 1.62, 0.0], reqCounter10, 0.48, cam);
 
-        // Right stadium huge glowing "50M"
+        // Right stadium huge glowing "50M" with pulse - positioned clearly on right side
+        const cFinalePulse = 0.54 + 0.04 * Math.sin(f * 0.4);
         const reqCounter50M = p.req("counter_50M_finale", 600, 600, 1, (pen) =>
           drawCounterCard(pen, "50M", true)
         );
-        this.card3.show([0.36, 1.6, 0.0], reqCounter50M, 0.58, cam);
+        this.card3.show([0.46, 1.62, 0.0], reqCounter50M, cFinalePulse, cam);
         break;
       }
     }

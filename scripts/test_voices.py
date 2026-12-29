@@ -1,25 +1,25 @@
 import asyncio
 import edge_tts
-import json
 import os
 
-test_text = "Wait, you're telling me he didn't just miss? He literally sliced off his assistant's fingers, cut a spectator's coat, and the spectator dropped DEAD of fright! And both of them? Dead from infection."
-
-voices = [
-    ("en-US-GuyNeural", "Guy"),
-    ("en-US-AndrewNeural", "Andrew"),
-    ("en-US-BrianNeural", "Brian"),
+test_voices = [
     ("en-US-ChristopherNeural", "Christopher"),
+    ("en-US-GuyNeural", "Guy"),
     ("en-US-EricNeural", "Eric"),
+    ("en-GB-RyanNeural", "Ryan"),
+    ("en-US-BrianMultilingualNeural", "Brian"),
+    ("en-US-AndrewMultilingualNeural", "Andrew"),
 ]
 
-async def run_tests():
-    os.makedirs("test_voices", exist_ok=True)
-    for v_name, label in voices:
-        out_mp3 = f"test_voices/{label}.mp3"
-        comm = edge_tts.Communicate(test_text, v_name, rate="+5%", pitch="+0Hz")
-        await comm.save(out_mp3)
-        print(f"Generated {out_mp3} with {v_name}")
+text = "A twelve-year-old bet a king he could ride the horse nobody could. But the horse is wild!"
+
+async def test_all():
+    os.makedirs("scripts/voice_tests", exist_ok=True)
+    for vname, label in test_voices:
+        out_f = f"scripts/voice_tests/{label}.mp3"
+        comm = edge_tts.Communicate(text, vname, rate="+15%")
+        await comm.save(out_f)
+        print(f"Generated {label}.mp3 with size {os.path.getsize(out_f)}")
 
 if __name__ == "__main__":
-    asyncio.run(run_tests())
+    asyncio.run(test_all())

@@ -77,9 +77,14 @@ export function cardShade(m: THREE.MeshLambertMaterial) {
   return m;
 }
 
-/** ground contact blob: multiplies what is already drawn (the ground); drawn after the ground and before the cards */
+/** ground contact blob: soft transparent contact shadow on floor */
 export const blobMaterial = (map: THREE.Texture) => new THREE.MeshBasicMaterial({
-  map, transparent: false, depthWrite: false, fog: false, toneMapped: false,
-  blending: THREE.CustomBlending, blendEquation: THREE.AddEquation, blendSrc: THREE.ZeroFactor, blendDst: THREE.SrcColorFactor,
-  polygonOffset: true, polygonOffsetFactor: -2, polygonOffsetUnits: -2, side: THREE.DoubleSide,
+  map,
+  transparent: true,
+  opacity: 0.7,
+  depthWrite: false,
+  polygonOffset: true,
+  polygonOffsetFactor: -2,
+  polygonOffsetUnits: -2,
+  side: THREE.DoubleSide,
 });

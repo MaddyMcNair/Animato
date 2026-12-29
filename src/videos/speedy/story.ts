@@ -121,9 +121,9 @@ export const cameraAt = (f: number): CamState => {
       // S2: Low tracking shot running alongside young Speedy & dogs
       // Gliding parallel along the street: framed so Speedy is screen-right, dogs screen-left
       const trackX = -3.5 + 7.0 * sm;
-      pos.set(trackX - 0.05, 0.95, 3.1);
-      target.set(trackX - 0.22, 1.05, 0);
-      fov = 45;
+      pos.set(trackX - 0.05, 0.72, 2.6);
+      target.set(trackX - 0.22, 0.65, 0);
+      fov = 44;
       break;
     }
 

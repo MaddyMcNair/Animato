@@ -1,0 +1,1220 @@
+[
+  {
+    "word": "He",
+    "start": 0.0,
+    "end": 0.16,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "marched",
+    "start": 0.16,
+    "end": 0.44,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "80",
+    "start": 0.44,
+    "end": 0.74,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "soldiers",
+    "start": 0.74,
+    "end": 1.2,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "into",
+    "start": 1.2,
+    "end": 1.56,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "a",
+    "start": 1.56,
+    "end": 1.72,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "war,",
+    "start": 1.72,
+    "end": 2.0,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "suffered",
+    "start": 2.46,
+    "end": 2.62,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "zero",
+    "start": 2.62,
+    "end": 3.1,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "casualties,",
+    "start": 3.1,
+    "end": 3.64,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "and",
+    "start": 4.12,
+    "end": 4.2,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "came",
+    "start": 4.2,
+    "end": 4.36,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "back",
+    "start": 4.36,
+    "end": 4.62,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "with",
+    "start": 4.62,
+    "end": 4.84,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "81,",
+    "start": 4.84,
+    "end": 5.22,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "because",
+    "start": 5.92,
+    "end": 6.2,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "they",
+    "start": 6.2,
+    "end": 6.46,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "made",
+    "start": 6.46,
+    "end": 6.78,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "a",
+    "start": 6.78,
+    "end": 6.88,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "friend.",
+    "start": 6.88,
+    "end": 7.06,
+    "shot": "hook_friend"
+  },
+  {
+    "word": "In",
+    "start": 7.62,
+    "end": 8.14,
+    "shot": "mobilization"
+  },
+  {
+    "word": "1866,",
+    "start": 8.14,
+    "end": 8.66,
+    "shot": "mobilization"
+  },
+  {
+    "word": "the",
+    "start": 8.66,
+    "end": 8.96,
+    "shot": "mobilization"
+  },
+  {
+    "word": "tiny",
+    "start": 8.96,
+    "end": 9.32,
+    "shot": "mobilization"
+  },
+  {
+    "word": "country",
+    "start": 9.32,
+    "end": 9.7,
+    "shot": "mobilization"
+  },
+  {
+    "word": "of",
+    "start": 9.7,
+    "end": 9.86,
+    "shot": "mobilization"
+  },
+  {
+    "word": "Liechtenstein",
+    "start": 9.86,
+    "end": 10.3,
+    "shot": "mobilization"
+  },
+  {
+    "word": "was",
+    "start": 10.3,
+    "end": 10.54,
+    "shot": "mobilization"
+  },
+  {
+    "word": "ordered",
+    "start": 10.54,
+    "end": 10.84,
+    "shot": "mobilization"
+  },
+  {
+    "word": "to",
+    "start": 10.84,
+    "end": 11.0,
+    "shot": "mobilization"
+  },
+  {
+    "word": "send",
+    "start": 11.0,
+    "end": 11.14,
+    "shot": "mobilization"
+  },
+  {
+    "word": "an",
+    "start": 11.14,
+    "end": 11.28,
+    "shot": "mobilization"
+  },
+  {
+    "word": "army",
+    "start": 11.28,
+    "end": 11.56,
+    "shot": "mobilization"
+  },
+  {
+    "word": "to",
+    "start": 11.56,
+    "end": 11.74,
+    "shot": "mobilization"
+  },
+  {
+    "word": "war,",
+    "start": 11.74,
+    "end": 12.08,
+    "shot": "mobilization"
+  },
+  {
+    "word": "so",
+    "start": 12.7,
+    "end": 13.02,
+    "shot": "inspection"
+  },
+  {
+    "word": "the",
+    "start": 13.02,
+    "end": 13.22,
+    "shot": "inspection"
+  },
+  {
+    "word": "prince",
+    "start": 13.22,
+    "end": 13.46,
+    "shot": "inspection"
+  },
+  {
+    "word": "gathered",
+    "start": 13.46,
+    "end": 13.9,
+    "shot": "inspection"
+  },
+  {
+    "word": "their",
+    "start": 13.9,
+    "end": 14.14,
+    "shot": "inspection"
+  },
+  {
+    "word": "entire",
+    "start": 14.14,
+    "end": 14.62,
+    "shot": "inspection"
+  },
+  {
+    "word": "national",
+    "start": 14.62,
+    "end": 15.1,
+    "shot": "inspection"
+  },
+  {
+    "word": "defense",
+    "start": 15.1,
+    "end": 15.42,
+    "shot": "inspection"
+  },
+  {
+    "word": "force,",
+    "start": 15.42,
+    "end": 15.74,
+    "shot": "inspection"
+  },
+  {
+    "word": "literally",
+    "start": 16.44,
+    "end": 16.7,
+    "shot": "inspection"
+  },
+  {
+    "word": "80",
+    "start": 16.7,
+    "end": 17.1,
+    "shot": "inspection"
+  },
+  {
+    "word": "guys",
+    "start": 17.1,
+    "end": 17.38,
+    "shot": "inspection"
+  },
+  {
+    "word": "in",
+    "start": 17.38,
+    "end": 17.58,
+    "shot": "inspection"
+  },
+  {
+    "word": "green",
+    "start": 17.58,
+    "end": 17.74,
+    "shot": "inspection"
+  },
+  {
+    "word": "coats.",
+    "start": 17.74,
+    "end": 17.98,
+    "shot": "inspection"
+  },
+  {
+    "word": "They",
+    "start": 18.54,
+    "end": 18.92,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "marched",
+    "start": 18.92,
+    "end": 19.18,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "up",
+    "start": 19.18,
+    "end": 19.32,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "into",
+    "start": 19.32,
+    "end": 19.48,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "the",
+    "start": 19.48,
+    "end": 19.6,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "high",
+    "start": 19.6,
+    "end": 19.74,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "alps,",
+    "start": 19.74,
+    "end": 20.14,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "ordered",
+    "start": 20.48,
+    "end": 20.66,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "to",
+    "start": 20.66,
+    "end": 20.84,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "guard",
+    "start": 20.84,
+    "end": 20.94,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "a",
+    "start": 20.94,
+    "end": 21.08,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "mountain",
+    "start": 21.08,
+    "end": 21.28,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "pass",
+    "start": 21.28,
+    "end": 21.52,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "against",
+    "start": 21.52,
+    "end": 21.84,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "the",
+    "start": 21.84,
+    "end": 21.98,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "Italian",
+    "start": 21.98,
+    "end": 22.2,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "army.",
+    "start": 22.2,
+    "end": 22.52,
+    "shot": "mountain_pass"
+  },
+  {
+    "word": "There",
+    "start": 23.11,
+    "end": 23.49,
+    "shot": "no_italians"
+  },
+  {
+    "word": "was",
+    "start": 23.49,
+    "end": 23.57,
+    "shot": "no_italians"
+  },
+  {
+    "word": "just",
+    "start": 23.57,
+    "end": 23.67,
+    "shot": "no_italians"
+  },
+  {
+    "word": "one",
+    "start": 23.67,
+    "end": 23.81,
+    "shot": "no_italians"
+  },
+  {
+    "word": "small",
+    "start": 23.81,
+    "end": 24.07,
+    "shot": "no_italians"
+  },
+  {
+    "word": "problem.",
+    "start": 24.07,
+    "end": 24.47,
+    "shot": "no_italians"
+  },
+  {
+    "word": "The",
+    "start": 25.15,
+    "end": 25.31,
+    "shot": "no_italians"
+  },
+  {
+    "word": "Italians",
+    "start": 25.31,
+    "end": 25.57,
+    "shot": "no_italians"
+  },
+  {
+    "word": "never",
+    "start": 25.57,
+    "end": 25.83,
+    "shot": "no_italians"
+  },
+  {
+    "word": "showed",
+    "start": 25.83,
+    "end": 26.01,
+    "shot": "no_italians"
+  },
+  {
+    "word": "up.",
+    "start": 26.01,
+    "end": 26.19,
+    "shot": "no_italians"
+  },
+  {
+    "word": "Not",
+    "start": 26.75,
+    "end": 27.19,
+    "shot": "no_shots"
+  },
+  {
+    "word": "a",
+    "start": 27.19,
+    "end": 27.27,
+    "shot": "no_shots"
+  },
+  {
+    "word": "single",
+    "start": 27.27,
+    "end": 27.41,
+    "shot": "no_shots"
+  },
+  {
+    "word": "shot",
+    "start": 27.41,
+    "end": 27.61,
+    "shot": "no_shots"
+  },
+  {
+    "word": "was",
+    "start": 27.61,
+    "end": 27.79,
+    "shot": "no_shots"
+  },
+  {
+    "word": "fired,",
+    "start": 27.79,
+    "end": 28.11,
+    "shot": "no_shots"
+  },
+  {
+    "word": "not",
+    "start": 28.67,
+    "end": 28.75,
+    "shot": "no_shots"
+  },
+  {
+    "word": "a",
+    "start": 28.75,
+    "end": 28.83,
+    "shot": "no_shots"
+  },
+  {
+    "word": "single",
+    "start": 28.83,
+    "end": 29.01,
+    "shot": "no_shots"
+  },
+  {
+    "word": "enemy",
+    "start": 29.01,
+    "end": 29.31,
+    "shot": "no_shots"
+  },
+  {
+    "word": "was",
+    "start": 29.31,
+    "end": 29.53,
+    "shot": "no_shots"
+  },
+  {
+    "word": "ever",
+    "start": 29.53,
+    "end": 29.65,
+    "shot": "no_shots"
+  },
+  {
+    "word": "spotted,",
+    "start": 29.65,
+    "end": 30.09,
+    "shot": "no_shots"
+  },
+  {
+    "word": "so",
+    "start": 30.72,
+    "end": 31.26,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "instead",
+    "start": 31.26,
+    "end": 31.5,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "of",
+    "start": 31.5,
+    "end": 31.62,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "fighting",
+    "start": 31.62,
+    "end": 31.9,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "they",
+    "start": 31.9,
+    "end": 32.14,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "turned",
+    "start": 32.14,
+    "end": 32.34,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "the",
+    "start": 32.34,
+    "end": 32.52,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "war",
+    "start": 32.52,
+    "end": 32.7,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "into",
+    "start": 32.7,
+    "end": 32.94,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "a",
+    "start": 32.94,
+    "end": 33.12,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "six",
+    "start": 33.12,
+    "end": 33.34,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "-week",
+    "start": 33.34,
+    "end": 33.56,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "camping",
+    "start": 33.56,
+    "end": 33.88,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "trip.",
+    "start": 33.88,
+    "end": 34.2,
+    "shot": "camping_trip"
+  },
+  {
+    "word": "every",
+    "start": 34.78,
+    "end": 34.9,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "afternoon",
+    "start": 34.9,
+    "end": 35.28,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "they",
+    "start": 35.28,
+    "end": 35.48,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "roasted",
+    "start": 35.48,
+    "end": 35.7,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "sausages,",
+    "start": 35.7,
+    "end": 36.22,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "played",
+    "start": 36.84,
+    "end": 37.02,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "cards",
+    "start": 37.02,
+    "end": 37.3,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "in",
+    "start": 37.3,
+    "end": 37.52,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "the",
+    "start": 37.52,
+    "end": 37.62,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "grass,",
+    "start": 37.62,
+    "end": 37.88,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "and",
+    "start": 38.44,
+    "end": 38.52,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "drank",
+    "start": 38.52,
+    "end": 38.66,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "cold",
+    "start": 38.66,
+    "end": 39.0,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "beer",
+    "start": 39.0,
+    "end": 39.2,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "in",
+    "start": 39.2,
+    "end": 39.4,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "the",
+    "start": 39.4,
+    "end": 39.46,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "mountain",
+    "start": 39.46,
+    "end": 39.64,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "sun.",
+    "start": 39.64,
+    "end": 39.92,
+    "shot": "beer_cards"
+  },
+  {
+    "word": "An",
+    "start": 40.48,
+    "end": 40.62,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "Austrian",
+    "start": 40.62,
+    "end": 40.94,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "liaison",
+    "start": 40.94,
+    "end": 41.3,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "officer",
+    "start": 41.3,
+    "end": 41.72,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "sent",
+    "start": 41.72,
+    "end": 42.0,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "to",
+    "start": 42.0,
+    "end": 42.14,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "watch",
+    "start": 42.14,
+    "end": 42.4,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "them",
+    "start": 42.4,
+    "end": 42.62,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "thought",
+    "start": 42.62,
+    "end": 42.78,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "they",
+    "start": 42.78,
+    "end": 42.94,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "were",
+    "start": 42.94,
+    "end": 43.02,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "the",
+    "start": 43.02,
+    "end": 43.14,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "greatest",
+    "start": 43.14,
+    "end": 43.62,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "squad",
+    "start": 43.62,
+    "end": 44.02,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "on",
+    "start": 44.02,
+    "end": 44.16,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "planet",
+    "start": 44.16,
+    "end": 44.44,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "earth.",
+    "start": 44.44,
+    "end": 44.84,
+    "shot": "austrian_officer"
+  },
+  {
+    "word": "When",
+    "start": 45.44,
+    "end": 45.88,
+    "shot": "pack_up"
+  },
+  {
+    "word": "the",
+    "start": 45.88,
+    "end": 45.98,
+    "shot": "pack_up"
+  },
+  {
+    "word": "war",
+    "start": 45.98,
+    "end": 46.08,
+    "shot": "pack_up"
+  },
+  {
+    "word": "finally",
+    "start": 46.08,
+    "end": 46.34,
+    "shot": "pack_up"
+  },
+  {
+    "word": "ended,",
+    "start": 46.34,
+    "end": 46.66,
+    "shot": "pack_up"
+  },
+  {
+    "word": "the",
+    "start": 47.08,
+    "end": 47.28,
+    "shot": "pack_up"
+  },
+  {
+    "word": "squad",
+    "start": 47.28,
+    "end": 47.52,
+    "shot": "pack_up"
+  },
+  {
+    "word": "packed",
+    "start": 47.52,
+    "end": 47.8,
+    "shot": "pack_up"
+  },
+  {
+    "word": "up",
+    "start": 47.8,
+    "end": 47.92,
+    "shot": "pack_up"
+  },
+  {
+    "word": "their",
+    "start": 47.92,
+    "end": 48.04,
+    "shot": "pack_up"
+  },
+  {
+    "word": "camp",
+    "start": 48.04,
+    "end": 48.24,
+    "shot": "pack_up"
+  },
+  {
+    "word": "to",
+    "start": 48.24,
+    "end": 48.4,
+    "shot": "pack_up"
+  },
+  {
+    "word": "march",
+    "start": 48.4,
+    "end": 48.56,
+    "shot": "pack_up"
+  },
+  {
+    "word": "home.",
+    "start": 48.56,
+    "end": 48.72,
+    "shot": "pack_up"
+  },
+  {
+    "word": "The",
+    "start": 49.32,
+    "end": 49.5,
+    "shot": "tag_along"
+  },
+  {
+    "word": "Austrian",
+    "start": 49.5,
+    "end": 49.78,
+    "shot": "tag_along"
+  },
+  {
+    "word": "officer",
+    "start": 49.78,
+    "end": 50.12,
+    "shot": "tag_along"
+  },
+  {
+    "word": "asked",
+    "start": 50.12,
+    "end": 50.38,
+    "shot": "tag_along"
+  },
+  {
+    "word": "if",
+    "start": 50.38,
+    "end": 50.52,
+    "shot": "tag_along"
+  },
+  {
+    "word": "he",
+    "start": 50.52,
+    "end": 50.6,
+    "shot": "tag_along"
+  },
+  {
+    "word": "could",
+    "start": 50.6,
+    "end": 50.68,
+    "shot": "tag_along"
+  },
+  {
+    "word": "tag",
+    "start": 50.68,
+    "end": 50.84,
+    "shot": "tag_along"
+  },
+  {
+    "word": "along,",
+    "start": 50.84,
+    "end": 51.16,
+    "shot": "tag_along"
+  },
+  {
+    "word": "he",
+    "start": 51.86,
+    "end": 52.18,
+    "shot": "tag_along"
+  },
+  {
+    "word": "said,",
+    "start": 52.18,
+    "end": 52.32,
+    "shot": "tag_along"
+  },
+  {
+    "word": "sure,",
+    "start": 52.5,
+    "end": 52.74,
+    "shot": "tag_along"
+  },
+  {
+    "word": "why",
+    "start": 52.84,
+    "end": 52.9,
+    "shot": "tag_along"
+  },
+  {
+    "word": "not?",
+    "start": 52.9,
+    "end": 53.02,
+    "shot": "tag_along"
+  },
+  {
+    "word": "So",
+    "start": 53.62,
+    "end": 53.94,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "80",
+    "start": 53.94,
+    "end": 54.2,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "men",
+    "start": 54.2,
+    "end": 54.42,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "marched",
+    "start": 54.42,
+    "end": 54.74,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "out,",
+    "start": 54.74,
+    "end": 54.98,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "and",
+    "start": 55.46,
+    "end": 55.7,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "81",
+    "start": 55.7,
+    "end": 56.12,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "men",
+    "start": 56.12,
+    "end": 56.66,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "marched",
+    "start": 56.66,
+    "end": 57.02,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "back",
+    "start": 57.02,
+    "end": 57.2,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "into",
+    "start": 57.2,
+    "end": 57.38,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "the",
+    "start": 57.38,
+    "end": 57.48,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "capital.",
+    "start": 57.48,
+    "end": 57.82,
+    "shot": "triumphant_return"
+  },
+  {
+    "word": "That's",
+    "start": 58.4,
+    "end": 58.72,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "an",
+    "start": 58.72,
+    "end": 58.78,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "official",
+    "start": 58.78,
+    "end": 59.08,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "casualty",
+    "start": 59.08,
+    "end": 59.62,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "rate",
+    "start": 59.62,
+    "end": 59.78,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "of",
+    "start": 59.78,
+    "end": 59.94,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "negative",
+    "start": 59.94,
+    "end": 60.2,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "1",
+    "start": 60.2,
+    "end": 60.54,
+    "shot": "casualty_math"
+  },
+  {
+    "word": ".2%.",
+    "start": 60.54,
+    "end": 61.72,
+    "shot": "casualty_math"
+  },
+  {
+    "word": "right",
+    "start": 62.39,
+    "end": 62.53,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "after,",
+    "start": 62.53,
+    "end": 62.93,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "Liechtenstein",
+    "start": 63.27,
+    "end": 63.63,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "abolished",
+    "start": 63.63,
+    "end": 64.01,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "its",
+    "start": 64.01,
+    "end": 64.19,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "army",
+    "start": 64.19,
+    "end": 64.37,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "forever,",
+    "start": 64.37,
+    "end": 64.75,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "because",
+    "start": 65.05,
+    "end": 65.43,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "he",
+    "start": 65.43,
+    "end": 66.17,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "can't",
+    "start": 66.17,
+    "end": 66.33,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "improve",
+    "start": 66.33,
+    "end": 66.49,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "on",
+    "start": 66.49,
+    "end": 66.65,
+    "shot": "abolished_army"
+  },
+  {
+    "word": "perfection.",
+    "start": 66.65,
+    "end": 66.95,
+    "shot": "abolished_army"
+  }
+]

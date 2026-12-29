@@ -22,6 +22,8 @@ const SH_CLOTH: C3 = [0.65, 0.66, 0.76];
 
 export type Build = "adult" | "stout" | "kid";
 
+export type HairStyle = "speed_twists" | "uncle_messy" | "dad_short";
+
 export type Outfit = {
   jacket: string;
   pants: string;
@@ -31,6 +33,7 @@ export type Outfit = {
   buttons?: string;
   skin?: string;
   hair?: string;
+  hairStyle?: HairStyle;
   build?: Build;
   headphones?: string;
 };
@@ -86,42 +89,46 @@ const curve = (a: P2, k: P2, b: P2, n = 10): P2[] => {
 };
 
 // -------------------------------------------------------------
-// SPEEDY CHARACTER OUTFITS
+// SPEEDY CHARACTER OUTFITS (Authentic Black teenager character style)
 // -------------------------------------------------------------
 export const SPEEDY_TEEN: Outfit = {
-  jacket: "#d62828", // Red streaming jersey/tee (matches user image 1!)
-  pants: "#1e1e24",  // Dark track pants
-  boots: "#ffffff",  // White sneakers
-  hair: "#1a161c",   // Dark cartoon teen hair
-  headphones: "#282830", // Black headphones around neck with red cups
-  skin: "#fff6ed",
+  jacket: "#e63946",     // Vibrant red streamer tee/jersey
+  pants: "#1c1c24",      // Dark track pants
+  boots: "#ffffff",      // Clean white sneakers
+  hair: "#141018",       // Dark espresso black
+  hairStyle: "speed_twists",
+  headphones: "#222228", // Headphones resting around neck with red cups
+  skin: "#9a6648",       // Warm golden caramel mocha skin (IShowSpeed's authentic tone)
   build: "adult",
 };
 
 export const SPEEDY_KID: Outfit = {
-  jacket: "#ffffff", // White tee
-  pants: "#d62828",  // Red shorts
-  boots: "#ffffff",  // White sneakers
-  hair: "#1a161c",
-  skin: "#fff6ed",
+  jacket: "#ffffff",     // White tee
+  pants: "#e63946",      // Red shorts
+  boots: "#ffffff",      // White sneakers
+  hair: "#141018",
+  hairStyle: "speed_twists",
+  skin: "#9a6648",       // Warm golden caramel mocha skin
   build: "kid",
 };
 
 export const UNCLE_SLEEPY: Outfit = {
-  jacket: "#3a4a68", // Sleepy blue pajamas
+  jacket: "#3b5998",     // Sleepy blue pajamas
   pants: "#2c3850",
-  boots: "#e8d8c8",  // Bed slippers
-  hair: "#443a40",
-  skin: "#ffece0",
+  boots: "#e8d8c8",      // Bed slippers
+  hair: "#201822",
+  hairStyle: "uncle_messy",
+  skin: "#8e5c42",       // Warm brown skin
   build: "adult",
 };
 
 export const DAD_DETROIT: Outfit = {
-  jacket: "#386852", // Green jacket
+  jacket: "#2e7d32",     // Deep forest green jacket
   pants: "#282830",
   boots: "#3d2e24",
-  hair: "#2b2520",
-  skin: "#fff4ea",
+  hair: "#141016",
+  hairStyle: "dad_short",
+  skin: "#88543c",       // Warm brown skin
   build: "adult",
 };
 
@@ -479,8 +486,10 @@ const drawFace = (
   facing: number,
   look: number,
   blink: number,
-  hair = "#1a161c",
-  sweat = false
+  hair = "#141018",
+  sweat = false,
+  hairStyle: HairStyle = "speed_twists",
+  isTeen = true
 ) => {
   const u = W / 100;
   const shift = facing * 7 * u;
@@ -603,25 +612,103 @@ const drawFace = (
       break;
   }
 
-  // --- TEEN CARTOON HAIR (Clean swept bangs with jagged tufts) ---
-  p.poly(
-    [
-      [cx - 52 * u, cy - 20 * u],
-      [cx - 48 * u, cy - 46 * u],
-      [cx - 20 * u, cy - 52 * u],
-      [cx + 20 * u, cy - 52 * u],
-      [cx + 48 * u, cy - 46 * u],
-      [cx + 52 * u, cy - 20 * u],
-      [cx + 42 * u, cy - 25 * u],
-      [cx + 22 * u, cy - 28 * u],
-      [cx + 5 * u, cy - 25 * u],
-      [cx - 15 * u, cy - 29 * u],
-      [cx - 38 * u, cy - 26 * u],
-    ],
-    hair,
-    3.6 * u,
-    INK
-  );
+  // --- SIGNATURE MUSTACHE & SOUL PATCH (IShowSpeed's iconic look!) ---
+  if (hairStyle === "speed_twists" && isTeen) {
+    // Thin neat pencil mustache curved above the mouth
+    p.arc(mx, my - 6.5 * u, 9 * u, 3.2 * u, 25, 155, 2.4 * u, INK);
+    // Subtle soul patch dot under lower lip
+    p.dot(mx, my + 8 * u, 2.0 * u, INK);
+  }
+
+  // --- HAIRSTYLES ---
+  if (hairStyle === "speed_twists") {
+    // === ISHOWSPEED'S ICONIC SHORT SPONGE-TWIST TAPER FADE ===
+    // 1. High-top crown volume base following head silhouette
+    p.poly(
+      [
+        [cx - 36 * u, cy - 25 * u], // Left edge-up corner
+        [cx - 38 * u, cy - 38 * u], // Left temple taper
+        [cx - 32 * u, cy - 48 * u], // Left crown curve
+        [cx - 18 * u, cy - 54 * u],
+        [cx, cy - 55 * u],          // Center crown apex
+        [cx + 18 * u, cy - 54 * u],
+        [cx + 32 * u, cy - 48 * u], // Right crown curve
+        [cx + 38 * u, cy - 38 * u], // Right temple taper
+        [cx + 36 * u, cy - 25 * u], // Right edge-up corner
+      ],
+      hair,
+      3.8 * u,
+      INK
+    );
+
+    // 2. Crisp horizontal edge-up shape-up line across forehead
+    p.stroke(
+      [
+        [cx - 36 * u, cy - 25 * u],
+        [cx + 36 * u, cy - 25 * u],
+      ],
+      3.6 * u,
+      INK
+    );
+
+    // 3. Textured sponge-twist coils / bumpy loc nodes across the crown
+    const twistNodes: [number, number, number][] = [
+      // Outer perimeter coils
+      [-32, -34, 6.8],
+      [-34, -42, 7.2],
+      [-26, -50, 7.5],
+      [-14, -54, 7.5],
+      [0, -55, 7.8],
+      [14, -54, 7.5],
+      [26, -50, 7.5],
+      [34, -42, 7.2],
+      [32, -34, 6.8],
+      // Interior texture coils
+      [-20, -38, 6.5],
+      [-8, -42, 7.0],
+      [6, -42, 7.0],
+      [18, -38, 6.5],
+      [-12, -30, 6.0],
+      [2, -30, 6.2],
+      [14, -30, 6.0],
+    ];
+
+    for (const [tdx, tdy, tr] of twistNodes) {
+      // Coiled twist node
+      p.ell(cx + tdx * u, cy + tdy * u, tr * u, tr * 0.9 * u, hair, 3.0 * u);
+      // Catchlight sheen defining coil depth
+      p.arc(
+        cx + tdx * u,
+        cy + (tdy - 1) * u,
+        tr * 0.55 * u,
+        tr * 0.45 * u,
+        210,
+        330,
+        1.8 * u,
+        "#3c2c3e"
+      );
+    }
+  } else if (hairStyle === "uncle_messy") {
+    // Sleepy balding head with messy side tufts
+    p.arc(cx - 48 * u, cy - 14 * u, 12 * u, 18 * u, 90, 270, 4.0 * u, INK);
+    p.arc(cx + 48 * u, cy - 14 * u, 12 * u, 18 * u, 270, 90, 4.0 * u, INK);
+  } else {
+    // Dad short clean caesar cut
+    p.poly(
+      [
+        [cx - 44 * u, cy - 22 * u],
+        [cx - 42 * u, cy - 42 * u],
+        [cx, cy - 50 * u],
+        [cx + 42 * u, cy - 42 * u],
+        [cx + 44 * u, cy - 22 * u],
+        [cx + 36 * u, cy - 26 * u],
+        [cx - 36 * u, cy - 26 * u],
+      ],
+      hair,
+      3.6 * u,
+      INK
+    );
+  }
 
   // --- CARTOON SWEAT DROP (For tense/rage moments, like user image 1!) ---
   if (sweat || expr === "nervous" || expr === "shock") {
@@ -703,18 +790,26 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
       p.stroke([[f[0] - side * 2 * u, f[1]], [f[0] + side * 14 * u, f[1] - 5 * u]], footW, footCol);
     }
   } else if (mode === "sprint") {
-    // Running legs
+    // Dynamic cartoon sprinting legs with high stride and back kick
     const ph = phase * two;
-    const l1 = Math.sin(ph),
-      l2 = Math.sin(ph + Math.PI);
-    const hL: P2 = [300 - 14 * u, hipY],
-      fL: P2 = [300 - 18 * u + l1 * 40 * u, sole - 10 * u - Math.max(0, l1) * 25 * u];
-    const hR: P2 = [300 + 14 * u, hipY],
-      fR: P2 = [300 + 18 * u + l2 * 40 * u, sole - 10 * u - Math.max(0, l2) * 25 * u];
-    p.stroke(curve(hL, [hL[0] + l1 * 20 * u, (hL[1] + fL[1]) / 2], fL), legW, legCol);
-    p.stroke([[fL[0] - 2 * u, fL[1]], [fL[0] + 14 * u, fL[1] - 4 * u]], footW, footCol);
-    p.stroke(curve(hR, [hR[0] + l2 * 20 * u, (hR[1] + fR[1]) / 2], fR), legW, legCol);
-    p.stroke([[fR[0] - 2 * u, fR[1]], [fR[0] + 14 * u, fR[1] - 4 * u]], footW, footCol);
+    const l1 = Math.sin(ph);
+    const l2 = -l1;
+    const hL: P2 = [300 - 12 * u, hipY];
+    const kL: P2 = [300 + 16 * u + l1 * 32 * u, hipY + 0.45 * HH - Math.max(0, l1) * 22 * u];
+    const fL: P2 = [300 + 28 * u + l1 * 44 * u, sole - 8 * u - Math.max(0, l1) * 32 * u];
+    const hR: P2 = [300 + 12 * u, hipY];
+    const kR: P2 = [300 - 16 * u + l2 * 32 * u, hipY + 0.45 * HH - Math.max(0, l2) * 22 * u];
+    const fR: P2 = [300 - 28 * u + l2 * 44 * u, sole - 8 * u - Math.max(0, l2) * 32 * u];
+    p.stroke(curve(hL, kL, fL), legW, legCol);
+    p.stroke([[fL[0] - 2 * u, fL[1]], [fL[0] + 16 * u, fL[1] - 4 * u]], footW, footCol);
+    p.stroke(curve(hR, kR, fR), legW, legCol);
+    p.stroke([[fR[0] - 2 * u, fR[1]], [fR[0] + 16 * u, fR[1] - 4 * u]], footW, footCol);
+
+    // Speed lines trailing behind the sprinting kid
+    const slOff = (phase * 80) % 30;
+    p.stroke([[140 - slOff, hipY - 15 * u], [210 - slOff, hipY - 15 * u]], 4 * u, WHITE);
+    p.stroke([[110 - slOff, hipY + 12 * u], [190 - slOff, hipY + 12 * u]], 3.5 * u, WHITE);
+    p.stroke([[150 - slOff, chin + 10 * u], [220 - slOff, chin + 10 * u]], 4 * u, WHITE);
   } else if (mode === "jump") {
     // Joy leap tuck legs
     for (const side of [-1, 1]) {
@@ -756,12 +851,22 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
 
   if (prop === "sprint") {
     const sw = Math.sin(two * phase);
+    // Back arm (pumps high behind)
     arms.push({
-      pts: [sh(-1), [tcx - 1.2 * T.a, chin + 0.35 * HH], [tcx - 0.8 * T.a - sw * 28 * u, chin + 0.6 * HH]],
-      front: true,
+      pts: [
+        sh(-1),
+        [tcx - 1.2 * T.a - sw * 20 * u, chin + 0.35 * HH],
+        [tcx - 1.5 * T.a - sw * 32 * u, chin + 0.15 * HH + sw * 22 * u],
+      ],
+      front: false,
     });
+    // Front arm (pumps forward and up)
     arms.push({
-      pts: [sh(1), [tcx + 1.2 * T.a, chin + 0.35 * HH], [tcx + 0.8 * T.a + sw * 28 * u, chin + 0.6 * HH]],
+      pts: [
+        sh(1),
+        [tcx + 1.2 * T.a + sw * 20 * u, chin + 0.3 * HH],
+        [tcx + 1.5 * T.a + sw * 32 * u, chin + 0.1 * HH - sw * 22 * u],
+      ],
       front: true,
     });
   } else if (prop === "jump_joy") {
@@ -853,55 +958,122 @@ export const bodyFront = (p: Pen, o: Outfit, opts: FrontOpts) => {
 
   // Universal Facial Features
   const isSweating = prop === "yell_rage" || prop === "gasps_frozen";
-  drawFace(p, 300, hc, W, expr, facing, look, lid, o.hair, isSweating);
+  const isTeen = (o.build === "adult" || o.build === undefined) && o.hairStyle === "speed_twists";
+  drawFace(p, 300, hc, W, expr, facing, look, lid, o.hair, isSweating, o.hairStyle ?? "speed_twists", isTeen);
 };
 
 // -------------------------------------------------------------
-// SILLY CARTOON DOG (S2)
+// SILLY HIGH-DETAIL CARTOON DOGS (S2)
 // -------------------------------------------------------------
-export const drawDog = (p: Pen, f = 0, running = true) => {
+export const drawDog = (
+  p: Pen,
+  f = 0,
+  running = true,
+  breed: "golden" | "shiba" = "golden"
+) => {
   const g = p.g;
   g.save();
   g.translate(300, 300);
+  g.scale(1.4, 1.4);
 
-  const bob = running ? Math.sin(f * 2) * 12 : 0;
-  const legSwing = running ? Math.sin(f * 2) * 28 : 0;
+  const bob = running ? Math.sin(f * 2.8) * 12 : 0;
+  const legSwing1 = running ? Math.sin(f * 2.8) * 32 : 0;
+  const legSwing2 = running ? Math.cos(f * 2.8) * 32 : 0;
+  const earFlap = running ? Math.sin(f * 3.8) * 18 : 0;
+  const tongueBob = running ? Math.abs(Math.sin(f * 4.2)) * 7 : 0;
+  const tailRot = running ? Math.sin(f * 5.0) * 28 : 0;
 
-  // Body: floppy bean
-  p.poly(rrect(-70, -25 + bob, 50, 45 + bob, 22), "#e0a96d", 6, INK);
+  const isGolden = breed === "golden";
+  const coatCol = isGolden ? "#f4a261" : "#e09f58";
+  const earCol = isGolden ? "#b06228" : "#944818";
+  const collarCol = isGolden ? "#e63946" : "#2a9d8f";
 
-  // Floppy ears
-  p.poly(
-    [
-      [30, -50 + bob],
-      [65, -80 + bob],
-      [75, -40 + bob],
-    ],
-    "#a86834",
-    5,
-    INK
-  );
+  // --- CARTOON SKID DUST PUFFS ---
+  if (running) {
+    const puff1 = (f * 3.5) % 24;
+    p.arc(-85 - puff1 * 1.8, 70 - puff1 * 0.4, 10 + puff1 * 0.5, 7 + puff1 * 0.3, 45, 230, 3.0, "#d8c4b0");
+  }
 
-  // Head
-  p.poly(rrect(15, -60 + bob, 85, 5 + bob, 22), "#e0a96d", 6, INK);
+  // --- BACK PAIR OF RUNNING LEGS ---
+  p.stroke([[-52, 30 + bob], [-52 + legSwing2 * 0.8, 86]], 8, "#322018");
+  p.stroke([[18, 30 + bob], [18 - legSwing2 * 0.8, 86]], 8, "#322018");
+  p.ell(-52 + legSwing2 * 0.8, 86, 8, 5, "#fff6ed", 3, 0);
+  p.ell(18 - legSwing2 * 0.8, 86, 8, 5, "#fff6ed", 3, 0);
 
-  // Eyes (white with pupil)
-  p.ell(60, -35 + bob, 9, 9, WHITE, 3);
-  p.dot(64, -35 + bob, 4.5, INK);
+  // --- WAGGING TAIL WITH FLUFFY TIP ---
+  p.stroke([[-75, 0 + bob], [-125, -40 + bob + tailRot]], 9, coatCol);
+  p.dot(-125, -40 + bob + tailRot, 11, "#ffffff"); // Fluffy white tail tip
 
-  // Cute black wet nose
-  p.dot(86, -20 + bob, 7, INK);
+  // --- CHUBBY DOG BODY ---
+  p.poly(rrect(-78, -28 + bob, 52, 48 + bob, 26), coatCol, 6, INK);
+  // Chest white fur patch
+  p.ell(32, 12 + bob, 15, 20, "#fff8f0", 0);
+  // Cute back spot
+  if (isGolden) {
+    p.ell(-25, -8 + bob, 18, 14, earCol, 0);
+  }
 
-  // Silly pink tongue hanging out
-  p.ell(78, -5 + bob, 8, 14, TONGUE, 3, 20);
+  // --- FRONT PAIR OF RUNNING LEGS ---
+  p.stroke([[-38, 32 + bob], [-38 - legSwing1, 88]], 9, INK);
+  p.stroke([[32, 32 + bob], [32 + legSwing1, 88]], 9, INK);
+  p.ell(-38 - legSwing1, 88, 9, 6, "#ffffff", 3, 0);
+  p.ell(32 + legSwing1, 88, 9, 6, "#ffffff", 3, 0);
 
-  // Wagging tail
-  const tailRot = Math.sin(f * 4) * 25;
-  p.stroke([[-70, 0 + bob], [-115, -35 + bob + tailRot]], 7, INK);
+  // --- DOG COLLAR & JINGLING GOLDEN TAG ---
+  p.poly(rrect(14, -14 + bob, 50, 0 + bob, 5), collarCol, 3, INK);
+  p.dot(32, 6 + bob, 7, "#ffd700");
+  p.dot(32, 6 + bob, 4, "#ffea75"); // Gold shine
 
-  // Running legs
-  p.stroke([[-45, 40 + bob], [-45 - legSwing, 85]], 7, INK);
-  p.stroke([[25, 40 + bob], [25 + legSwing, 85]], 7, INK);
+  // --- DETAILED CARTOON DOG HEAD ---
+  p.ell(64, -36 + bob, 46, 42, coatCol, 6);
+  // White muzzle cheek patch
+  p.ell(80, -22 + bob, 26, 20, "#fff8f0", 0);
+
+  // Big happy open panting mouth
+  p.ell(86, -14 + bob, 20, 14, "#4a1524", 4, 10);
+  // Silly floppy pink tongue bouncing
+  p.ell(90, -4 + bob + tongueBob, 12, 20, TONGUE, 3, 24);
+  p.stroke([[90, -12 + bob + tongueBob], [90, 2 + bob + tongueBob]], 2, "#d6336c");
+
+  // Shiny black button nose with highlight
+  p.ell(106, -26 + bob, 13, 9, "#1a161c", 0);
+  p.dot(104, -29 + bob, 3.5, WHITE); // Nose specular catchlight
+
+  // Big round cartoon eyes looking excitedly forward at Speedy
+  p.ell(52, -48 + bob, 17, 19, WHITE, 4.5);
+  p.dot(58, -48 + bob, 8.5, INK);
+  p.dot(55, -51 + bob, 3, WHITE); // Catchlight 1
+  p.dot(60, -46 + bob, 1.8, WHITE); // Catchlight 2
+
+  // Silly curved puppy eyebrows
+  p.arc(50, -66 + bob, 13, 8, 210, 340, 3.8, INK);
+
+  // Floppy / Perky Ears with flapping motion
+  if (isGolden) {
+    p.poly(
+      [
+        [28, -52 + bob],
+        [6 - earFlap * 0.9, -88 + bob + earFlap * 1.2],
+        [44 - earFlap * 0.5, -94 + bob + earFlap * 1.3],
+        [62, -58 + bob],
+      ],
+      earCol,
+      5.5,
+      INK
+    );
+  } else {
+    // Shiba / Terrier perky ear
+    p.poly(
+      [
+        [34, -58 + bob],
+        [22 - earFlap * 0.4, -96 + bob + earFlap * 0.6],
+        [58, -68 + bob],
+      ],
+      earCol,
+      5.5,
+      INK
+    );
+  }
 
   g.restore();
 };
@@ -1201,7 +1373,17 @@ export const fxBurst = (
   }
 };
 
-export const fxContact = (p: Pen, col: string) => {
-  // Smooth ground contact shadow blob
-  p.ell(64, 64, 52, 28, col, 0);
+export const fxContact = (p: Pen, col = "rgba(36, 22, 46, 0.75)") => {
+  // Smooth feathered ground contact shadow blob
+  const g = p.g;
+  g.save();
+  const gr = g.createRadialGradient(64, 64, 4, 64, 64, 56);
+  gr.addColorStop(0, "rgba(36, 22, 46, 0.75)");
+  gr.addColorStop(0.55, "rgba(36, 22, 46, 0.45)");
+  gr.addColorStop(1, "rgba(36, 22, 46, 0.0)");
+  g.fillStyle = gr;
+  g.beginPath();
+  g.ellipse(64, 64, 56, 28, 0, 0, Math.PI * 2);
+  g.fill();
+  g.restore();
 };

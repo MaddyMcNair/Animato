@@ -1,0 +1,1484 @@
+[
+  {
+    "word": "a",
+    "start": 0.0,
+    "end": 0.064,
+    "line": 1
+  },
+  {
+    "word": "pig",
+    "start": 0.068,
+    "end": 0.26,
+    "line": 1
+  },
+  {
+    "word": "wandered",
+    "start": 0.272,
+    "end": 0.785,
+    "line": 1
+  },
+  {
+    "word": "into",
+    "start": 0.817,
+    "end": 1.074,
+    "line": 1
+  },
+  {
+    "word": "a",
+    "start": 1.09,
+    "end": 1.154,
+    "line": 1
+  },
+  {
+    "word": "potato",
+    "start": 1.158,
+    "end": 1.542,
+    "line": 1
+  },
+  {
+    "word": "garden,",
+    "start": 1.567,
+    "end": 1.951,
+    "line": 1
+  },
+  {
+    "word": "and",
+    "start": 1.975,
+    "end": 2.167,
+    "line": 1
+  },
+  {
+    "word": "two",
+    "start": 2.18,
+    "end": 2.372,
+    "line": 1
+  },
+  {
+    "word": "empires",
+    "start": 2.384,
+    "end": 2.832,
+    "line": 1
+  },
+  {
+    "word": "almost",
+    "start": 2.861,
+    "end": 3.245,
+    "line": 1
+  },
+  {
+    "word": "went",
+    "start": 3.27,
+    "end": 3.526,
+    "line": 1
+  },
+  {
+    "word": "to",
+    "start": 3.542,
+    "end": 3.67,
+    "line": 1
+  },
+  {
+    "word": "war.",
+    "start": 3.678,
+    "end": 3.87,
+    "line": 1
+  },
+  {
+    "word": "you",
+    "start": 4.203,
+    "end": 4.421,
+    "line": 2
+  },
+  {
+    "word": "see,",
+    "start": 4.435,
+    "end": 4.653,
+    "line": 2
+  },
+  {
+    "word": "it's",
+    "start": 4.667,
+    "end": 4.885,
+    "line": 2
+  },
+  {
+    "word": "1859,",
+    "start": 4.899,
+    "end": 5.189,
+    "line": 2
+  },
+  {
+    "word": "on",
+    "start": 5.208,
+    "end": 5.353,
+    "line": 2
+  },
+  {
+    "word": "an",
+    "start": 5.363,
+    "end": 5.508,
+    "line": 2
+  },
+  {
+    "word": "island",
+    "start": 5.517,
+    "end": 5.953,
+    "line": 2
+  },
+  {
+    "word": "both",
+    "start": 5.981,
+    "end": 6.272,
+    "line": 2
+  },
+  {
+    "word": "america",
+    "start": 6.291,
+    "end": 6.799,
+    "line": 2
+  },
+  {
+    "word": "and",
+    "start": 6.832,
+    "end": 7.05,
+    "line": 2
+  },
+  {
+    "word": "britain",
+    "start": 7.064,
+    "end": 7.573,
+    "line": 2
+  },
+  {
+    "word": "claim.",
+    "start": 7.605,
+    "end": 7.969,
+    "line": 2
+  },
+  {
+    "word": "the",
+    "start": 8.312,
+    "end": 8.442,
+    "line": 3
+  },
+  {
+    "word": "treaty",
+    "start": 8.45,
+    "end": 8.711,
+    "line": 3
+  },
+  {
+    "word": "says",
+    "start": 8.728,
+    "end": 8.901,
+    "line": 3
+  },
+  {
+    "word": "the",
+    "start": 8.912,
+    "end": 9.043,
+    "line": 3
+  },
+  {
+    "word": "border",
+    "start": 9.051,
+    "end": 9.312,
+    "line": 3
+  },
+  {
+    "word": "runs",
+    "start": 9.328,
+    "end": 9.502,
+    "line": 3
+  },
+  {
+    "word": "down",
+    "start": 9.513,
+    "end": 9.687,
+    "line": 3
+  },
+  {
+    "word": "the",
+    "start": 9.698,
+    "end": 9.828,
+    "line": 3
+  },
+  {
+    "word": "middle",
+    "start": 9.836,
+    "end": 10.097,
+    "line": 3
+  },
+  {
+    "word": "of",
+    "start": 10.114,
+    "end": 10.201,
+    "line": 3
+  },
+  {
+    "word": "the",
+    "start": 10.206,
+    "end": 10.336,
+    "line": 3
+  },
+  {
+    "word": "channel.",
+    "start": 10.345,
+    "end": 10.649,
+    "line": 3
+  },
+  {
+    "word": "but",
+    "start": 10.668,
+    "end": 10.798,
+    "line": 3
+  },
+  {
+    "word": "there",
+    "start": 10.807,
+    "end": 11.024,
+    "line": 3
+  },
+  {
+    "word": "are",
+    "start": 11.038,
+    "end": 11.168,
+    "line": 3
+  },
+  {
+    "word": "two",
+    "start": 11.176,
+    "end": 11.307,
+    "line": 3
+  },
+  {
+    "word": "channels.",
+    "start": 11.315,
+    "end": 11.662,
+    "line": 3
+  },
+  {
+    "word": "so",
+    "start": 12.005,
+    "end": 12.099,
+    "line": 4
+  },
+  {
+    "word": "an",
+    "start": 12.105,
+    "end": 12.2,
+    "line": 4
+  },
+  {
+    "word": "american",
+    "start": 12.206,
+    "end": 12.586,
+    "line": 4
+  },
+  {
+    "word": "farmer",
+    "start": 12.61,
+    "end": 12.894,
+    "line": 4
+  },
+  {
+    "word": "plants",
+    "start": 12.912,
+    "end": 13.197,
+    "line": 4
+  },
+  {
+    "word": "potatoes",
+    "start": 13.215,
+    "end": 13.594,
+    "line": 4
+  },
+  {
+    "word": "there,",
+    "start": 13.618,
+    "end": 13.855,
+    "line": 4
+  },
+  {
+    "word": "and",
+    "start": 13.871,
+    "end": 14.013,
+    "line": 4
+  },
+  {
+    "word": "a",
+    "start": 14.022,
+    "end": 14.069,
+    "line": 4
+  },
+  {
+    "word": "british",
+    "start": 14.072,
+    "end": 14.404,
+    "line": 4
+  },
+  {
+    "word": "farm",
+    "start": 14.425,
+    "end": 14.615,
+    "line": 4
+  },
+  {
+    "word": "manager",
+    "start": 14.627,
+    "end": 14.959,
+    "line": 4
+  },
+  {
+    "word": "lets",
+    "start": 14.98,
+    "end": 15.17,
+    "line": 4
+  },
+  {
+    "word": "his",
+    "start": 15.182,
+    "end": 15.324,
+    "line": 4
+  },
+  {
+    "word": "pigs",
+    "start": 15.333,
+    "end": 15.523,
+    "line": 4
+  },
+  {
+    "word": "roam.",
+    "start": 15.535,
+    "end": 15.725,
+    "line": 4
+  },
+  {
+    "word": "every",
+    "start": 16.057,
+    "end": 16.355,
+    "line": 5
+  },
+  {
+    "word": "day,",
+    "start": 16.374,
+    "end": 16.553,
+    "line": 5
+  },
+  {
+    "word": "a",
+    "start": 16.564,
+    "end": 16.624,
+    "line": 5
+  },
+  {
+    "word": "pig",
+    "start": 16.628,
+    "end": 16.807,
+    "line": 5
+  },
+  {
+    "word": "wanders",
+    "start": 16.818,
+    "end": 17.236,
+    "line": 5
+  },
+  {
+    "word": "over",
+    "start": 17.263,
+    "end": 17.501,
+    "line": 5
+  },
+  {
+    "word": "and",
+    "start": 17.516,
+    "end": 17.695,
+    "line": 5
+  },
+  {
+    "word": "eats",
+    "start": 17.707,
+    "end": 17.946,
+    "line": 5
+  },
+  {
+    "word": "his",
+    "start": 17.961,
+    "end": 18.14,
+    "line": 5
+  },
+  {
+    "word": "potatoes.",
+    "start": 18.151,
+    "end": 18.628,
+    "line": 5
+  },
+  {
+    "word": "again.",
+    "start": 18.979,
+    "end": 19.585,
+    "line": 6
+  },
+  {
+    "word": "and",
+    "start": 19.624,
+    "end": 19.987,
+    "line": 6
+  },
+  {
+    "word": "again.",
+    "start": 20.011,
+    "end": 20.617,
+    "line": 6
+  },
+  {
+    "word": "until",
+    "start": 21.005,
+    "end": 21.301,
+    "line": 7
+  },
+  {
+    "word": "one",
+    "start": 21.32,
+    "end": 21.497,
+    "line": 7
+  },
+  {
+    "word": "morning,",
+    "start": 21.509,
+    "end": 21.922,
+    "line": 7
+  },
+  {
+    "word": "the",
+    "start": 21.949,
+    "end": 22.126,
+    "line": 7
+  },
+  {
+    "word": "farmer",
+    "start": 22.137,
+    "end": 22.492,
+    "line": 7
+  },
+  {
+    "word": "loses",
+    "start": 22.515,
+    "end": 22.81,
+    "line": 7
+  },
+  {
+    "word": "it,",
+    "start": 22.829,
+    "end": 22.947,
+    "line": 7
+  },
+  {
+    "word": "and",
+    "start": 22.955,
+    "end": 23.132,
+    "line": 7
+  },
+  {
+    "word": "shoots",
+    "start": 23.144,
+    "end": 23.498,
+    "line": 7
+  },
+  {
+    "word": "the",
+    "start": 23.521,
+    "end": 23.698,
+    "line": 7
+  },
+  {
+    "word": "pig.",
+    "start": 23.71,
+    "end": 23.887,
+    "line": 7
+  },
+  {
+    "word": "the",
+    "start": 24.218,
+    "end": 24.393,
+    "line": 8
+  },
+  {
+    "word": "pig's",
+    "start": 24.404,
+    "end": 24.636,
+    "line": 8
+  },
+  {
+    "word": "owner",
+    "start": 24.651,
+    "end": 24.942,
+    "line": 8
+  },
+  {
+    "word": "is",
+    "start": 24.96,
+    "end": 25.077,
+    "line": 8
+  },
+  {
+    "word": "furious.",
+    "start": 25.084,
+    "end": 25.491,
+    "line": 8
+  },
+  {
+    "word": "he",
+    "start": 25.517,
+    "end": 25.633,
+    "line": 8
+  },
+  {
+    "word": "wants",
+    "start": 25.641,
+    "end": 25.931,
+    "line": 8
+  },
+  {
+    "word": "the",
+    "start": 25.95,
+    "end": 26.124,
+    "line": 8
+  },
+  {
+    "word": "farmer",
+    "start": 26.135,
+    "end": 26.484,
+    "line": 8
+  },
+  {
+    "word": "arrested",
+    "start": 26.506,
+    "end": 26.971,
+    "line": 8
+  },
+  {
+    "word": "and",
+    "start": 27.001,
+    "end": 27.176,
+    "line": 8
+  },
+  {
+    "word": "tried.",
+    "start": 27.187,
+    "end": 27.477,
+    "line": 8
+  },
+  {
+    "word": "so",
+    "start": 27.816,
+    "end": 27.905,
+    "line": 9
+  },
+  {
+    "word": "american",
+    "start": 27.911,
+    "end": 28.267,
+    "line": 9
+  },
+  {
+    "word": "soldiers",
+    "start": 28.29,
+    "end": 28.646,
+    "line": 9
+  },
+  {
+    "word": "land",
+    "start": 28.669,
+    "end": 28.847,
+    "line": 9
+  },
+  {
+    "word": "on",
+    "start": 28.859,
+    "end": 28.948,
+    "line": 9
+  },
+  {
+    "word": "the",
+    "start": 28.953,
+    "end": 29.087,
+    "line": 9
+  },
+  {
+    "word": "island.",
+    "start": 29.096,
+    "end": 29.363,
+    "line": 9
+  },
+  {
+    "word": "the",
+    "start": 29.7,
+    "end": 29.827,
+    "line": 10
+  },
+  {
+    "word": "british",
+    "start": 29.835,
+    "end": 30.131,
+    "line": 10
+  },
+  {
+    "word": "governor",
+    "start": 30.149,
+    "end": 30.488,
+    "line": 10
+  },
+  {
+    "word": "sends",
+    "start": 30.509,
+    "end": 30.72,
+    "line": 10
+  },
+  {
+    "word": "three",
+    "start": 30.734,
+    "end": 30.945,
+    "line": 10
+  },
+  {
+    "word": "warships",
+    "start": 30.959,
+    "end": 31.297,
+    "line": 10
+  },
+  {
+    "word": "to",
+    "start": 31.318,
+    "end": 31.403,
+    "line": 10
+  },
+  {
+    "word": "remove",
+    "start": 31.408,
+    "end": 31.662,
+    "line": 10
+  },
+  {
+    "word": "them.",
+    "start": 31.678,
+    "end": 31.847,
+    "line": 10
+  },
+  {
+    "word": "the",
+    "start": 32.178,
+    "end": 32.312,
+    "line": 11
+  },
+  {
+    "word": "american",
+    "start": 32.32,
+    "end": 32.677,
+    "line": 11
+  },
+  {
+    "word": "captain",
+    "start": 32.7,
+    "end": 33.012,
+    "line": 11
+  },
+  {
+    "word": "refuses",
+    "start": 33.032,
+    "end": 33.344,
+    "line": 11
+  },
+  {
+    "word": "to",
+    "start": 33.364,
+    "end": 33.453,
+    "line": 11
+  },
+  {
+    "word": "leave.",
+    "start": 33.459,
+    "end": 33.682,
+    "line": 11
+  },
+  {
+    "word": "then",
+    "start": 34.016,
+    "end": 34.23,
+    "line": 12
+  },
+  {
+    "word": "more",
+    "start": 34.244,
+    "end": 34.458,
+    "line": 12
+  },
+  {
+    "word": "soldiers",
+    "start": 34.471,
+    "end": 34.899,
+    "line": 12
+  },
+  {
+    "word": "arrive.",
+    "start": 34.927,
+    "end": 35.248,
+    "line": 12
+  },
+  {
+    "word": "and",
+    "start": 35.268,
+    "end": 35.429,
+    "line": 12
+  },
+  {
+    "word": "more",
+    "start": 35.439,
+    "end": 35.653,
+    "line": 12
+  },
+  {
+    "word": "ships.",
+    "start": 35.667,
+    "end": 35.934,
+    "line": 12
+  },
+  {
+    "word": "soon,",
+    "start": 36.272,
+    "end": 36.646,
+    "line": 13
+  },
+  {
+    "word": "461",
+    "start": 36.67,
+    "end": 36.951,
+    "line": 13
+  },
+  {
+    "word": "americans",
+    "start": 36.969,
+    "end": 37.812,
+    "line": 13
+  },
+  {
+    "word": "with",
+    "start": 37.866,
+    "end": 38.241,
+    "line": 13
+  },
+  {
+    "word": "14",
+    "start": 38.265,
+    "end": 38.452,
+    "line": 13
+  },
+  {
+    "word": "cannons",
+    "start": 38.464,
+    "end": 39.12,
+    "line": 13
+  },
+  {
+    "word": "face",
+    "start": 39.162,
+    "end": 39.537,
+    "line": 13
+  },
+  {
+    "word": "five",
+    "start": 39.561,
+    "end": 39.935,
+    "line": 13
+  },
+  {
+    "word": "warships",
+    "start": 39.959,
+    "end": 40.709,
+    "line": 13
+  },
+  {
+    "word": "and",
+    "start": 40.757,
+    "end": 41.038,
+    "line": 13
+  },
+  {
+    "word": "2,140",
+    "start": 41.056,
+    "end": 41.43,
+    "line": 13
+  },
+  {
+    "word": "british",
+    "start": 41.454,
+    "end": 42.11,
+    "line": 13
+  },
+  {
+    "word": "men.",
+    "start": 42.152,
+    "end": 42.433,
+    "line": 13
+  },
+  {
+    "word": "over",
+    "start": 42.771,
+    "end": 43.08,
+    "line": 14
+  },
+  {
+    "word": "a",
+    "start": 43.1,
+    "end": 43.177,
+    "line": 14
+  },
+  {
+    "word": "pig",
+    "start": 43.182,
+    "end": 43.414,
+    "line": 14
+  },
+  {
+    "word": "that",
+    "start": 43.429,
+    "end": 43.738,
+    "line": 14
+  },
+  {
+    "word": "was",
+    "start": 43.758,
+    "end": 43.99,
+    "line": 14
+  },
+  {
+    "word": "already",
+    "start": 44.004,
+    "end": 44.545,
+    "line": 14
+  },
+  {
+    "word": "dead.",
+    "start": 44.58,
+    "end": 44.889,
+    "line": 14
+  },
+  {
+    "word": "the",
+    "start": 46.009,
+    "end": 46.145,
+    "line": 15
+  },
+  {
+    "word": "governor",
+    "start": 46.154,
+    "end": 46.517,
+    "line": 15
+  },
+  {
+    "word": "orders",
+    "start": 46.54,
+    "end": 46.813,
+    "line": 15
+  },
+  {
+    "word": "his",
+    "start": 46.83,
+    "end": 46.966,
+    "line": 15
+  },
+  {
+    "word": "captain",
+    "start": 46.975,
+    "end": 47.293,
+    "line": 15
+  },
+  {
+    "word": "to",
+    "start": 47.313,
+    "end": 47.404,
+    "line": 15
+  },
+  {
+    "word": "land",
+    "start": 47.41,
+    "end": 47.591,
+    "line": 15
+  },
+  {
+    "word": "marines.",
+    "start": 47.603,
+    "end": 47.921,
+    "line": 15
+  },
+  {
+    "word": "the",
+    "start": 47.941,
+    "end": 48.077,
+    "line": 15
+  },
+  {
+    "word": "captain",
+    "start": 48.086,
+    "end": 48.404,
+    "line": 15
+  },
+  {
+    "word": "refuses,",
+    "start": 48.424,
+    "end": 48.742,
+    "line": 15
+  },
+  {
+    "word": "and",
+    "start": 48.763,
+    "end": 48.899,
+    "line": 15
+  },
+  {
+    "word": "waits",
+    "start": 48.907,
+    "end": 49.135,
+    "line": 15
+  },
+  {
+    "word": "for",
+    "start": 49.149,
+    "end": 49.285,
+    "line": 15
+  },
+  {
+    "word": "the",
+    "start": 49.294,
+    "end": 49.43,
+    "line": 15
+  },
+  {
+    "word": "admiral.",
+    "start": 49.439,
+    "end": 49.757,
+    "line": 15
+  },
+  {
+    "word": "the",
+    "start": 50.097,
+    "end": 50.262,
+    "line": 16
+  },
+  {
+    "word": "admiral",
+    "start": 50.273,
+    "end": 50.659,
+    "line": 16
+  },
+  {
+    "word": "cancels",
+    "start": 50.684,
+    "end": 51.069,
+    "line": 16
+  },
+  {
+    "word": "the",
+    "start": 51.094,
+    "end": 51.259,
+    "line": 16
+  },
+  {
+    "word": "order.",
+    "start": 51.27,
+    "end": 51.546,
+    "line": 16
+  },
+  {
+    "word": "he",
+    "start": 51.563,
+    "end": 51.673,
+    "line": 16
+  },
+  {
+    "word": "won't",
+    "start": 51.68,
+    "end": 51.901,
+    "line": 16
+  },
+  {
+    "word": "start",
+    "start": 51.915,
+    "end": 52.191,
+    "line": 16
+  },
+  {
+    "word": "a",
+    "start": 52.208,
+    "end": 52.263,
+    "line": 16
+  },
+  {
+    "word": "war",
+    "start": 52.267,
+    "end": 52.432,
+    "line": 16
+  },
+  {
+    "word": "over",
+    "start": 52.443,
+    "end": 52.663,
+    "line": 16
+  },
+  {
+    "word": "a",
+    "start": 52.677,
+    "end": 52.733,
+    "line": 16
+  },
+  {
+    "word": "squabble",
+    "start": 52.736,
+    "end": 53.177,
+    "line": 16
+  },
+  {
+    "word": "about",
+    "start": 53.205,
+    "end": 53.481,
+    "line": 16
+  },
+  {
+    "word": "a",
+    "start": 53.498,
+    "end": 53.554,
+    "line": 16
+  },
+  {
+    "word": "pig.",
+    "start": 53.557,
+    "end": 53.722,
+    "line": 16
+  },
+  {
+    "word": "when",
+    "start": 54.053,
+    "end": 54.246,
+    "line": 17
+  },
+  {
+    "word": "washington",
+    "start": 54.258,
+    "end": 54.741,
+    "line": 17
+  },
+  {
+    "word": "hears,",
+    "start": 54.772,
+    "end": 55.014,
+    "line": 17
+  },
+  {
+    "word": "both",
+    "start": 55.029,
+    "end": 55.222,
+    "line": 17
+  },
+  {
+    "word": "governments",
+    "start": 55.234,
+    "end": 55.766,
+    "line": 17
+  },
+  {
+    "word": "are",
+    "start": 55.799,
+    "end": 55.944,
+    "line": 17
+  },
+  {
+    "word": "shocked.",
+    "start": 55.954,
+    "end": 56.291,
+    "line": 17
+  },
+  {
+    "word": "they",
+    "start": 56.633,
+    "end": 56.87,
+    "line": 18
+  },
+  {
+    "word": "send",
+    "start": 56.886,
+    "end": 57.123,
+    "line": 18
+  },
+  {
+    "word": "an",
+    "start": 57.138,
+    "end": 57.257,
+    "line": 18
+  },
+  {
+    "word": "old",
+    "start": 57.264,
+    "end": 57.443,
+    "line": 18
+  },
+  {
+    "word": "general,",
+    "start": 57.454,
+    "end": 57.869,
+    "line": 18
+  },
+  {
+    "word": "who",
+    "start": 57.896,
+    "end": 58.074,
+    "line": 18
+  },
+  {
+    "word": "sails",
+    "start": 58.085,
+    "end": 58.382,
+    "line": 18
+  },
+  {
+    "word": "for",
+    "start": 58.401,
+    "end": 58.579,
+    "line": 18
+  },
+  {
+    "word": "six",
+    "start": 58.59,
+    "end": 58.769,
+    "line": 18
+  },
+  {
+    "word": "weeks",
+    "start": 58.78,
+    "end": 59.077,
+    "line": 18
+  },
+  {
+    "word": "to",
+    "start": 59.096,
+    "end": 59.214,
+    "line": 18
+  },
+  {
+    "word": "fix",
+    "start": 59.222,
+    "end": 59.4,
+    "line": 18
+  },
+  {
+    "word": "it.",
+    "start": 59.411,
+    "end": 59.53,
+    "line": 18
+  },
+  {
+    "word": "his",
+    "start": 59.858,
+    "end": 60.016,
+    "line": 19
+  },
+  {
+    "word": "fix:",
+    "start": 60.026,
+    "end": 60.184,
+    "line": 19
+  },
+  {
+    "word": "share",
+    "start": 60.194,
+    "end": 60.458,
+    "line": 19
+  },
+  {
+    "word": "the",
+    "start": 60.474,
+    "end": 60.633,
+    "line": 19
+  },
+  {
+    "word": "island.",
+    "start": 60.643,
+    "end": 60.959,
+    "line": 19
+  },
+  {
+    "word": "americans",
+    "start": 60.979,
+    "end": 61.453,
+    "line": 19
+  },
+  {
+    "word": "at",
+    "start": 61.484,
+    "end": 61.589,
+    "line": 19
+  },
+  {
+    "word": "one",
+    "start": 61.596,
+    "end": 61.754,
+    "line": 19
+  },
+  {
+    "word": "end,",
+    "start": 61.764,
+    "end": 61.922,
+    "line": 19
+  },
+  {
+    "word": "british",
+    "start": 61.932,
+    "end": 62.301,
+    "line": 19
+  },
+  {
+    "word": "royal",
+    "start": 62.325,
+    "end": 62.588,
+    "line": 19
+  },
+  {
+    "word": "marines",
+    "start": 62.605,
+    "end": 62.974,
+    "line": 19
+  },
+  {
+    "word": "at",
+    "start": 62.998,
+    "end": 63.103,
+    "line": 19
+  },
+  {
+    "word": "the",
+    "start": 63.11,
+    "end": 63.268,
+    "line": 19
+  },
+  {
+    "word": "other,",
+    "start": 63.278,
+    "end": 63.542,
+    "line": 19
+  },
+  {
+    "word": "for",
+    "start": 63.558,
+    "end": 63.716,
+    "line": 19
+  },
+  {
+    "word": "twelve",
+    "start": 63.727,
+    "end": 64.043,
+    "line": 19
+  },
+  {
+    "word": "years.",
+    "start": 64.063,
+    "end": 64.327,
+    "line": 19
+  },
+  {
+    "word": "finally,",
+    "start": 64.663,
+    "end": 64.96,
+    "line": 20
+  },
+  {
+    "word": "they",
+    "start": 64.978,
+    "end": 65.148,
+    "line": 20
+  },
+  {
+    "word": "ask",
+    "start": 65.158,
+    "end": 65.285,
+    "line": 20
+  },
+  {
+    "word": "the",
+    "start": 65.294,
+    "end": 65.42,
+    "line": 20
+  },
+  {
+    "word": "german",
+    "start": 65.429,
+    "end": 65.682,
+    "line": 20
+  },
+  {
+    "word": "emperor",
+    "start": 65.699,
+    "end": 65.995,
+    "line": 20
+  },
+  {
+    "word": "to",
+    "start": 66.014,
+    "end": 66.098,
+    "line": 20
+  },
+  {
+    "word": "decide.",
+    "start": 66.104,
+    "end": 66.358,
+    "line": 20
+  },
+  {
+    "word": "three",
+    "start": 66.694,
+    "end": 66.926,
+    "line": 21
+  },
+  {
+    "word": "experts",
+    "start": 66.941,
+    "end": 67.265,
+    "line": 21
+  },
+  {
+    "word": "spend",
+    "start": 67.286,
+    "end": 67.518,
+    "line": 21
+  },
+  {
+    "word": "almost",
+    "start": 67.533,
+    "end": 67.811,
+    "line": 21
+  },
+  {
+    "word": "a",
+    "start": 67.829,
+    "end": 67.875,
+    "line": 21
+  },
+  {
+    "word": "year",
+    "start": 67.878,
+    "end": 68.064,
+    "line": 21
+  },
+  {
+    "word": "on",
+    "start": 68.075,
+    "end": 68.168,
+    "line": 21
+  },
+  {
+    "word": "it,",
+    "start": 68.174,
+    "end": 68.267,
+    "line": 21
+  },
+  {
+    "word": "and",
+    "start": 68.273,
+    "end": 68.412,
+    "line": 21
+  },
+  {
+    "word": "give",
+    "start": 68.421,
+    "end": 68.606,
+    "line": 21
+  },
+  {
+    "word": "the",
+    "start": 68.618,
+    "end": 68.757,
+    "line": 21
+  },
+  {
+    "word": "island",
+    "start": 68.766,
+    "end": 69.044,
+    "line": 21
+  },
+  {
+    "word": "to",
+    "start": 69.062,
+    "end": 69.155,
+    "line": 21
+  },
+  {
+    "word": "america.",
+    "start": 69.161,
+    "end": 69.485,
+    "line": 21
+  },
+  {
+    "word": "and",
+    "start": 69.826,
+    "end": 70.038,
+    "line": 22
+  },
+  {
+    "word": "the",
+    "start": 70.051,
+    "end": 70.263,
+    "line": 22
+  },
+  {
+    "word": "only",
+    "start": 70.276,
+    "end": 70.558,
+    "line": 22
+  },
+  {
+    "word": "casualty",
+    "start": 70.576,
+    "end": 71.14,
+    "line": 22
+  },
+  {
+    "word": "of",
+    "start": 71.176,
+    "end": 71.317,
+    "line": 22
+  },
+  {
+    "word": "the",
+    "start": 71.326,
+    "end": 71.537,
+    "line": 22
+  },
+  {
+    "word": "whole",
+    "start": 71.551,
+    "end": 71.903,
+    "line": 22
+  },
+  {
+    "word": "war",
+    "start": 71.925,
+    "end": 72.137,
+    "line": 22
+  },
+  {
+    "word": "was",
+    "start": 72.15,
+    "end": 72.362,
+    "line": 22
+  },
+  {
+    "word": "the",
+    "start": 72.375,
+    "end": 72.587,
+    "line": 22
+  },
+  {
+    "word": "pig.",
+    "start": 72.6,
+    "end": 72.812,
+    "line": 22
+  }
+]
